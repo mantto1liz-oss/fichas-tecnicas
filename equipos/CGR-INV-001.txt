@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-INV-001 · Sistema Fotovoltaico – Inversores Growatt
-# Actualizado: 5/11/2026, 1:46:58 p.m.
+# Actualizado: 30/11/2026, 9:45:06 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -54,9 +54,10 @@ actividad = [Mensual · tablero] Verificar conexión a tierra del tablero
 [LECTURAS]
 generacion_kwh = Generación reportada | kWh
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-05 | Lectura / inspección       | CARLOS GR
+# 0002 | 2026-11-30 | Lectura / inspección       | CARLOS GR
 
 [REGISTRO 0001]
 id = rmw3yikod
@@ -72,3 +73,28 @@ actividad = [Semanal · inversores] Revisar temperatura de carcasa (sin sobrecal
 actividad = [Mensual · tablero] Revisión de apriete de terminales en contactores ABB (5 unidades)
 actividad = Perdida de alimentación por parte de CFE 1:20PM
 observaciones = Aún no se repara el inversor #2
+
+[REGISTRO 0002]
+id = rmx3fvulc
+fecha = 2026-11-30
+tipo = Lectura / inspección
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 9.42
+actividad = [Semanal · inversores] Verificar encendido y display sin códigos de falla
+actividad = [Semanal · inversores] Revisar LED de estado (verde fijo = operación normal)
+actividad = [Semanal · inversores] Inspeccionar conexiones DC (entrada de paneles) sin holguras
+actividad = [Semanal · inversores] Inspeccionar conector RS485/comunicación
+actividad = [Semanal · inversores] Verificar ausencia de ruido anormal o vibración
+actividad = [Semanal · inversores] Revisar temperatura de carcasa (sin sobrecalentamiento aparente)
+actividad = [Semanal · inversores] Limpieza externa de polvo y suciedad
+actividad = [Semanal · inversores] Verificar ausencia de humedad o corrosión en gabinete
+actividad = [Semanal · tablero] Verificar luces piloto verdes encendidas (5 inversores)
+actividad = [Semanal · tablero] Revisar torre de señalización (luz roja = falla activa)
+actividad = [Semanal · tablero] Inspeccionar botón de paro de emergencia (sin daño, libre)
+actividad = [Semanal · tablero] Verificar selector de operación en posición correcta
+actividad = [Semanal · tablero] Revisión visual de contactores ABB (sin arqueo/quemado)
+actividad = [Semanal · tablero] Verificar ausencia de ruido de contactores (zumbido anormal)
+actividad = [Semanal · tablero] Inspeccionar breakers/guardamotor en posición ON
+actividad = [Semanal · tablero] Limpieza externa de gabinete y sellado de puerta
+observaciones = Sigue sin funcionar inversor 2
