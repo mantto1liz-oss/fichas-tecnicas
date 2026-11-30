@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-TRF-001 · Transformador pedestal 500 kVA
-# Actualizado: 30/11/2026, 10:29:09 a.m.
+# Actualizado: 30/11/2026, 10:48:14 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -80,9 +80,18 @@ fecha = 2026-11-28
 tipo = Mantenimiento preventivo
 tecnico = INPROELEC · Ing. José Nolasco Bueno
 usuario = charlie
-horometro = 
+horometro = 9.2
+actividad = [Anual · proveedor] Confirmar coordinación con CFE para corte de suministro antes de iniciar trabajo
+actividad = [Anual · proveedor] Inspección visual exterior – verificar nivel de aceite dieléctrico en indicador
+actividad = [Anual · proveedor] Limpieza exterior del tanque, bushings y radiadores (sin presión, trapo seco)
+actividad = [Anual · proveedor] Toma de muestra de aceite dieléctrico para análisis de laboratorio
+actividad = [Anual · proveedor] Revisión de bushings de alta y baja tensión – sin grietas, carbonización ni contaminación
+actividad = [Anual · proveedor] Revisión de válvula de alivio de presión – sin señales de operación anterior
+actividad = [Anual · proveedor] Revisión del termómetro indicador de temperatura – lectura correcta
+actividad = [Anual · proveedor] Revisión de radiadores – sin fugas de aceite ni obstrucciones en aletas
 actividad = [Anual · proveedor] Medición de resistencia de aislamiento (megger) en devanados AT y BT
 actividad = [Anual · proveedor] Prueba de relación de transformación en todos los cambiadores de taps
+actividad = [Anual · proveedor] Inspección de pararrayos y descargadores de sobretensión
 actividad = [Anual · proveedor] Revisión de conexiones de tierra del tanque y neutro
 actividad = [Anual · proveedor] Emitir informe técnico firmado con todos los resultados de medición
 observaciones = Servicio anual por proveedor. Reporte de pruebas en campo No. ML-112826. Pruebas: relación de transformación (TTR) en las 5 posiciones del cambiador, resistencia de aislamiento (megger) y resistencia de tierra física (cable 4/0, sistema de electrodo: 2.8 Ω). Dictamen del proveedor: transformador en buen estado; se recomienda mantenimiento al área del transformador. Próximo servicio: diciembre 2027.
