@@ -1,24 +1,55 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
-# Equipo: CGR-TRF-001 · Transformador 500 kVA
-# Actualizado: 28/10/2026, 5:11:45 p.m.
+# Equipo: CGR-TRF-001 · Transformador pedestal 500 kVA
+# Actualizado: 30/11/2026
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
 [EQUIPO]
 id = CGR-TRF-001
-nombre = Transformador 500 kVA
+nombre = Transformador pedestal 500 kVA
 tipo = Transformador
-ubicacion = Subestación Eléctrica · Planta 1
+ubicacion = Planta 1 · Jardín (subestación)
 area = Mantenimiento Industrial
+plan_anual = 12
 
 [PLACA]
+Equipo = Transformador trifásico tipo pedestal
+Fabricante = GH Transformadores
+No. de serie = 7202
+Fabricación = 07/2021 · Hecho en México
+No. de instructivo = 01
 Capacidad = 500 kVA
-Tensión primaria = 13.2 kV
-Tensión secundaria = 440 / 220 V
-Marca = Por capturar
-No. de serie = Por capturar
-Seguridad = Alta tensión: proveedor certificado, coordinación CFE y LOTO
+Fases / frecuencia = 3 / 60 Hz
+Tensión A.T. (primaria) = 23,000 V · Delta (H1, H2, H3)
+Tensión B.T. (secundaria) = 220 / 127 V · Estrella con neutro (X0, X1, X2, X3)
+Conexión = Δ – Y (Dyn)
+Corriente nominal A.T. = 12.55 A
+Corriente nominal B.T. = 1,312.16 A
+Impedancia a 85 °C = 4.67 %
+Eficiencia = 98.97 %
+Clase de aislamiento = 25 kV
+N.B.A.I. = A.T. 150 kV · B.T. 30 kV
+Material del devanado = A.T. cobre (Cu) · B.T. aluminio (Al)
+Enfriamiento = ONAN (aceite natural – aire natural)
+Líquido aislante = 780 L · aceite mineral libre de BPC
+Elevación de temperatura = 65 °C
+Altitud de operación = 2,300 m s.n.m.
+Derivaciones (cambiador A.T.) = 5 posiciones, pasos de 2.5 % · 1: 24,165 V · 2: 23,575 V · 3 (nominal): 23,000 V · 4: 22,425 V · 5: 21,850 V
+Relación TTR teórica = 1: 190.276 · 2: 185.630 · 3: 181.102 · 4: 176.575 · 5: 172.047 (tolerancia ±0.5 %)
+Masas = Núcleo y bobinas 870 kg · tanque 705 kg · aceite 671 kg · total 2,246 kg
+Icc máx. (calculada) = B.T. ≈ 28.1 kA · A.T. ≈ 269 A (Z 4.67 %, fuente infinita; referencia, no impresa en placa)
+Protecciones = Seccionador → fusible de expulsión → fusible de aislamiento
+Normas = NOM-002-SEDE/ENER-2014 · NMX-J-285
+Tierra física = Cable 4/0 · sistema de electrodo · 2.8 Ω
+Programa de mantenimiento = Preventivo anual · diciembre
+Proveedor del servicio anual = INPROELEC · Ing. José Nolasco Bueno
+Último servicio = 28/11/2026 · Reporte de pruebas en campo No. ML-112826 (TTR 5 posiciones, megger, tierra física)
+Dictamen del proveedor = Transformador en buen estado; mantenimiento al área del transformador
+Próximo servicio = Diciembre 2027
+Estado = Operando normal
+Fabricante (contacto) = Prol. Pedro Moreno No. 522, Col. San José del Siapa, C.P. 45412, Tonalá, Jal. · Tel. (33) 3336 7984 / 3336 8014
+Seguridad = Alta tensión: operar el cambiador solo desenergizado; proveedor certificado, coordinación CFE y LOTO
 
 [CHECKLIST]
 actividad = [Anual · proveedor] Confirmar coordinación con CFE para corte de suministro antes de iniciar trabajo
