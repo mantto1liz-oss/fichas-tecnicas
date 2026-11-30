@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-COSTURA-002 · Activides General
-# Actualizado: 18/11/2026, 4:07:10 p.m.
+# Actualizado: 30/11/2026, 2:37:43 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,9 +35,10 @@ linea = Linea# |
 operacion = Operacion# | 
 nombre_operador = nombre operador | 
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | Benito Sanchez
+# 0002 | 2026-11-30 | Mantenimiento preventivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwmo8z5j
@@ -51,3 +52,17 @@ actividad = Electricidad
 actividad = Reacomodo de instalación eléctrica en mesa de rayado
 refacciones = Cinchos y extrension
 observaciones = Quedando en funcionamiento
+
+[REGISTRO 0002]
+id = rmx3qc32h
+fecha = 2026-11-30
+tipo = Mantenimiento preventivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 10
+actividad = Inspección visual general
+actividad = Reparación
+actividad = Se realizó reparación de bastón para la señora Adriana
+linea = 3
+operacion = 9
+observaciones = Queda en funcionamiento
