@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-PCI-001 · Planta Contra Incendio e Hidrantes
-# Actualizado: 12/11/2026, 12:02:01 p.m.
+# Actualizado: 30/11/2026, 10:55:14 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -40,10 +40,11 @@ actividad = [Anual · proveedor] Emitir informe de mantenimiento y certificació
 presion_sistema_psi = Presión del sistema | psi
 nivel_cisterna_pct = Nivel de cisterna | %
 
-# ---------------- ÍNDICE DE REGISTROS (2) ----------------
+# ---------------- ÍNDICE DE REGISTROS (3) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-10 | Prueba de funcionamiento   | CARLOS GR
 # 0002 | 2026-11-11 | Mantenimiento preventivo   | Brandon
+# 0003 | 2026-11-24 | Mantenimiento preventivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwb4nrsi
@@ -81,3 +82,23 @@ presion_sistema_psi = 120
 nivel_cisterna_pct = 50,000
 refacciones = Anticongelante
 observaciones = Lista para usarse
+
+[REGISTRO 0003]
+id = rmx3ie18h
+fecha = 2026-11-24
+tipo = Mantenimiento preventivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+actividad = [Semestral] Revisión de válvulas de control del sistema – abiertas y sin bloqueos
+actividad = [Semestral] Prueba de funcionamiento de bomba principal eléctrica – arranque y paro
+actividad = [Semestral] Prueba de funcionamiento de bomba jockey (presurización) – arranque automático
+actividad = [Semestral] Revisión de nivel de agua en cisterna o tanque de almacenamiento
+actividad = [Semestral] Revisión de panel de control de incendio – sin alarmas activas
+actividad = [Semestral] Inspección visual de gabinetes de mangueras – mangueras enrolladas, boquilla presente
+actividad = [Anual · proveedor] Mantenimiento completo de bomba principal – revisión impulsores, sellos y rodamientos
+actividad = [Anual · proveedor] Emitir informe de mantenimiento y certificación del sistema
+actividad = Se realiza mantenimiento a motor diesel, bomba 15hp,bomba jaket
+presion_sistema_psi = 95
+nivel_cisterna_pct = 100
+observaciones = Que da funcionando y se programa para el siguiente años
