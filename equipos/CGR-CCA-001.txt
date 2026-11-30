@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-CCA-001 · Cortadora de Cartón Radillo
-# Actualizado: 30/11/2026, 10:38:52 a.m.
+# Actualizado: 30/11/2026, 10:39:20 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -36,7 +36,7 @@ corriente_a = Corriente motor | A
 # ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-05 | Mantenimiento preventivo   | CARLOS GR
-# 0002 | 2026-11-30 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-11-28 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmw3qzhqj
@@ -51,7 +51,7 @@ observaciones = Próximo mtto semana 46
 
 [REGISTRO 0002]
 id = rmx3hszid
-fecha = 2026-11-30
+fecha = 2026-11-28
 tipo = Mantenimiento correctivo
 tecnico = CARLOS GR
 usuario = charlie
