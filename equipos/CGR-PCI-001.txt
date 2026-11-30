@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-PCI-001 · Planta Contra Incendio e Hidrantes
-# Actualizado: 30/11/2026, 10:55:14 a.m.
+# Actualizado: 30/11/2026, 10:55:50 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -99,6 +99,6 @@ actividad = [Semestral] Inspección visual de gabinetes de mangueras – manguer
 actividad = [Anual · proveedor] Mantenimiento completo de bomba principal – revisión impulsores, sellos y rodamientos
 actividad = [Anual · proveedor] Emitir informe de mantenimiento y certificación del sistema
 actividad = Se realiza mantenimiento a motor diesel, bomba 15hp,bomba jaket
-presion_sistema_psi = 95
+presion_sistema_psi = 125
 nivel_cisterna_pct = 100
 observaciones = Que da funcionando y se programa para el siguiente años
