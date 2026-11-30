@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-PEM-001 · Planta de Emergencia PLANELEC 500 kW
-# Actualizado: 28/11/2026, 12:18:33 p.m.
+# Actualizado: 30/11/2026, 10:43:32 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -81,7 +81,7 @@ v_linea_neutro = V L-N (L1/L2/L3) | V
 # 0005 | 2026-11-17 | Lectura / inspección       | CARLOS GR
 # 0006 | 2026-11-25 | Mantenimiento preventivo   | Benito Sanchez
 # 0007 | 2026-11-27 | Lectura / inspección       | CARLOS GR
-# 0008 | 2026-11-28 | Lectura / inspección       | CARLOS GR
+# 0008 | 2026-11-28 | Mantenimiento preventivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = r1
@@ -231,10 +231,36 @@ observaciones = Se prendió 8:19 AM y se apagó 10:32am
 [REGISTRO 0008]
 id = rmx0qhgfm
 fecha = 2026-11-28
-tipo = Lectura / inspección
+tipo = Mantenimiento preventivo
 tecnico = CARLOS GR
 usuario = charlie
 horometro = 
+actividad = [Semanal] Nivel de aceite de motor
+actividad = [Semanal] Nivel de refrigerante
+actividad = [Semanal] Nivel de combustible y fugas
+actividad = [Semanal] Bandas y mangueras
+actividad = [Semanal] Indicador de filtro de aire
+actividad = [Semanal] Bornes y voltaje de baterías (24 VCD)
+actividad = [Semanal] Cargador de baterías operando
+actividad = [Semanal] Calentador de motor operando
+actividad = [Semanal] Arranque y operación en vacío 15–30 min
+actividad = [Semanal] Transferencia en AUTOMÁTICO
+actividad = [Semanal] Radiador limpio y sin obstrucciones
+actividad = [Semanal] Limpieza general del área
+actividad = [Semestral] Revisión y cambio de aceite de motor (cantidad según manual CUMMINS)
+actividad = [Semestral] Cambio de filtro de aceite
+actividad = [Semestral] Cambio de filtro de combustible diésel
+actividad = [Semestral] Revisión y limpieza del filtro de aire de admisión
+actividad = [Semestral] Revisión del sistema de refrigeración – nivel de refrigerante, mangueras y radiador
+actividad = [Semestral] Revisión del sistema de carga de batería – voltaje de flotación y estado de batería
+actividad = [Semestral] Prueba de arranque en vacío (sin carga) – duración mínima 10 minutos
+actividad = [Semestral] Prueba de transferencia automática – simular falla de CFE y verificar arranque y transferencia
+actividad = [Semestral] Revisión del silenciador y sistema de escape – sin fugas ni obstrucciones
+actividad = [Semestral] Revisión del tablero de control y medidores del generador
+actividad = [Semestral] Revisión de alternador STAMFORD – limpieza y verificación eléctrica
+actividad = [Semestral] Registro de voltaje, frecuencia y amperaje en prueba bajo carga
+actividad = [Semestral] Emitir reporte de servicio firmado con todos los parámetros registrados
+actividad = Se realiza el servicio anual por parte del proveedor Eduardo Hernández
 combustible_pct = 47
 presion_aceite_bar = 2.56
 temp_motor_c = 26
@@ -244,4 +270,5 @@ frecuencia_hz = 60
 energia_kwh = 4767
 v_linea_linea = 225/227/227
 v_linea_neutro = 130/130/130
-observaciones = Se prendió 9am se apagó 12:20pm
+refacciones = Filtro aire, filtro de aceite, separador, cubeta de aceite, elemento filtro, diafragma succión,sello flecha, orificio retorno, empaque, empaque
+observaciones = Se prendió 9am se apagó 12:20pm\nSe realiza mantenimiento anual preventivo
