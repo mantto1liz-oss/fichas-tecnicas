@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-TRF-001 · Transformador pedestal 500 kVA
-# Actualizado: 30/11/2026
+# Actualizado: 30/11/2026, 10:29:09 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -70,5 +70,19 @@ actividad = [Anual · proveedor] Emitir informe técnico firmado con todos los r
 aislamiento_mohm = Resistencia de aislamiento | MΩ
 temp_aceite_c = Temp. aceite dieléctrico | °C
 
-# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# ---------------- ÍNDICE DE REGISTROS (1) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
+# 0001 | 2026-11-28 | Mantenimiento preventivo   | INPROELEC · Ing. José Nolasco Bueno
+
+[REGISTRO 0001]
+id = rmx3hgipf
+fecha = 2026-11-28
+tipo = Mantenimiento preventivo
+tecnico = INPROELEC · Ing. José Nolasco Bueno
+usuario = charlie
+horometro = 
+actividad = [Anual · proveedor] Medición de resistencia de aislamiento (megger) en devanados AT y BT
+actividad = [Anual · proveedor] Prueba de relación de transformación en todos los cambiadores de taps
+actividad = [Anual · proveedor] Revisión de conexiones de tierra del tanque y neutro
+actividad = [Anual · proveedor] Emitir informe técnico firmado con todos los resultados de medición
+observaciones = Servicio anual por proveedor. Reporte de pruebas en campo No. ML-112826. Pruebas: relación de transformación (TTR) en las 5 posiciones del cambiador, resistencia de aislamiento (megger) y resistencia de tierra física (cable 4/0, sistema de electrodo: 2.8 Ω). Dictamen del proveedor: transformador en buen estado; se recomienda mantenimiento al área del transformador. Próximo servicio: diciembre 2027.
