@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-LEC-002 · Cortadora Lectra iH8
-# Actualizado: 1/12/2026, 10:06:54 a.m.
+# Actualizado: 1/12/2026, 12:05:54 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -50,7 +50,7 @@ actividad = [500 h] Documentar lecturas de parámetros en bitácora (horas, velo
 horas_vibracion_h = Horas de vibración | h
 horas_aspiracion_h = Horas de aspiración | h
 
-# ---------------- ÍNDICE DE REGISTROS (11) ----------------
+# ---------------- ÍNDICE DE REGISTROS (12) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-02 | Mantenimiento preventivo   | Benito Sanchez
 # 0002 | 2026-11-09 | Mantenimiento preventivo   | Benito Sanchez
@@ -63,6 +63,7 @@ horas_aspiracion_h = Horas de aspiración | h
 # 0009 | 2026-11-25 | Prueba de funcionamiento   | CARLOS GR
 # 0010 | 2026-11-26 | Mantenimiento correctivo   | CARLOS GR
 # 0011 | 2026-11-30 | Mantenimiento preventivo   | Benito Sanchez
+# 0012 | 2026-12-01 | Mantenimiento preventivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmw16hxnf
@@ -270,3 +271,12 @@ actividad = [Semanal 40 h] Verificar lecturas de horas de vibración y aspiraci�
 horas_vibracion_h = 9959.16
 horas_aspiracion_h = 18724.52
 observaciones = Queda en funcionamiento
+
+[REGISTRO 0012]
+id = rmx50cqzb
+fecha = 2026-12-01
+tipo = Mantenimiento preventivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 12.05
+actividad = Solo revisión la operación la pone a funcionar
