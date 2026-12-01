@@ -1,0 +1,37 @@
+# ==========================================================
+# FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
+# Equipo: AREA-OFICINAS-009 · Oficinas
+# Actualizado: 1/12/2026, 9:26:56 a.m.
+# Formato  campo = valor . Las líneas con # son comentarios.
+# ==========================================================
+
+[EQUIPO]
+id = AREA-OFICINAS-009
+nombre = Oficinas
+tipo = Servicios generales
+ubicacion = Planta 1 · Oficinas
+area = Mantenimiento Industrial
+
+[PLACA]
+Área = Oficinas
+Responsable = Mantenimiento Industrial · Planta 1
+Uso del QR = Trabajos diversos solicitados por las oficinas
+
+[CHECKLIST]
+actividad = [Programado] Cambio o reparación de llantas (rodajas) de sillas
+actividad = [Programado] Reparación de sillas: pistón, respaldo, asiento o descansabrazos
+actividad = [Programado] Cambio de lámparas, focos o tubos LED
+actividad = [Programado] Reparación o cambio de chapas y cerraduras de puertas
+actividad = [Programado] Ajuste de bisagras, manijas y cierrapuertas
+actividad = [Programado] Revisión de contactos, apagadores y extensiones
+actividad = [Programado] Reparación de escritorios, cajoneras y archiveros
+actividad = [Programado] Colocación de cuadros, pizarrones, repisas o señalización
+actividad = [Programado] Limpieza de filtros de minisplit o aire acondicionado
+actividad = [Programado] Plomería: lavabos, sanitarios, llaves y fugas
+actividad = [Programado] Préstamo de herramienta (anotar herramienta y a quién en observaciones)
+actividad = [Programado] Otro trabajo (describir en observaciones)
+
+[LECTURAS]
+
+# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# No.  | Fecha      | Tipo                       | Técnico

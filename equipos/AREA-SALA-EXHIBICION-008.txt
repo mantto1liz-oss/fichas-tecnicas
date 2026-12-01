@@ -1,0 +1,55 @@
+# ==========================================================
+# FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
+# Equipo: AREA-SALA-EXHIBICION-008 · Sala de exhibición
+# Actualizado: 1/12/2026, 9:26:56 a.m.
+# Formato  campo = valor . Las líneas con # son comentarios.
+# ==========================================================
+
+[EQUIPO]
+id = AREA-SALA-EXHIBICION-008
+nombre = Sala de exhibición
+tipo = Servicios generales · Pre-Expo
+ubicacion = Planta 1 · Sala de exhibición
+area = Mantenimiento Industrial
+plan_semestral = 2,8
+unidades_titulo = Trabajos pre-Expo
+unidad_etiqueta = Expo
+
+[PLACA]
+Área = Sala de exhibición
+Responsable = Mantenimiento Industrial · Planta 1
+Expos = Febrero y agosto (trabajos pre-Expo)
+Uso del QR = Préstamo de herramienta, trabajos pre-Expo, revisión eléctrica y trabajos solicitados
+
+[CHECKLIST]
+actividad = [Programado] Préstamo de herramienta (anotar herramienta, a quién y fecha de devolución en observaciones)
+actividad = [Programado] Devolución de herramienta prestada (revisar estado)
+actividad = [Programado] Revisión eléctrica: contactos, apagadores, extensiones y multicontactos
+actividad = [Programado] Revisión de iluminación: lámparas, reflectores, spots y tiras LED
+actividad = [Programado] Revisión de tablero o centro de carga de la sala
+actividad = [Programado] Reparación de muebles o exhibidores
+actividad = [Programado] Otro trabajo (describir en observaciones)
+actividad = [Semestral] Pre-Expo: Revisión eléctrica completa de sala y stands
+actividad = [Semestral] Pre-Expo: Cambio de focos, lámparas y reflectores fundidos
+actividad = [Semestral] Pre-Expo: Montaje, nivelación y ajuste de exhibidores y mamparas
+actividad = [Semestral] Pre-Expo: Reparación de muros, resanes y retoques de pintura
+actividad = [Semestral] Pre-Expo: Revisión de pisos, alfombras y tarimas
+actividad = [Semestral] Pre-Expo: Revisión de aire acondicionado y ventilación
+actividad = [Semestral] Pre-Expo: Instalación de contactos o extensiones provisionales para la Expo
+actividad = [Semestral] Pre-Expo: Limpieza final y retiro de material de mantenimiento
+
+[LECTURAS]
+
+# ---------------- UNIDADES / BOMBAS (2) ----------------
+[UNIDAD 01]
+nombre = Expo Febrero
+ubicacion = Sala de exhibición
+notas = Trabajos de preparación antes de la Expo de febrero.
+
+[UNIDAD 02]
+nombre = Expo Agosto
+ubicacion = Sala de exhibición
+notas = Trabajos de preparación antes de la Expo de agosto.
+
+# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# No.  | Fecha      | Tipo                       | Técnico

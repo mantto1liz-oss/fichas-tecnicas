@@ -1,0 +1,38 @@
+# ==========================================================
+# FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
+# Equipo: AREA-INGENIERIA-010 · Ingeniería
+# Actualizado: 1/12/2026, 9:34:56 a.m.
+# Formato  campo = valor . Las líneas con # son comentarios.
+# ==========================================================
+
+[EQUIPO]
+id = AREA-INGENIERIA-010
+nombre = Ingeniería
+tipo = Servicios generales
+ubicacion = Planta 1 · Ingeniería
+area = Mantenimiento Industrial
+
+[PLACA]
+Área = Ingeniería
+Responsable = Mantenimiento Industrial · Planta 1
+Uso del QR = Trabajos diversos y apoyo solicitado por Ingeniería
+
+[CHECKLIST]
+actividad = [Programado] Apoyo en prototipos o muestras: corte, armado, ajustes o soldadura
+actividad = [Programado] Fabricación o ajuste de plantillas, escantillones y dispositivos
+actividad = [Programado] Instalación o ajuste de mesas de trabajo, bancos y estantería
+actividad = [Programado] Revisión de contactos, apagadores, extensiones y no-break
+actividad = [Programado] Cambio de lámparas, focos o tubos LED
+actividad = [Programado] Cambio o reparación de llantas (rodajas) de sillas
+actividad = [Programado] Reparación de sillas, escritorios, cajoneras y archiveros
+actividad = [Programado] Reparación o cambio de chapas y cerraduras de puertas
+actividad = [Programado] Colocación de pizarrones, repisas, cuadros o señalización
+actividad = [Programado] Limpieza de filtros de minisplit o aire acondicionado
+actividad = [Programado] Préstamo de herramienta (anotar herramienta, a quién y fecha de devolución en observaciones)
+actividad = [Programado] Devolución de herramienta prestada (revisar estado)
+actividad = [Programado] Otro trabajo (describir en observaciones)
+
+[LECTURAS]
+
+# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# No.  | Fecha      | Tipo                       | Técnico
