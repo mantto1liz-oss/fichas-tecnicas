@@ -49,3 +49,11 @@ sal = hlN3s8aYyiz4wHC01YXwuw==
 iv = fFUwEI0H5l5owoA6
 llave_cifrada = ApJFQkBiG1mN3IBe1BmGh3WuTGOfv9Toes98diAEHun4hzeP/NqmwpWFcYiOfzoG
 iteraciones = 600000
+
+[USUARIO llenado]
+nombre = Supervisor-llenado
+rol = reporte
+sal = zioEdgBHTuOUfud/ZPjQSA==
+iv = mFKqrF9neGXwrcyr
+llave_cifrada = z2acoD/IrZkwVj0Pvh6/iSY5MIb74l7e2FROwEJOheFh2wOQMUCm+Gn/LZVDP78b
+iteraciones = 600000
