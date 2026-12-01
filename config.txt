@@ -34,14 +34,6 @@ iv = dIw6JxZESlVG7NPn
 llave_cifrada = 19ui8NmfWpjNG9cG0ATDkdbypDzpTZKnpk96AHBx/hyUCzljlGpWES3AjoORd295
 iteraciones = 600000
 
-[USUARIO supervisor]
-nombre = Supervisor-tapiceria
-rol = reporte
-sal = zXpTsGV41euq1fAEp6gGzA==
-iv = 58Zlb5g8mFMf7miJ
-llave_cifrada = fEUx4ReHKfa0XZDwBcP84u/Gx2HP0Rp44JMH3HVLXk7XcQDZjHZG9gVDVNnUjQvi
-iteraciones = 600000
-
 [USUARIO costura]
 nombre = supervisor-costura
 rol = reporte
