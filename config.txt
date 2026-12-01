@@ -41,3 +41,11 @@ sal = nCP8AVzPWtkDjRfLxmEDuw==
 iv = w+OqTxT/IX8aip+6
 llave_cifrada = TNMjX2zgGc8obXOXQbe7NC4v+n8l1KJLZ36v3N01fksXbv/ElR5eCDc6Vdmsjp99
 iteraciones = 600000
+
+[USUARIO supervisor-tapiceria]
+nombre = Area-tapiceria
+rol = reporte
+sal = tsB1uT9rSu86HFlHBxM0EA==
+iv = EkVMzYoT9/fwS5hH
+llave_cifrada = lqq7iWNJBziqdq7AS6eTJTu8omsvudk3828tOt7W32cbVt3vF71l7o/BGpnn9tO2
+iteraciones = 600000
