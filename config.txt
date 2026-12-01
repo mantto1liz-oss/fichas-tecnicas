@@ -33,11 +33,3 @@ sal = tvlOp1n1XkbIB3nrQKl/5A==
 iv = dIw6JxZESlVG7NPn
 llave_cifrada = 19ui8NmfWpjNG9cG0ATDkdbypDzpTZKnpk96AHBx/hyUCzljlGpWES3AjoORd295
 iteraciones = 600000
-
-[USUARIO llenado]
-nombre = Supervisor-llenado
-rol = reporte
-sal = zioEdgBHTuOUfud/ZPjQSA==
-iv = mFKqrF9neGXwrcyr
-llave_cifrada = z2acoD/IrZkwVj0Pvh6/iSY5MIb74l7e2FROwEJOheFh2wOQMUCm+Gn/LZVDP78b
-iteraciones = 600000
