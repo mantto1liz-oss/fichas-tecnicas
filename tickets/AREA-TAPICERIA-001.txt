@@ -1,17 +1,16 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-01 15:50
-# Abiertos: 2 · En proceso: 0 · Realizados: 3
+# Actualizado: 2026-12-01 15:51
+# Abiertos: 1 · En proceso: 0 · Realizados: 3
 # ==========================================================
 
-# ---------------- ÍNDICE (5) ----------------
+# ---------------- ÍNDICE (4) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0002 | Realizado   | Alta      | 2026-11-20 13:39 | Noe masca chicle
 # T-0006 | Realizado   | Alta      | 2026-12-01 15:13 | Buikdjrir
 # T-0007 | Abierto     | Alta      | 2026-12-01 15:17 | Costura
-# T-0008 | Abierto     | Media     | 2026-12-01 15:28 | Aduana
 
 [TICKET 0001]
 folio = T-0001
@@ -67,13 +66,3 @@ descripcion = Para maquillaje
 reporta = CARLOS GR
 creado = 2026-12-01 15:17
 creado_por = charlie
-
-[TICKET 0008]
-folio = T-0008
-estado = Abierto
-prioridad = Media
-lugar = Aduana
-descripcion = No hay luz
-reporta = Area-embarques
-creado = 2026-12-01 15:28
-creado_por = supervisor-embarques
