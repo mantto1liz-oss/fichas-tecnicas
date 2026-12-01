@@ -939,8 +939,10 @@ function planCSV(){
 var TKS=null,tkTab='pend',tkCerrando=null,tkBorrando=null,tkCarga=false,tkTimer=null,tkVistos=null,tkNuevos=0,tkTitulo=document.title;
 var TK_CAMPOS=['folio','estado','prioridad','lugar','descripcion','reporta','creado','creado_por','atiende','inicio','cierre','cerro_por','solucion'];
 var TK_AREAS={TAPICERIA:'Área de Tapicería',COSTURA:'Área de Costura',DISEO:'Área de Diseño',CORTE:'Área de Corte',LLENADO:'Área de Llenado',ALMACEN:'Área de Almacén',EMBARQUES:'Área de Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería'};
+var TK_EXTRA={'CGR-SERV-GENERALES-0013':'Servicios Generales'};
+function esTkArea(id){return /^AREA-/.test(id)||!!TK_EXTRA[id]}
 function verTickets(){return !!(SES&&!LEGACY&&(SES.rol==='admin'||SES.rol==='tecnico'))}
-function tkAreaNom(id){var m=String(id).match(/^AREA-(.+)-\d+$/);return m&&TK_AREAS[m[1]]||(CAT.find(function(e){return e.id===id})||{}).nombre||id}
+function tkAreaNom(id){if(TK_EXTRA[id])return TK_EXTRA[id];var m=String(id).match(/^AREA-(.+)-\d+$/);return m&&TK_AREAS[m[1]]||(CAT.find(function(e){return e.id===id})||{}).nombre||id}
 function tkAhora(){var d=new Date(),p=function(n){return String(n).padStart(2,'0')};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())}
 function tkHace(s){var d=new Date(String(s).replace(' ','T'));if(isNaN(d))return '';var m=Math.round((Date.now()-d)/6e4);return m<1?'hace un momento':m<60?'hace '+m+' min':m<1440?'hace '+Math.floor(m/60)+' h':'hace '+Math.floor(m/1440)+' d'}
 function tkHoras(a,b){var x=new Date(String(a).replace(' ','T')),y=new Date(String(b).replace(' ','T'));if(isNaN(x)||isNaN(y))return '';var m=Math.max(0,Math.round((y-x)/6e4));return m<60?m+' min':m<1440?(m/60).toFixed(1)+' h':(m/1440).toFixed(1)+' días'}
@@ -966,7 +968,7 @@ async function tkLeerArea(id){
 async function cargarTickets(silencio){
   if(!verTickets()||tkCarga)return;tkCarga=true;
   try{
-    var ids=CAT.filter(function(e){return /^AREA-/.test(e.id)}).map(function(e){return e.id});
+    var ids=CAT.filter(function(e){return esTkArea(e.id)}).map(function(e){return e.id});
     var res=await Promise.all(ids.map(function(id){return tkLeerArea(id).catch(function(){return null})}));
     var l=[];ids.forEach(function(id,i){(res[i]||[]).forEach(function(t){t._area=id;l.push(t)})});
     TKS=l;tkAvisar();
@@ -1022,7 +1024,7 @@ function ticketsHTML(){
   l.sort(tkTab==='pend'?function(a,b){return (a.estado==='En proceso')-(b.estado==='En proceso')||tkPri(a)-tkPri(b)||String(a.creado).localeCompare(String(b.creado))}:function(a,b){return String(b.cierre||b.creado).localeCompare(String(a.cierre||a.creado))});
   function tb(v,t,n){return '<button class="seg-b" data-act="tk-tab" data-v="'+v+'" aria-pressed="'+(tkTab===v)+'">'+t+(n!=null?' · '+n:'')+'</button>'}
   var permiso=window.Notification&&Notification.permission==='default'?'<button class="btn light sm" data-act="tk-notif">'+ic('alert')+'Activar avisos en este dispositivo</button>':'';
-  var h='<div class="kpis">'+kpi('alert','Abiertos',ab.length,'Esperan técnico')+kpi('wrench','En proceso',pr.length,'Alguien los atiende')+kpi('check','Cerrados hoy',reHoy,'Realizados hoy')+kpi('log','Total',TKS.length,'En las '+CAT.filter(function(e){return /^AREA-/.test(e.id)}).length+' áreas')+'</div>';
+  var h='<div class="kpis">'+kpi('alert','Abiertos',ab.length,'Esperan técnico')+kpi('wrench','En proceso',pr.length,'Alguien los atiende')+kpi('check','Cerrados hoy',reHoy,'Realizados hoy')+kpi('log','Total',TKS.length,'En las '+CAT.filter(function(e){return esTkArea(e.id)}).length+' áreas')+'</div>';
   h+='<div class="pl-bar"><div class="seg">'+tb('pend','Pendientes',ab.length+pr.length)+tb('hechos','Realizados',re.length)+tb('todos','Todos')+'</div>'+permiso+'<button class="btn light sm" data-act="tk-recargar">'+ic('refresh')+'Actualizar</button></div>';
   h+='<div class="card">'+(l.length?l.map(tkHTML).join(''):'<div class="card-b"><div class="empty">'+ic('ok')+(tkTab==='pend'?'Sin tickets pendientes. Todo en orden.':'No hay tickets aquí.')+'</div></div>')+'</div>';
   return h;
@@ -1321,7 +1323,7 @@ function render(){
   var app=$('app'),panel=enPanel();
   document.title=EQ&&EQID?(EQ.equipo.id+' · '+EQ.equipo.nombre):'Fichas Técnicas de Mantenimiento';tkTitulo=document.title;if(TKS)actualizarBadge();
   if(esReporte()){
-    var ar=EQID&&/^AREA-/.test(EQID)?'?area='+encodeURIComponent(EQID):'';
+    var ar=EQID&&esTkArea(EQID)?'?area='+encodeURIComponent(EQID):'';
     document.title='Tickets de alerta';
     app.innerHTML='<div class="loading" style="min-height:100vh;padding:24px max(16px,env(safe-area-inset-left,0px))"><div class="card" style="max-width:420px;width:100%;text-align:left"><div class="card-b" style="display:grid;gap:14px">'+
       '<div class="logo">'+ic('alert')+'</div><h2 style="margin:0">Hola, '+esc(String(SES.nombre).split(/\s+/)[0])+'</h2>'+

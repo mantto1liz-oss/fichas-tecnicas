@@ -248,11 +248,13 @@ function loginHTML(){
    '<div class="row"><button class="btn" type="submit"'+(busy?' disabled':'')+'>'+(busy?'<i class="spin"></i>Verificando…':'Entrar')+'</button><button class="btn light" type="button" data-a="volver">Volver</button></div></div></form>';
 }
 var AREAS_N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería'};
-function nombreArea(id){var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
+var TK_EXTRA={'CGR-SERV-GENERALES-0013':'Servicios Generales'};
+function esTkArea(id){return /^AREA-/.test(id)||!!TK_EXTRA[id]}
+function nombreArea(id){if(TK_EXTRA[id])return TK_EXTRA[id];var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
 var LISTA=null;
 async function cargarLista(){
   var cat=await txtFetch('equipos.txt').catch(function(){return null});
-  var ids=cat?(cat.match(/^AREA-[A-Z0-9-]+(?=\s*=)/gm)||[]):[];
+  var ids=cat?(cat.match(/^[A-Z0-9-]+(?=\s*=)/gm)||[]).filter(esTkArea):[];
   var res=await Promise.all(ids.map(function(id){return txtFetch(DIR_T+id+'.txt').catch(function(){return null})}));
   LISTA=ids.map(function(id,i){var l=res[i]?leerTickets(res[i]):[];return {id:id,nombre:nombreArea(id),ab:l.filter(function(t){return t.estado==='Abierto'}).length,pr:l.filter(function(t){return t.estado==='En proceso'}).length,tot:l.length}})
    .sort(function(a,b){return (b.ab+b.pr)-(a.ab+a.pr)||a.nombre.localeCompare(b.nombre)});
@@ -278,7 +280,7 @@ function render(){
 async function cargar(){
   var p=new URLSearchParams(location.search);
   AREA=String(p.get('area')||p.get('equipo')||'').toUpperCase().replace(/[^A-Z0-9-]/g,'').slice(0,40);
-  if(!/^AREA-/.test(AREA)){vista='areas';render();cargarLista();return}
+  if(!esTkArea(AREA)){vista='areas';render();cargarLista();return}
   var r=await Promise.all([CFG?null:txtFetch(F_CONFIG).catch(function(){return null}),NOMBRE?null:txtFetch('equipos.txt').catch(function(){return null})]);
   if(r[0])CFG=leerConfig(r[0]);
   var tt=await leerFresco(DIR_T+AREA+'.txt').catch(function(){return undefined});
