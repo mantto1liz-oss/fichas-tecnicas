@@ -97,3 +97,11 @@ sal = vCjn4PsUlKx6ZqAAOgudsg==
 iv = aNijNiLa8Qkc0OH5
 llave_cifrada = Wtk3p5/xjiuvBifNw+/wvd/7EAEfTDoVSz/2AtuR6fN5n6up02PeNpSdzr8BgGuy
 iteraciones = 600000
+
+[USUARIO servicios-generales]
+nombre = Area -servicios-generales
+rol = reporte
+sal = JuaO713FBDE4yTSjHLNNbQ==
+iv = 5JlbT0GABfW/M2jM
+llave_cifrada = vPe+dKIFTuZP43ich9lj691Zg49Q9bICrYRuLbNuUDoHga4RXIswQ8C+0jzytoTj
+iteraciones = 600000
