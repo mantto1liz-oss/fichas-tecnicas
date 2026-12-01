@@ -188,6 +188,16 @@ async function aBitacora(t){
 }
 
 /* ── Vistas ── */
+/* ── Avisos al celular (app ntfy, canal de mantenimiento) ── */
+var NTFY_CANAL='mlz-mto-p1-2i472m5z6z0d0u',WA=null;
+function avisar(o){
+  o.topic=NTFY_CANAL;o.click=location.origin+location.pathname+'?area='+encodeURIComponent(AREA);
+  return fetch('https://ntfy.sh',{method:'POST',body:JSON.stringify(o)}).then(function(r){return r.ok}).catch(function(){return false});
+}
+function waHTML(){
+  if(!WA)return '';
+  return '<div class="row"><a class="btn light sm" href="https://wa.me/?text='+encodeURIComponent(WA)+'" target="_blank" rel="noopener">Avisar también por WhatsApp</a><button class="btn light sm" data-a="wa-x">Cerrar</button></div>';
+}
 function heroHTML(){
   return '<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>'+esc(NOMBRE)+'</h1><span class="idb">'+esc(AREA)+'</span></div>'+
    '<div class="row">'+(SES?'<span class="who">'+esc(SES.nombre)+' · '+(SES.rol==='admin'?'Administrador':SES.rol==='tecnico'?'Técnico':SES.rol==='reporte'?'Solo tickets':'Usuario')+'</span><button class="btn light sm" data-a="salir">Salir</button>':'<button class="btn light sm" data-a="login">Entrar</button>')+'</div></section>';
@@ -261,7 +271,7 @@ function render(){
   if(vista==='login'){app.innerHTML=loginHTML();var u=$('l-u');if(u&&!busy&&!u.value)u.focus();return}
   var keep={};['t-lugar','t-pri','t-desc','t-rep','sol'].forEach(function(i){var e=$(i);if(e)keep[i]=e.value});
   if(!SES){app.innerHTML=heroHTML()+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+nuevoHTML();return}
-  app.innerHTML=heroHTML()+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+kpisHTML()+nuevoHTML()+listaHTML()+
+  app.innerHTML=heroHTML()+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+waHTML()+kpisHTML()+nuevoHTML()+listaHTML()+
    '<div class="row" style="justify-content:space-between"><span class="meta">'+(ultimaCarga?'Actualizado '+ultimaCarga+(SES?' · en vivo':' · puede tardar 1-2 min en reflejar cambios'):'')+'</span><a class="meta" href="tickets.html">← Todas las áreas</a>'+(esReporte()?'':'<a class="meta" href="./?equipo='+encodeURIComponent(AREA)+'">Ver ficha y bitácora ↗</a>')+'<button class="btn light sm" data-a="recargar">↻ Actualizar</button></div>';
   Object.keys(keep).forEach(function(i){var e=$(i);if(e)e.value=keep[i]});
 }
@@ -297,17 +307,22 @@ document.addEventListener('submit',async function(ev){
     lugar=lugar.slice(0,MAX.lugar);desc=desc.slice(0,MAX.descripcion);rep=rep.slice(0,MAX.reporta);
     var folio='';
     var ok=await cambiar(function(l){folio=siguiente(l);l.push({folio:folio,estado:'Abierto',prioridad:pri,lugar:lugar,descripcion:desc,reporta:rep,creado:ahora(),creado_por:SES.u})},'Nuevo ticket','Ticket creado. Mantenimiento ya lo puede ver.');
-    if(ok){notice.t='Ticket '+folio+' creado. Mantenimiento ya lo puede ver.';['t-lugar','t-desc'].forEach(function(i){var e=$(i);if(e)e.value=''});var pr=$('t-pri');if(pr)pr.value='Media';tab='pend';render()}
+    if(ok){
+      var pn={Alta:5,Media:4,Baja:3}[pri]||4;
+      var av=await avisar({title:'Ticket '+folio+' · '+NOMBRE,message:'Prioridad '+pri+' · '+lugar+'\n'+desc+'\nReporta: '+rep,priority:pn,tags:[pri==='Alta'?'rotating_light':'warning']});
+      WA='⚠ Ticket '+folio+' · '+NOMBRE+'\nPrioridad '+pri+' · '+lugar+'\n'+desc+'\nReporta: '+rep+'\n'+location.origin+location.pathname+'?area='+AREA;
+      notice={ok:true,t:'Ticket '+folio+' creado. '+(av?'Ya se avisó a mantenimiento al celular.':'No se pudo enviar el aviso al celular; avisa por WhatsApp.')};['t-lugar','t-desc'].forEach(function(i){var e=$(i);if(e)e.value=''});var pr=$('t-pri');if(pr)pr.value='Media';tab='pend';render()}
   }
 });
 document.addEventListener('click',async function(ev){
   var b=ev.target.closest('[data-a]');if(!b||busy)return;var a=b.dataset.a,f=b.dataset.f;
   if(a==='login'){vista='login';notice=null;render()}
   else if(a==='volver'){vista='lista';notice=null;render()}
-  else if(a==='salir'){SES=null;guardarSesion();notice=null;cerrando=null;borrando=null;render()}
+  else if(a==='salir'){WA=null;SES=null;guardarSesion();notice=null;cerrando=null;borrando=null;render()}
   else if(a==='tab'){tab=b.dataset.v;render()}
+  else if(a==='wa-x'){WA=null;render()}
   else if(a==='recargar'){notice=null;cargar()}
-  else if(a==='tomar'&&puedeCerrar()){await cambiar(function(l){var t=l.find(function(x){return x.folio===f});if(!t)throw Object.assign(new Error('El ticket '+f+' ya no existe.'),{status:0});if(t.estado==='Abierto'){t.estado='En proceso';t.atiende=SES.nombre;t.inicio=ahora()}},'Atiende '+f,'Ticket '+f+' en proceso.')}
+  else if(a==='tomar'&&puedeCerrar()){var tk0=TK.find(function(x){return x.folio===f})||{};if(await cambiar(function(l){var t=l.find(function(x){return x.folio===f});if(!t)throw Object.assign(new Error('El ticket '+f+' ya no existe.'),{status:0});if(t.estado==='Abierto'){t.estado='En proceso';t.atiende=SES.nombre;t.inicio=ahora()}},'Atiende '+f,'Ticket '+f+' en proceso.'))avisar({title:'Ticket '+f+' en proceso · '+NOMBRE,message:'Lo atiende '+SES.nombre+' · '+(tk0.lugar||''),priority:2,tags:['hammer_and_wrench']})}
   else if(a==='cerrar'&&puedeCerrar()){cerrando=f;render();var s=$('sol');if(s)s.focus()}
   else if(a==='cerrar-no'){cerrando=null;render()}
   else if(a==='cerrar-ok'&&puedeCerrar()){
@@ -315,7 +330,7 @@ document.addEventListener('click',async function(ev){
     if(!sol){notice={ok:false,t:'Escribe qué se hizo para repararlo.'};render();return}
     sol=sol.slice(0,MAX.solucion);
     var ok=await cambiar(function(l){var t=l.find(function(x){return x.folio===f});if(!t)throw Object.assign(new Error('El ticket '+f+' ya no existe.'),{status:0});if(t.estado==='Realizado'){hecho=null;return}if(t){t.estado='Realizado';t.cierre=ahora();t.cerro_por=SES.u;t.solucion=sol;if(!t.atiende)t.atiende=SES.nombre;if(!t.inicio)t.inicio=t.cierre;hecho=Object.assign({},t)}},'Cierra '+f,'Ticket '+f+' realizado.');
-    if(ok){cerrando=null;if(bit&&hecho){try{await aBitacora(hecho);notice={ok:true,t:'Ticket '+f+' realizado y agregado a la bitácora.'}}catch(e){notice={ok:false,t:'El ticket quedó realizado, pero no se pudo agregar a la bitácora: '+errTxt(e)}}}render()}
+    if(ok){cerrando=null;if(hecho)avisar({title:'Ticket '+f+' realizado · '+NOMBRE,message:hecho.lugar+': '+hecho.solucion+' · '+SES.nombre,priority:2,tags:['white_check_mark']});if(bit&&hecho){try{await aBitacora(hecho);notice={ok:true,t:'Ticket '+f+' realizado y agregado a la bitácora.'}}catch(e){notice={ok:false,t:'El ticket quedó realizado, pero no se pudo agregar a la bitácora: '+errTxt(e)}}}render()}
   }
   else if(a==='borrar'&&SES&&SES.rol==='admin'){borrando=f;render()}
   else if(a==='borrar-no'){borrando=null;render()}
