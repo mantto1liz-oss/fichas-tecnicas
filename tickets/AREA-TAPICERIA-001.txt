@@ -1,15 +1,15 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-01 15:30
-# Abiertos: 4 · En proceso: 0 · Realizados: 2
+# Actualizado: 2026-12-01 15:33
+# Abiertos: 3 · En proceso: 0 · Realizados: 3
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0002 | Realizado   | Alta      | 2026-11-20 13:39 | Noe masca chicle
-# T-0006 | Abierto     | Alta      | 2026-12-01 15:13 | Buikdjrir
+# T-0006 | Realizado   | Alta      | 2026-12-01 15:13 | Buikdjrir
 # T-0007 | Abierto     | Alta      | 2026-12-01 15:17 | Costura
 # T-0008 | Abierto     | Media     | 2026-12-01 15:28 | Aduana
 # T-0009 | Abierto     | Alta      | 2026-12-01 15:30 | Khggg
@@ -46,13 +46,18 @@ solucion = A un chicle nuevo
 
 [TICKET 0006]
 folio = T-0006
-estado = Abierto
+estado = Realizado
 prioridad = Alta
 lugar = Buikdjrir
 descripcion = Pruebas
 reporta = Brandon
 creado = 2026-12-01 15:13
 creado_por = charlie
+atiende = Brandon
+inicio = 2026-12-01 15:33
+cierre = 2026-12-01 15:33
+cerro_por = brandon
+solucion = Le di el acceso a mi cuerpo a Charly
 
 [TICKET 0007]
 folio = T-0007
