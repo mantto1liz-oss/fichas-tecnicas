@@ -189,14 +189,14 @@ async function aBitacora(t){
 
 /* ── Vistas ── */
 /* ── Avisos al celular (app ntfy, canal de mantenimiento) ── */
-var NTFY_CANAL='mlz-mto-p1-2i472m5z6z0d0u',WA=null;
+var NTFY_CANAL='mlz-mto-p1-2i472m5z6z0d0u',WA=null,WA_NUM='523316064249';
 function avisar(o){
   o.topic=NTFY_CANAL;o.click=location.origin+location.pathname+'?area='+encodeURIComponent(AREA);
   return fetch('https://ntfy.sh',{method:'POST',body:JSON.stringify(o)}).then(function(r){return r.ok}).catch(function(){return false});
 }
 function waHTML(){
   if(!WA)return '';
-  return '<div class="row"><a class="btn light sm" href="https://wa.me/?text='+encodeURIComponent(WA)+'" target="_blank" rel="noopener">Avisar también por WhatsApp</a><button class="btn light sm" data-a="wa-x">Cerrar</button></div>';
+  return '<div class="card" style="border-color:#16a34a"><div class="card-b"><b>Falta un paso: avisa a mantenimiento</b><p class="help">Se abre WhatsApp con el mensaje listo. Solo pulsa <b>Enviar</b>.</p><div class="row"><a class="btn green" style="background:#16a34a" href="https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(WA)+'" target="_blank" rel="noopener">Enviar aviso por WhatsApp</a><button class="btn light sm" data-a="wa-x">Ya avisé</button></div></div></div>';
 }
 function heroHTML(){
   return '<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>'+esc(NOMBRE)+'</h1><span class="idb">'+esc(AREA)+'</span></div>'+
@@ -311,7 +311,7 @@ document.addEventListener('submit',async function(ev){
       var pn={Alta:5,Media:4,Baja:3}[pri]||4;
       var av=await avisar({title:'Ticket '+folio+' · '+NOMBRE,message:'Prioridad '+pri+' · '+lugar+'\n'+desc+'\nReporta: '+rep,priority:pn,tags:[pri==='Alta'?'rotating_light':'warning']});
       WA='⚠ Ticket '+folio+' · '+NOMBRE+'\nPrioridad '+pri+' · '+lugar+'\n'+desc+'\nReporta: '+rep+'\n'+location.origin+location.pathname+'?area='+AREA;
-      notice={ok:true,t:'Ticket '+folio+' creado. '+(av?'Ya se avisó a mantenimiento al celular.':'No se pudo enviar el aviso al celular; avisa por WhatsApp.')};['t-lugar','t-desc'].forEach(function(i){var e=$(i);if(e)e.value=''});var pr=$('t-pri');if(pr)pr.value='Media';tab='pend';render()}
+      notice={ok:true,t:'Ticket '+folio+' creado.'};['t-lugar','t-desc'].forEach(function(i){var e=$(i);if(e)e.value=''});var pr=$('t-pri');if(pr)pr.value='Media';tab='pend';render()}
   }
 });
 document.addEventListener('click',async function(ev){
