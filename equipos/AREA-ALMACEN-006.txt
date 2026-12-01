@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-ALMACEN-006 · Activides General
-# Actualizado: 13/11/2026, 9:22:49 a.m.
+# Actualizado: 1/12/2026, 11:25:38 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,5 +32,19 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# ---------------- ÍNDICE DE REGISTROS (1) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
+# 0001 | 2026-12-01 | Mantenimiento correctivo   | CARLOS GR
+
+[REGISTRO 0001]
+id = rmx4ywzhz
+fecha = 2026-12-01
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 11.23
+actividad = Inspección visual general
+actividad = Limpieza
+actividad = Impermeabilizar laminas y tornillos
+refacciones = Impermeabilizante,silicón, membrana
+observaciones = Queda a observación
