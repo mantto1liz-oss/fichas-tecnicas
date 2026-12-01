@@ -66,3 +66,13 @@ actividad = Se realizó reparación de bastón para la señora Adriana
 linea = 3
 operacion = 9
 observaciones = Queda en funcionamiento
+
+[REGISTRO 0003]
+id = tk-T-0001
+fecha = 2026-12-01
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+actividad = Ticket T-0001 · Falla lámpara: Hace corto
+observaciones = Solución: Se hizo el reemplazo de la lámpara · Reportó: Area-costura el 2026-12-01 16:51
