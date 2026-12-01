@@ -1,0 +1,20 @@
+# ==========================================================
+# TICKETS DE ALERTA · AREA-COSTURA-002 · Área de Costura
+# Estados: Abierto -> En proceso -> Realizado
+# Actualizado: 2026-12-01 16:51
+# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# ==========================================================
+
+# ---------------- ÍNDICE (1) ----------------
+# Folio  | Estado      | Prioridad | Creado           | Lugar
+# T-0001 | Abierto     | Baja      | 2026-12-01 16:51 | Falla lámpara
+
+[TICKET 0001]
+folio = T-0001
+estado = Abierto
+prioridad = Baja
+lugar = Falla lámpara
+descripcion = Hace corto
+reporta = Area-costura
+creado = 2026-12-01 16:51
+creado_por = supervisor-costura
