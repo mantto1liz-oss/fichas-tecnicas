@@ -250,3 +250,13 @@ horometro = 3
 actividad = Instalación
 actividad = Se instaló un toma corriente 220 para vaporera
 refacciones = Cable calibre 8 y clavija 220
+
+[REGISTRO 0015]
+id = tk-T-0001
+fecha = 2026-12-01
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+actividad = Ticket T-0001 · Linea 4 fuga de aire operacion 3: Fuga de aire comprimido
+observaciones = Solución: Se cambió manguera · Reportó: Charly el 2026-11-20 12:06
