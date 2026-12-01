@@ -57,3 +57,11 @@ sal = dzAjW+9AF/wLHlikOcQuSQ==
 iv = +6WTbEBw1azd8JCx
 llave_cifrada = 1EuNTvVZhBqOyjrzbQpB4km7gAKrMw13Qy+tWPkoVOp6EnU93wLusraOJ78+1D9q
 iteraciones = 600000
+
+[USUARIO supervisor-corte]
+nombre = Area-corte
+rol = reporte
+sal = Gd3OkvtTjSxccEIeDAV8xA==
+iv = P2L/abtnSR/E2pa3
+llave_cifrada = CuLBqVbIkqsH/DRjUdglQu7B/YRBveYDUzITDf3quhkfgHa0CYoZ27+lYhe8goie
+iteraciones = 600000
