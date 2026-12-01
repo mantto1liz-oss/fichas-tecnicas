@@ -34,14 +34,6 @@ iv = dIw6JxZESlVG7NPn
 llave_cifrada = 19ui8NmfWpjNG9cG0ATDkdbypDzpTZKnpk96AHBx/hyUCzljlGpWES3AjoORd295
 iteraciones = 600000
 
-[USUARIO costura]
-nombre = supervisor-costura
-rol = reporte
-sal = hlN3s8aYyiz4wHC01YXwuw==
-iv = fFUwEI0H5l5owoA6
-llave_cifrada = ApJFQkBiG1mN3IBe1BmGh3WuTGOfv9Toes98diAEHun4hzeP/NqmwpWFcYiOfzoG
-iteraciones = 600000
-
 [USUARIO llenado]
 nombre = Supervisor-llenado
 rol = reporte
