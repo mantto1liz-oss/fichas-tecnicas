@@ -192,8 +192,10 @@ function heroHTML(){
   return '<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>'+esc(NOMBRE)+'</h1><span class="idb">'+esc(AREA)+'</span></div>'+
    '<div class="row">'+(SES?'<span class="who">'+esc(SES.nombre)+' · '+(SES.rol==='admin'?'Administrador':SES.rol==='tecnico'?'Técnico':SES.rol==='reporte'?'Solo tickets':'Usuario')+'</span><button class="btn light sm" data-a="salir">Salir</button>':'<button class="btn light sm" data-a="login">Entrar</button>')+'</div></section>';
 }
+function esReporte(){return !!(SES&&SES.rol==='reporte')}
+function visibles(){if(!SES)return [];if(esReporte())return TK.filter(function(t){return t.creado_por===SES.u});return TK}
 function kpisHTML(){
-  var a=TK.filter(function(t){return t.estado==='Abierto'}).length,p=TK.filter(function(t){return t.estado==='En proceso'}).length,r=TK.filter(function(t){return t.estado==='Realizado'}).length;
+  var TK=visibles();var a=TK.filter(function(t){return t.estado==='Abierto'}).length,p=TK.filter(function(t){return t.estado==='En proceso'}).length,r=TK.filter(function(t){return t.estado==='Realizado'}).length;
   return '<div class="kpis"><div class="kpi a"><b>'+a+'</b><span>Abiertos</span></div><div class="kpi p"><b>'+p+'</b><span>En proceso</span></div><div class="kpi r"><b>'+r+'</b><span>Realizados</span></div></div>';
 }
 function tkHTML(t){
@@ -213,15 +215,15 @@ function tkHTML(t){
   return h+'</div>';
 }
 function listaHTML(){
-  var l=TK.slice().reverse().filter(function(t){return tab==='todos'||(tab==='pend'?t.estado!=='Realizado':t.estado==='Realizado')});
+  var TK=visibles();var l=TK.slice().reverse().filter(function(t){return tab==='todos'||(tab==='pend'?t.estado!=='Realizado':t.estado==='Realizado')});
   var orden={Alta:0,Media:1,Baja:2};if(tab==='pend')l.sort(function(a,b){return (orden[a.prioridad]||1)-(orden[b.prioridad]||1)});
   function b(v,t){return '<button class="tab" data-a="tab" data-v="'+v+'" aria-pressed="'+(tab===v)+'">'+t+'</button>'}
-  return '<div class="card"><div class="card-h"><h2>Tickets</h2><div class="tabs">'+b('pend','Pendientes')+b('hechos','Realizados')+b('todos','Todos')+'</div></div>'+
+  return '<div class="card"><div class="card-h"><h2>'+(esReporte()?'Mis tickets':'Tickets')+'</h2><div class="tabs">'+b('pend','Pendientes')+b('hechos','Realizados')+b('todos','Todos')+'</div></div>'+
    (l.length?l.map(tkHTML).join(''):'<div class="empty">'+(tab==='pend'?'Sin alertas pendientes. Todo en orden.':'No hay tickets aquí todavía.')+'</div>')+'</div>';
 }
 function nuevoHTML(){
   if(SES&&!puedeCrear())return '';
-  if(!SES)return '<div class="card"><div class="card-b"><b>¿Algo falla en '+esc(NOMBRE)+'?</b><p class="help">Para levantar un ticket entra con el usuario autorizado para reportar, o avisa a mantenimiento.</p><div class="row"><button class="btn red" data-a="login">⚠ Reportar una falla</button></div></div></div>';
+  if(!SES)return '<div class="card"><div class="card-b"><b>¿Algo falla en '+esc(NOMBRE)+'?</b><p class="help">Para levantar un ticket o ver el estado de los tuyos, entra con tu usuario. Si no tienes, avisa a mantenimiento.</p><div class="row"><button class="btn red" data-a="login">⚠ Reportar una falla</button></div></div></div>';
   return '<form class="card" id="nf" novalidate><div class="card-h"><h2>⚠ Nuevo ticket de alerta</h2></div><div class="card-b">'+
    '<div class="fgrid"><div class="f"><label for="t-lugar">Máquina o lugar</label><input id="t-lugar" maxlength="80" placeholder="Ej. Máquina de coser #4, grapadora línea 2"></div>'+
    '<div class="f"><label for="t-pri">Prioridad</label><select id="t-pri"><option>Alta</option><option selected>Media</option><option>Baja</option></select></div></div>'+
@@ -249,7 +251,8 @@ async function cargarLista(){
 function listaAreasHTML(){
   var h='<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>Elige el área</h1></div></section>';
   if(!LISTA)return h+'<div class="empty">Cargando áreas…</div>';
-  return h+'<div class="card">'+LISTA.map(function(a){return '<a class="tk" style="text-decoration:none;color:inherit" href="?area='+encodeURIComponent(a.id)+'"><div class="tk-top"><b>'+esc(a.nombre)+'</b><span class="folio meta">'+esc(a.id)+'</span>'+(a.ab?'<span class="pill st-Abierto">'+a.ab+(a.ab===1?' abierto':' abiertos')+'</span>':'')+(a.pr?'<span class="pill st-En">'+a.pr+' en proceso</span>':'')+(!a.ab&&!a.pr?'<span class="pill st-Realizado">Sin pendientes</span>':'')+'</div></a>'}).join('')+'</div>';
+  var L=(!SES||esReporte())?LISTA.slice().sort(function(x,y){return x.nombre.localeCompare(y.nombre)}):LISTA;
+  return h+'<div class="card">'+L.map(function(a){return '<a class="tk" style="text-decoration:none;color:inherit" href="?area='+encodeURIComponent(a.id)+'"><div class="tk-top"><b>'+esc(a.nombre)+'</b><span class="folio meta">'+esc(a.id)+'</span>'+(!SES||esReporte()?'':(a.ab?'<span class="pill st-Abierto">'+a.ab+(a.ab===1?' abierto':' abiertos')+'</span>':'')+(a.pr?'<span class="pill st-En">'+a.pr+' en proceso</span>':'')+(!a.ab&&!a.pr?'<span class="pill st-Realizado">Sin pendientes</span>':''))+'</div></a>'}).join('')+'</div>';
 }
 function render(){
   var app=$('app');
@@ -257,8 +260,9 @@ function render(){
   if(!CFG&&!TK.length&&vista==='carga'){app.innerHTML='<div class="empty">Cargando tickets…</div>';return}
   if(vista==='login'){app.innerHTML=loginHTML();var u=$('l-u');if(u&&!busy&&!u.value)u.focus();return}
   var keep={};['t-lugar','t-pri','t-desc','t-rep','sol'].forEach(function(i){var e=$(i);if(e)keep[i]=e.value});
+  if(!SES){app.innerHTML=heroHTML()+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+nuevoHTML();return}
   app.innerHTML=heroHTML()+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+kpisHTML()+nuevoHTML()+listaHTML()+
-   '<div class="row" style="justify-content:space-between"><span class="meta">'+(ultimaCarga?'Actualizado '+ultimaCarga+(SES?' · en vivo':' · puede tardar 1-2 min en reflejar cambios'):'')+'</span><a class="meta" href="tickets.html">← Todas las áreas</a><a class="meta" href="./?equipo='+encodeURIComponent(AREA)+'">Ver ficha y bitácora ↗</a><button class="btn light sm" data-a="recargar">↻ Actualizar</button></div>';
+   '<div class="row" style="justify-content:space-between"><span class="meta">'+(ultimaCarga?'Actualizado '+ultimaCarga+(SES?' · en vivo':' · puede tardar 1-2 min en reflejar cambios'):'')+'</span><a class="meta" href="tickets.html">← Todas las áreas</a>'+(esReporte()?'':'<a class="meta" href="./?equipo='+encodeURIComponent(AREA)+'">Ver ficha y bitácora ↗</a>')+'<button class="btn light sm" data-a="recargar">↻ Actualizar</button></div>';
   Object.keys(keep).forEach(function(i){var e=$(i);if(e)e.value=keep[i]});
 }
 async function cargar(){
