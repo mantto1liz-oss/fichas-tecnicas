@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 30/11/2026, 2:39:17 p.m.
+# Actualizado: 1/12/2026, 9:56:46 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (12) ----------------
+# ---------------- ÍNDICE DE REGISTROS (13) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -49,6 +49,7 @@ nombre_operdor = Nombre operdor |
 # 0010 | 2026-11-27 | Mantenimiento correctivo   | Benito Sanchez
 # 0011 | 2026-11-27 | Mantenimiento correctivo   | Benito Sanchez
 # 0012 | 2026-11-30 | Mantenimiento correctivo   | Benito Sanchez
+# 0013 | 2026-12-01 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -221,3 +222,19 @@ actividad = Inspección visual general
 actividad = Reparación
 actividad = Se realizó afilado de 2 pz de tijeras
 observaciones = Quedan en buen funcionamiento
+
+[REGISTRO 0013]
+id = rmx4vqpch
+fecha = 2026-12-01
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 8.3
+actividad = Inspección visual general
+actividad = Reparación
+actividad = Instalación
+actividad = Se realizaron bases para anclar al suelo y sujetar los carros porta rollos
+linea = 2.......3
+operacion = 5
+refacciones = Tubular de 1” solera 1” y soldadura
+observaciones = Quedan en excelentes condiciones
