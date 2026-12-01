@@ -52,3 +52,4 @@ CGR-VAP001 = VAPORERAS | Planta 1 | ITALIANA- JIFFY
 CGR-VEN-001 = Ventiladores Industriales | Tapicería / Llenado / Corte / Empaque / Costura | Ventilación
 AREA-SALA-EXHIBICION-008 = Sala de exhibición | Planta 1 · Sala de exhibición | Servicios generales · Pre-Expo
 AREA-OFICINAS-009 = Oficinas | Planta 1 · Oficinas | Servicios generales
+AREA-INGENIERIA-010 = Ingeniería | Planta 1 · Ingeniería | Servicios generales
