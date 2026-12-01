@@ -260,3 +260,13 @@ usuario = charlie
 horometro = 
 actividad = Ticket T-0001 · Linea 4 fuga de aire operacion 3: Fuga de aire comprimido
 observaciones = Solución: Se cambió manguera · Reportó: Charly el 2026-11-20 12:06
+
+[REGISTRO 0016]
+id = tk-T-0006
+fecha = 2026-12-01
+tipo = Mantenimiento correctivo
+tecnico = Brandon
+usuario = brandon
+horometro = 
+actividad = Ticket T-0006 · Buikdjrir: Pruebas
+observaciones = Solución: Le di el acceso a mi cuerpo a Charly · Reportó: Brandon el 2026-12-01 15:13
