@@ -73,3 +73,11 @@ sal = pjtxPVqOds1JDfAATjb+aA==
 iv = KBz1N/9ubfRBDD9X
 llave_cifrada = AxQv1vnLpiNzKDQSgXC/7BjffNBuDJeqTtpQHaDanv+a625fvBkQWMHHoQTTgxm/
 iteraciones = 600000
+
+[USUARIO miguel-parra-dis]
+nombre = Area-diseño
+rol = reporte
+sal = ImPLffMZpGELJkpX8/4P+Q==
+iv = 4aGDQ31txIiN5Mf4
+llave_cifrada = UhwcEDzKn9dQMuzDpFlmhy33mnmqhITlMWu/DRaVJryzMEAJFvLgqnovOUB/CZ4Q
+iteraciones = 600000
