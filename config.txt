@@ -89,3 +89,11 @@ sal = zPA+/7s5NHmD61JfdpNHLw==
 iv = 2kAMBMECwR6/DFG8
 llave_cifrada = ijTQ1l49qc/PrrhXuo6nszUi80uwLenK7ZRQTqKPc0nyAaUxCGe1WmRqxTcaNiGo
 iteraciones = 600000
+
+[USUARIO ingenieria-2026]
+nombre = Area-ingenieria
+rol = reporte
+sal = GWQsPlO1JLYWeIEgI0utdg==
+iv = PRekgiqHbSTUelMz
+llave_cifrada = oVH7P1A/685BPWekys0LzAuUB3HKxbSdUZnwBMz4ElTzRpnrOaiwO+90uUGr7teZ
+iteraciones = 600000
