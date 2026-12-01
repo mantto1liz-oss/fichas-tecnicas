@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-LEC-002 · Cortadora Lectra iH8
-# Actualizado: 1/12/2026, 12:05:54 p.m.
+# Actualizado: 1/12/2026, 12:07:54 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -280,3 +280,4 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 12.05
 actividad = Solo revisión la operación la pone a funcionar
+observaciones = La máquina presenta la alerta 1/1/15/11/158 \nBarrera activada
