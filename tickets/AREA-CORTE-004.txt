@@ -1,20 +1,9 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-01 14:00
-# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# Actualizado: 2026-12-01 14:08
+# Abiertos: 0 · En proceso: 0 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (0) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Abierto     | Alta      | 2026-12-01 14:00 | Lectra ih8 presenta error 1/1/55/130
-
-[TICKET 0001]
-folio = T-0001
-estado = Abierto
-prioridad = Alta
-lugar = Lectra ih8 presenta error 1/1/55/130
-descripcion = Presentando error
-reporta = Area-corte
-creado = 2026-12-01 14:00
-creado_por = supervisor-corte
