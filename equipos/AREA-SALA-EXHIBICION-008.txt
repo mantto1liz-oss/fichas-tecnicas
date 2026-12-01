@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-SALA-EXHIBICION-008 · Sala de exhibición
-# Actualizado: 1/12/2026, 9:26:56 a.m.
+# Actualizado: 1/12/2026, 10:12:57 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -39,6 +39,8 @@ actividad = [Semestral] Pre-Expo: Instalación de contactos o extensiones provis
 actividad = [Semestral] Pre-Expo: Limpieza final y retiro de material de mantenimiento
 
 [LECTURAS]
+corriente_a = Corriente | A
+temperatura_c = Temperatura | °C
 
 # ---------------- UNIDADES / BOMBAS (2) ----------------
 [UNIDAD 01]
@@ -51,5 +53,19 @@ nombre = Expo Agosto
 ubicacion = Sala de exhibición
 notas = Trabajos de preparación antes de la Expo de agosto.
 
-# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# ---------------- ÍNDICE DE REGISTROS (1) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
+# 0001 | 2026-12-01 | Préstamo de herramienta    | Benito Sanchez
+
+[REGISTRO 0001]
+id = rmx4wbi8w
+fecha = 2026-12-01
+tipo = Préstamo de herramienta
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 9
+actividad = [Programado] Préstamo de herramienta (anotar herramienta, a quién y fecha de devolución en observaciones)
+actividad = Se instala extensión eléctrica 127v.
+corriente_a = 127
+refacciones = Extensión
+observaciones = Se presta a Lety Luna para visita de four hands
