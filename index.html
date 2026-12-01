@@ -1319,7 +1319,17 @@ function permitido(v){
 }
 function render(){
   var app=$('app'),panel=enPanel();
-  document.title=EQ&&EQID?(EQ.equipo.id+' · '+EQ.equipo.nombre):'Fichas Técnicas de Mantenimiento';tkTitulo=document.title;if(TKS)actualizarBadge();if(verTickets()&&!tkTimer&&CAT.length)setTimeout(tkArrancar,0);
+  document.title=EQ&&EQID?(EQ.equipo.id+' · '+EQ.equipo.nombre):'Fichas Técnicas de Mantenimiento';tkTitulo=document.title;if(TKS)actualizarBadge();
+  if(esReporte()){
+    var ar=EQID&&/^AREA-/.test(EQID)?'?area='+encodeURIComponent(EQID):'';
+    document.title='Tickets de alerta';
+    app.innerHTML='<div class="loading" style="min-height:100vh;padding:24px max(16px,env(safe-area-inset-left,0px))"><div class="card" style="max-width:420px;width:100%;text-align:left"><div class="card-b" style="display:grid;gap:14px">'+
+      '<div class="logo">'+ic('alert')+'</div><h2 style="margin:0">Hola, '+esc(String(SES.nombre).split(/\s+/)[0])+'</h2>'+
+      '<p class="help" style="margin:0">Tu usuario es solo para levantar tickets de fallas y ver el estado de los tuyos.</p>'+
+      '<a class="btn" style="justify-content:center;background:#b91c1c" href="tickets.html'+ar+'">'+ic('alert')+'Levantar un ticket</a>'+
+      '<button class="btn light" data-act="logout">'+ic('out')+'Cerrar sesión</button></div></div></div>';
+    lastKey=null;return;
+  }if(verTickets()&&!tkTimer&&CAT.length)setTimeout(tkArrancar,0);
   if(cargando&&!CFG&&!CAT.length){
     app.innerHTML='<div class="loading"><div><div class="logo">'+ic('bolt')+'</div>Cargando fichas…</div></div>';lastKey=null;return;
   }
