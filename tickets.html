@@ -138,6 +138,7 @@ async function leerFresco(path){
   return txtFetch(path);
 }
 function puedeCerrar(){return SES&&(SES.rol==='admin'||SES.rol==='tecnico')}
+function puedeCrear(){return !!(SES&&(SES.rol==='admin'||SES.rol==='reporte'))}
 
 /* ── Archivo tickets/<AREA>.txt ── */
 var CAMPOS=['folio','estado','prioridad','lugar','descripcion','reporta','creado','creado_por','atiende','inicio','cierre','cerro_por','solucion'];
@@ -189,7 +190,7 @@ async function aBitacora(t){
 /* ── Vistas ── */
 function heroHTML(){
   return '<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>'+esc(NOMBRE)+'</h1><span class="idb">'+esc(AREA)+'</span></div>'+
-   '<div class="row">'+(SES?'<span class="who">'+esc(SES.nombre)+' · '+(SES.rol==='admin'?'Administrador':SES.rol==='tecnico'?'Técnico':'Usuario')+'</span><button class="btn light sm" data-a="salir">Salir</button>':'<button class="btn light sm" data-a="login">Entrar</button>')+'</div></section>';
+   '<div class="row">'+(SES?'<span class="who">'+esc(SES.nombre)+' · '+(SES.rol==='admin'?'Administrador':SES.rol==='tecnico'?'Técnico':SES.rol==='reporte'?'Solo tickets':'Usuario')+'</span><button class="btn light sm" data-a="salir">Salir</button>':'<button class="btn light sm" data-a="login">Entrar</button>')+'</div></section>';
 }
 function kpisHTML(){
   var a=TK.filter(function(t){return t.estado==='Abierto'}).length,p=TK.filter(function(t){return t.estado==='En proceso'}).length,r=TK.filter(function(t){return t.estado==='Realizado'}).length;
@@ -219,7 +220,8 @@ function listaHTML(){
    (l.length?l.map(tkHTML).join(''):'<div class="empty">'+(tab==='pend'?'Sin alertas pendientes. Todo en orden.':'No hay tickets aquí todavía.')+'</div>')+'</div>';
 }
 function nuevoHTML(){
-  if(!SES)return '<div class="card"><div class="card-b"><b>¿Algo falla en '+esc(NOMBRE)+'?</b><p class="help">Para levantar un ticket entra con tu usuario. Si no tienes, avisa a tu supervisor o a mantenimiento.</p><div class="row"><button class="btn red" data-a="login">⚠ Reportar una falla</button></div></div></div>';
+  if(SES&&!puedeCrear())return '';
+  if(!SES)return '<div class="card"><div class="card-b"><b>¿Algo falla en '+esc(NOMBRE)+'?</b><p class="help">Para levantar un ticket entra con el usuario autorizado para reportar, o avisa a mantenimiento.</p><div class="row"><button class="btn red" data-a="login">⚠ Reportar una falla</button></div></div></div>';
   return '<form class="card" id="nf" novalidate><div class="card-h"><h2>⚠ Nuevo ticket de alerta</h2></div><div class="card-b">'+
    '<div class="fgrid"><div class="f"><label for="t-lugar">Máquina o lugar</label><input id="t-lugar" maxlength="80" placeholder="Ej. Máquina de coser #4, grapadora línea 2"></div>'+
    '<div class="f"><label for="t-pri">Prioridad</label><select id="t-pri"><option>Alta</option><option selected>Media</option><option>Baja</option></select></div></div>'+
@@ -233,18 +235,36 @@ function loginHTML(){
    '<div class="fgrid"><div class="f"><label for="l-u">Usuario</label><input id="l-u" autocapitalize="off" autocomplete="username"></div><div class="f"><label for="l-p">Contraseña</label><input id="l-p" type="password" autocomplete="current-password"></div></div>'+
    '<div class="row"><button class="btn" type="submit"'+(busy?' disabled':'')+'>'+(busy?'<i class="spin"></i>Verificando…':'Entrar')+'</button><button class="btn light" type="button" data-a="volver">Volver</button></div></div></form>';
 }
+var AREAS_N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería'};
+function nombreArea(id){var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
+var LISTA=null;
+async function cargarLista(){
+  var cat=await txtFetch('equipos.txt').catch(function(){return null});
+  var ids=cat?(cat.match(/^AREA-[A-Z0-9-]+(?=\s*=)/gm)||[]):[];
+  var res=await Promise.all(ids.map(function(id){return txtFetch(DIR_T+id+'.txt').catch(function(){return null})}));
+  LISTA=ids.map(function(id,i){var l=res[i]?leerTickets(res[i]):[];return {id:id,nombre:nombreArea(id),ab:l.filter(function(t){return t.estado==='Abierto'}).length,pr:l.filter(function(t){return t.estado==='En proceso'}).length,tot:l.length}})
+   .sort(function(a,b){return (b.ab+b.pr)-(a.ab+a.pr)||a.nombre.localeCompare(b.nombre)});
+  document.title='Tickets de alerta · Planta 1';render();
+}
+function listaAreasHTML(){
+  var h='<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>Elige el área</h1></div></section>';
+  if(!LISTA)return h+'<div class="empty">Cargando áreas…</div>';
+  return h+'<div class="card">'+LISTA.map(function(a){return '<a class="tk" style="text-decoration:none;color:inherit" href="?area='+encodeURIComponent(a.id)+'"><div class="tk-top"><b>'+esc(a.nombre)+'</b><span class="folio meta">'+esc(a.id)+'</span>'+(a.ab?'<span class="pill st-Abierto">'+a.ab+(a.ab===1?' abierto':' abiertos')+'</span>':'')+(a.pr?'<span class="pill st-En">'+a.pr+' en proceso</span>':'')+(!a.ab&&!a.pr?'<span class="pill st-Realizado">Sin pendientes</span>':'')+'</div></a>'}).join('')+'</div>';
+}
 function render(){
   var app=$('app');
+  if(vista==='areas'){app.innerHTML=listaAreasHTML();return}
   if(!CFG&&!TK.length&&vista==='carga'){app.innerHTML='<div class="empty">Cargando tickets…</div>';return}
   if(vista==='login'){app.innerHTML=loginHTML();var u=$('l-u');if(u&&!busy&&!u.value)u.focus();return}
   var keep={};['t-lugar','t-pri','t-desc','t-rep','sol'].forEach(function(i){var e=$(i);if(e)keep[i]=e.value});
   app.innerHTML=heroHTML()+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+kpisHTML()+nuevoHTML()+listaHTML()+
-   '<div class="row" style="justify-content:space-between"><span class="meta">'+(ultimaCarga?'Actualizado '+ultimaCarga+(SES?' · en vivo':' · puede tardar 1-2 min en reflejar cambios'):'')+'</span><a class="meta" href="./?equipo='+encodeURIComponent(AREA)+'">Ver ficha y bitácora de '+esc(AREA)+' ↗</a><button class="btn light sm" data-a="recargar">↻ Actualizar</button></div>';
+   '<div class="row" style="justify-content:space-between"><span class="meta">'+(ultimaCarga?'Actualizado '+ultimaCarga+(SES?' · en vivo':' · puede tardar 1-2 min en reflejar cambios'):'')+'</span><a class="meta" href="tickets.html">← Todas las áreas</a><a class="meta" href="./?equipo='+encodeURIComponent(AREA)+'">Ver ficha y bitácora ↗</a><button class="btn light sm" data-a="recargar">↻ Actualizar</button></div>';
   Object.keys(keep).forEach(function(i){var e=$(i);if(e)e.value=keep[i]});
 }
 async function cargar(){
   var p=new URLSearchParams(location.search);
-  AREA=String(p.get('area')||p.get('equipo')||'AREA-TAPICERIA-001').toUpperCase().replace(/[^A-Z0-9-]/g,'').slice(0,30);
+  AREA=String(p.get('area')||p.get('equipo')||'').toUpperCase().replace(/[^A-Z0-9-]/g,'').slice(0,40);
+  if(!/^AREA-/.test(AREA)){vista='areas';render();cargarLista();return}
   var r=await Promise.all([CFG?null:txtFetch(F_CONFIG).catch(function(){return null}),NOMBRE?null:txtFetch('equipos.txt').catch(function(){return null})]);
   if(r[0])CFG=leerConfig(r[0]);
   var tt=await leerFresco(DIR_T+AREA+'.txt').catch(function(){return undefined});
@@ -252,7 +272,7 @@ async function cargar(){
   ultimaCarga=ahora().slice(11);
   r=[null,null,r[1]];
   if(!NOMBRE)NOMBRE=AREA;if(r[2]){var m=r[2].match(new RegExp('^'+AREA+'\\s*=\\s*([^|\\r\\n]*)','m'));if(m)NOMBRE=m[1].trim()}
-  var ar=AREA.match(/^AREA-([A-Z]+)/);if(ar){var N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques'};NOMBRE='Área de '+(N[ar[1]]||ar[1].charAt(0)+ar[1].slice(1).toLowerCase())}
+  NOMBRE=nombreArea(AREA);
   document.title='Tickets · '+NOMBRE;
   if(vista!=='login')vista='lista';render();
   clearInterval(timer);timer=setInterval(function(){if(document.visibilityState==='visible'&&!busy&&vista==='lista'&&!cerrando&&!borrando)cargar()},60000);
@@ -267,7 +287,7 @@ document.addEventListener('submit',async function(ev){
     try{SES=await entrar(u,pw);guardarSesion();vista='lista';notice={ok:true,t:'Bienvenido, '+SES.nombre+'.'}}catch(e){notice={ok:false,t:'Usuario o contraseña incorrectos.'}}
     busy=false;if(SES)await cargar();else render();
   }
-  if(ev.target.id==='nf'){
+  if(ev.target.id==='nf'&&puedeCrear()){
     var lugar=$('t-lugar').value.trim(),desc=$('t-desc').value.trim(),rep=$('t-rep').value.trim(),pri=$('t-pri').value;
     if(!lugar||!desc||!rep){notice={ok:false,t:'Llena máquina o lugar, qué falla y quién reporta.'};render();return}
     lugar=lugar.slice(0,MAX.lugar);desc=desc.slice(0,MAX.descripcion);rep=rep.slice(0,MAX.reporta);
