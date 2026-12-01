@@ -81,3 +81,11 @@ sal = 1mndutkY9ofowxfGrjjfpw==
 iv = kYabO+UnHRPhPEP/
 llave_cifrada = gxyLXxB5NVMcPmORZswwxMgXnPT3FlOCwZSRr4g83Gcw9WnHNTTydYvXFO4dBZRo
 iteraciones = 600000
+
+[USUARIO supervisor-embarques]
+nombre = Area-embarques
+rol = reporte
+sal = zPA+/7s5NHmD61JfdpNHLw==
+iv = 2kAMBMECwR6/DFG8
+llave_cifrada = ijTQ1l49qc/PrrhXuo6nszUi80uwLenK7ZRQTqKPc0nyAaUxCGe1WmRqxTcaNiGo
+iteraciones = 600000
