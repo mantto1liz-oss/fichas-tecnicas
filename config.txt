@@ -66,14 +66,6 @@ iv = P2L/abtnSR/E2pa3
 llave_cifrada = CuLBqVbIkqsH/DRjUdglQu7B/YRBveYDUzITDf3quhkfgHa0CYoZ27+lYhe8goie
 iteraciones = 600000
 
-[USUARIO supervisor-almacen]
-nombre = Area-almacen
-rol = tecnico
-sal = pjtxPVqOds1JDfAATjb+aA==
-iv = KBz1N/9ubfRBDD9X
-llave_cifrada = AxQv1vnLpiNzKDQSgXC/7BjffNBuDJeqTtpQHaDanv+a625fvBkQWMHHoQTTgxm/
-iteraciones = 600000
-
 [USUARIO supervisor-dise]
 nombre = Area-diseño
 rol = reporte
