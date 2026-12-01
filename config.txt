@@ -73,3 +73,11 @@ sal = pjtxPVqOds1JDfAATjb+aA==
 iv = KBz1N/9ubfRBDD9X
 llave_cifrada = AxQv1vnLpiNzKDQSgXC/7BjffNBuDJeqTtpQHaDanv+a625fvBkQWMHHoQTTgxm/
 iteraciones = 600000
+
+[USUARIO supervisor-dise]
+nombre = Area-diseño
+rol = reporte
+sal = 1mndutkY9ofowxfGrjjfpw==
+iv = kYabO+UnHRPhPEP/
+llave_cifrada = gxyLXxB5NVMcPmORZswwxMgXnPT3FlOCwZSRr4g83Gcw9WnHNTTydYvXFO4dBZRo
+iteraciones = 600000
