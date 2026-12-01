@@ -50,3 +50,5 @@ CGR-TAB-001 = Tableros Eléctricos | Todas las áreas (rotación mensual) | Tabl
 CGR-TRF-001 = Transformador 500 kVA | Subestación Eléctrica · Planta 1 | Transformador
 CGR-VAP001 = VAPORERAS | Planta 1 | ITALIANA- JIFFY
 CGR-VEN-001 = Ventiladores Industriales | Tapicería / Llenado / Corte / Empaque / Costura | Ventilación
+AREA-SALA-EXHIBICION-008 = Sala de exhibición | Planta 1 · Sala de exhibición | Servicios generales · Pre-Expo
+AREA-OFICINAS-009 = Oficinas | Planta 1 · Oficinas | Servicios generales
