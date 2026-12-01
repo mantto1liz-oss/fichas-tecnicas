@@ -1,0 +1,20 @@
+# ==========================================================
+# TICKETS DE ALERTA · AREA-ALMACEN-006 · Área de Almacén
+# Estados: Abierto -> En proceso -> Realizado
+# Actualizado: 2026-12-01 17:23
+# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# ==========================================================
+
+# ---------------- ÍNDICE (1) ----------------
+# Folio  | Estado      | Prioridad | Creado           | Lugar
+# T-0001 | Abierto     | Alta      | 2026-12-01 17:23 | Monta
+
+[TICKET 0001]
+folio = T-0001
+estado = Abierto
+prioridad = Alta
+lugar = Monta
+descripcion = Frenos
+reporta = Area-almacen
+creado = 2026-12-01 17:23
+creado_por = supervisor-almacen
