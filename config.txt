@@ -41,3 +41,11 @@ sal = zXpTsGV41euq1fAEp6gGzA==
 iv = 58Zlb5g8mFMf7miJ
 llave_cifrada = fEUx4ReHKfa0XZDwBcP84u/Gx2HP0Rp44JMH3HVLXk7XcQDZjHZG9gVDVNnUjQvi
 iteraciones = 600000
+
+[USUARIO costura]
+nombre = supervisor-costura
+rol = reporte
+sal = hlN3s8aYyiz4wHC01YXwuw==
+iv = fFUwEI0H5l5owoA6
+llave_cifrada = ApJFQkBiG1mN3IBe1BmGh3WuTGOfv9Toes98diAEHun4hzeP/NqmwpWFcYiOfzoG
+iteraciones = 600000
