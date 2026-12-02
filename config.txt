@@ -105,3 +105,11 @@ sal = JuaO713FBDE4yTSjHLNNbQ==
 iv = 5JlbT0GABfW/M2jM
 llave_cifrada = vPe+dKIFTuZP43ich9lj691Zg49Q9bICrYRuLbNuUDoHga4RXIswQ8C+0jzytoTj
 iteraciones = 600000
+
+[USUARIO sala-exhibicion]
+nombre = Area-sala-exhibicion
+rol = reporte
+sal = Dvsh0wiViUM2fcL/casWFw==
+iv = 7wF+Oo8bUwLrBzb6
+llave_cifrada = BRWy8Qc25eeMhRCAWoe96MEU36JOqAoXp2uXutfmF7uDl/4qIwrz8ds0gW3KEEnH
+iteraciones = 600000
