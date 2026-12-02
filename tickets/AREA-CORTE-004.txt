@@ -1,14 +1,14 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 11:53
-# Abiertos: 1 · En proceso: 1 · Realizados: 0
+# Actualizado: 2026-12-02 12:44
+# Abiertos: 1 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Abierto     | Alta      | 2026-12-02 11:26 | LECTRA IQ80
-# T-0002 | En proceso  | Media     | 2026-12-02 11:52 | LECTRA IH8
+# T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
 
 [TICKET 0001]
 folio = T-0001
@@ -22,7 +22,7 @@ creado_por = supervisor-corte
 
 [TICKET 0002]
 folio = T-0002
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = LECTRA IH8
 descripcion = Tubo donde va insertado el papel perforado, presenta desgaste y al momento de quitar el obturador cuesta trabajo quitarlo
@@ -31,3 +31,6 @@ creado = 2026-12-02 11:52
 creado_por = supervisor-corte
 atiende = Benito Sanchez
 inicio = 2026-12-02 11:53
+cierre = 2026-12-02 12:44
+cerro_por = benito
+solucion = Se realizó pulido del tubo
