@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 14:40
-# Abiertos: 1 · En proceso: 1 · Realizados: 3
+# Actualizado: 2026-12-02 15:43
+# Abiertos: 0 · En proceso: 2 · Realizados: 3
 # ==========================================================
 
 # ---------------- ÍNDICE (5) ----------------
@@ -11,7 +11,7 @@
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
 # T-0004 | En proceso  | Media     | 2026-12-02 13:18 | Convellos
 # T-0005 | Realizado   | Media     | 2026-12-02 13:20 | Reparar 2 saca grapas
-# T-0006 | Abierto     | Media     | 2026-12-02 14:33 | Linea 3 banco 4
+# T-0006 | En proceso  | Media     | 2026-12-02 14:33 | Linea 3 banco 4
 
 [TICKET 0001]
 folio = T-0001
@@ -72,10 +72,12 @@ solucion = Se repararon los 2 saca grapas
 
 [TICKET 0006]
 folio = T-0006
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Linea 3 banco 4
 descripcion = Se le calló abrazadera ala manguera en la unión
 reporta = Area-tapiceria
 creado = 2026-12-02 14:33
 creado_por = supervisor-tapiceria
+atiende = CARLOS GR
+inicio = 2026-12-02 15:43
