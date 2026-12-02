@@ -1,20 +1,9 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-SALA-EXHIBICION-008 · Sala de exhibición
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 11:01
-# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# Actualizado: 2026-12-02 14:10
+# Abiertos: 0 · En proceso: 0 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (0) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Abierto     | Alta      | 2026-12-02 11:01 | Llantitas de carro
-
-[TICKET 0001]
-folio = T-0001
-estado = Abierto
-prioridad = Alta
-lugar = Llantitas de carro
-descripcion = Dañada
-reporta = Area-sala-exhibicion
-creado = 2026-12-02 11:01
-creado_por = sala-exhibicion
