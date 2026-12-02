@@ -1,22 +1,9 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-OFICINAS-009 · Oficinas
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 11:13
-# Abiertos: 0 · En proceso: 1 · Realizados: 0
+# Actualizado: 2026-12-02 14:33
+# Abiertos: 0 · En proceso: 0 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (0) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | En proceso  | Alta      | 2026-12-01 16:07 | Noe sistemas
-
-[TICKET 0001]
-folio = T-0001
-estado = En proceso
-prioridad = Alta
-lugar = Noe sistemas
-descripcion = Compu
-reporta = CARLOS GR
-creado = 2026-12-01 16:07
-creado_por = charlie
-atiende = CARLOS GR
-inicio = 2026-12-02 11:13
