@@ -2,13 +2,14 @@
 # TICKETS DE ALERTA · AREA-COSTURA-002 · Área de Costura
 # Estados: Abierto -> En proceso -> Realizado
 # Actualizado: 2026-12-02 11:22
-# Abiertos: 1 · En proceso: 0 · Realizados: 1
+# Abiertos: 2 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
-# ---------------- ÍNDICE (2) ----------------
+# ---------------- ÍNDICE (3) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Baja      | 2026-12-01 16:51 | Falla lámpara
 # T-0002 | Abierto     | Alta      | 2026-12-02 11:22 | Linea 1 operación 3
+# T-0003 | Abierto     | Media     | 2026-12-02 11:22 | Operación #4 de línea 1
 
 [TICKET 0001]
 folio = T-0001
@@ -32,5 +33,15 @@ prioridad = Alta
 lugar = Linea 1 operación 3
 descripcion = Maquina que baila
 reporta = Area-costura
+creado = 2026-12-02 11:22
+creado_por = supervisor-costura
+
+[TICKET 0003]
+folio = T-0003
+estado = Abierto
+prioridad = Media
+lugar = Operación #4 de línea 1
+descripcion = Cambiar mesa
+reporta = Area-costuramary
 creado = 2026-12-02 11:22
 creado_por = supervisor-costura
