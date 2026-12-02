@@ -1,14 +1,15 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 10:24
-# Abiertos: 1 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-02 13:17
+# Abiertos: 2 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
-# ---------------- ÍNDICE (2) ----------------
+# ---------------- ÍNDICE (3) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0002 | Abierto     | Alta      | 2026-12-02 10:24 | Manguera rota
+# T-0003 | Abierto     | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
 
 [TICKET 0001]
 folio = T-0001
@@ -33,4 +34,14 @@ lugar = Manguera rota
 descripcion = Fuga de aire
 reporta = Area-tapiceria
 creado = 2026-12-02 10:24
+creado_por = supervisor-tapiceria
+
+[TICKET 0003]
+folio = T-0003
+estado = Abierto
+prioridad = Media
+lugar = Colocar punta a cautín de lapiz
+descripcion = Punta desgastada,.ya no se atora en la base
+reporta = Area-tapiceria
+creado = 2026-12-02 13:17
 creado_por = supervisor-tapiceria
