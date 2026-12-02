@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 14:33
-# Abiertos: 1 · En proceso: 2 · Realizados: 2
+# Actualizado: 2026-12-02 14:40
+# Abiertos: 1 · En proceso: 1 · Realizados: 3
 # ==========================================================
 
 # ---------------- ÍNDICE (5) ----------------
@@ -10,7 +10,7 @@
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
 # T-0004 | En proceso  | Media     | 2026-12-02 13:18 | Convellos
-# T-0005 | En proceso  | Media     | 2026-12-02 13:20 | Reparar 2 saca grapas
+# T-0005 | Realizado   | Media     | 2026-12-02 13:20 | Reparar 2 saca grapas
 # T-0006 | Abierto     | Media     | 2026-12-02 14:33 | Linea 3 banco 4
 
 [TICKET 0001]
@@ -57,7 +57,7 @@ inicio = 2026-12-02 14:26
 
 [TICKET 0005]
 folio = T-0005
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Reparar 2 saca grapas
 descripcion = Desgastados por uso
@@ -66,6 +66,9 @@ creado = 2026-12-02 13:20
 creado_por = supervisor-tapiceria
 atiende = Brandon
 inicio = 2026-12-02 14:30
+cierre = 2026-12-02 14:40
+cerro_por = benito
+solucion = Se repararon los 2 saca grapas
 
 [TICKET 0006]
 folio = T-0006
