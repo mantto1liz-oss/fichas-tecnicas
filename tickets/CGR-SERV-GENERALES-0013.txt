@@ -1,13 +1,14 @@
 # ==========================================================
 # TICKETS DE ALERTA · CGR-SERV-GENERALES-0013 · Servicios Generales
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 13:20
-# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# Actualizado: 2026-12-02 13:27
+# Abiertos: 2 · En proceso: 0 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Abierto     | Media     | 2026-12-02 13:20 | Baños de almacén mujeres
+# T-0002 | Abierto     | Alta      | 2026-12-02 13:27 | Fukgeikgeuj
 
 [TICKET 0001]
 folio = T-0001
@@ -17,4 +18,14 @@ lugar = Baños de almacén mujeres
 descripcion = Fuga de agua
 reporta = Area -servicios-generales
 creado = 2026-12-02 13:20
+creado_por = servicios-generales
+
+[TICKET 0002]
+folio = T-0002
+estado = Abierto
+prioridad = Alta
+lugar = Fukgeikgeuj
+descripcion = Gjlgdvkjeh
+reporta = Area -servicios-generales
+creado = 2026-12-02 13:27
 creado_por = servicios-generales
