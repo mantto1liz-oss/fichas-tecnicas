@@ -1,14 +1,14 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-COSTURA-002 · Área de Costura
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 14:34
-# Abiertos: 0 · En proceso: 1 · Realizados: 1
+# Actualizado: 2026-12-02 15:43
+# Abiertos: 0 · En proceso: 0 · Realizados: 2
 # ==========================================================
 
 # ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Baja      | 2026-12-01 16:51 | Falla lámpara
-# T-0002 | En proceso  | Alta      | 2026-12-02 11:22 | Linea 1 operación 3
+# T-0002 | Realizado   | Alta      | 2026-12-02 11:22 | Linea 1 operación 3
 
 [TICKET 0001]
 folio = T-0001
@@ -27,7 +27,7 @@ solucion = Se hizo el reemplazo de la lámpara
 
 [TICKET 0002]
 folio = T-0002
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Linea 1 operación 3
 descripcion = Maquina que baila
@@ -36,3 +36,6 @@ creado = 2026-12-02 11:22
 creado_por = supervisor-costura
 atiende = CARLOS GR
 inicio = 2026-12-02 14:26
+cierre = 2026-12-02 15:43
+cerro_por = charlie
+solucion = Se le coloca abrazadera a manguera azul de un cuarto en la línea 4 operación 1
