@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 15:59
-# Abiertos: 0 · En proceso: 2 · Realizados: 4
+# Actualizado: 2026-12-02 17:10
+# Abiertos: 0 · En proceso: 1 · Realizados: 5
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
@@ -12,7 +12,7 @@
 # T-0004 | En proceso  | Media     | 2026-12-02 13:18 | Convellos
 # T-0005 | Realizado   | Media     | 2026-12-02 13:20 | Reparar 2 saca grapas
 # T-0006 | Realizado   | Media     | 2026-12-02 14:33 | Linea 3 banco 4
-# T-0007 | En proceso  | Media     | 2026-12-02 15:57 | Linea 2 banco 1
+# T-0007 | Realizado   | Media     | 2026-12-02 15:57 | Linea 2 banco 1
 
 [TICKET 0001]
 folio = T-0001
@@ -88,7 +88,7 @@ solucion = se colocó abrazadera a manguera azul de 1/4 línea 2 operación 1
 
 [TICKET 0007]
 folio = T-0007
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Linea 2 banco 1
 descripcion = Colocar abrazadera manguera azul
@@ -97,3 +97,6 @@ creado = 2026-12-02 15:57
 creado_por = supervisor-tapiceria
 atiende = CARLOS GR
 inicio = 2026-12-02 15:59
+cierre = 2026-12-02 17:10
+cerro_por = benito
+solucion = Se colocó una abrazadera y se añade un conector rápido y un niple con espiga
