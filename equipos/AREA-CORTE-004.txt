@@ -73,3 +73,13 @@ actividad = Reparación
 actividad = Se remplaza por piezas nuevas ya que las anteriores están completamente barridas
 refacciones = Un tope cónico de acero y un tope circular de acero con sus tornillos de alta
 observaciones = El tubo porta rollo de cartón ya está muy desgastado se va pedir uno para su futuro remplazo
+
+[REGISTRO 0004]
+id = tk-T-0002
+fecha = 2026-12-02
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+actividad = Ticket T-0002 · LECTRA IH8: Tubo donde va insertado el papel perforado, presenta desgaste y al momento de quitar el obturador cuesta trabajo quitarlo
+observaciones = Solución: Se realizó pulido del tubo · Reportó: Area-corte el 2026-12-02 11:52
