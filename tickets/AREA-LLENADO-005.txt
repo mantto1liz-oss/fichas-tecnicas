@@ -1,0 +1,20 @@
+# ==========================================================
+# TICKETS DE ALERTA · AREA-LLENADO-005 · Área de Llenado
+# Estados: Abierto -> En proceso -> Realizado
+# Actualizado: 2026-12-02 10:31
+# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# ==========================================================
+
+# ---------------- ÍNDICE (1) ----------------
+# Folio  | Estado      | Prioridad | Creado           | Lugar
+# T-0001 | Abierto     | Baja      | 2026-12-02 10:31 | Cerradora de asiento
+
+[TICKET 0001]
+folio = T-0001
+estado = Abierto
+prioridad = Baja
+lugar = Cerradora de asiento
+descripcion = Pedal dañado
+reporta = Area-llenado
+creado = 2026-12-02 10:31
+creado_por = supervisor-llenado
