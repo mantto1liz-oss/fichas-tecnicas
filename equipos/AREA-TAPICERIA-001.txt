@@ -316,3 +316,13 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0006 · Linea 3 banco 4: Se le calló abrazadera ala manguera en la unión · Solución: se colocó abrazadera a manguera azul de 1/4 línea 2 operación 1 · Reportó: Area-tapiceria el 2026-12-02 14:33
+
+[REGISTRO 0021]
+id = tk-T-0007
+fecha = 2026-12-02
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+actividad = Ticket T-0007 · Linea 2 banco 1: Colocar abrazadera manguera azul
+observaciones = Solución: Se colocó una abrazadera y se añade un conector rápido y un niple con espiga · Reportó: Area-tapiceria el 2026-12-02 15:57
