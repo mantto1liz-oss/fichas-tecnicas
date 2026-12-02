@@ -295,3 +295,13 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0003 · Colocar punta a cautín de lapiz: Punta desgastada,.ya no se atora en la base · Solución: Se colocó un clavo y quedó funcionando · Reportó: Area-tapiceria el 2026-12-02 13:17
+
+[REGISTRO 0019]
+id = tk-T-0005
+fecha = 2026-12-02
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+actividad = Ticket T-0005 · Reparar 2 saca grapas: Desgastados por uso
+observaciones = Solución: Se repararon los 2 saca grapas · Reportó: Area-tapiceria el 2026-12-02 13:20
