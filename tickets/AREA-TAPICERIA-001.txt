@@ -1,16 +1,17 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 13:18
-# Abiertos: 3 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-02 13:20
+# Abiertos: 4 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
-# ---------------- ÍNDICE (4) ----------------
+# ---------------- ÍNDICE (5) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0002 | Abierto     | Alta      | 2026-12-02 10:24 | Manguera rota
 # T-0003 | Abierto     | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
 # T-0004 | Abierto     | Media     | 2026-12-02 13:18 | Convellos
+# T-0005 | Abierto     | Media     | 2026-12-02 13:20 | Reparar 2 saca grapas
 
 [TICKET 0001]
 folio = T-0001
@@ -55,4 +56,14 @@ lugar = Convellos
 descripcion = Se retiraron con ellos de la línea 2 para colocar banco de tapicería.\n\nLos tenemos en la línea 5 pero obstruyen el paso de casco, hule espuma y tapiz.
 reporta = Area-tapiceria
 creado = 2026-12-02 13:18
+creado_por = supervisor-tapiceria
+
+[TICKET 0005]
+folio = T-0005
+estado = Abierto
+prioridad = Media
+lugar = Reparar 2 saca grapas
+descripcion = Desgastados por uso
+reporta = Area-tapiceria
+creado = 2026-12-02 13:20
 creado_por = supervisor-tapiceria
