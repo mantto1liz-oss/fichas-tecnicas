@@ -326,3 +326,13 @@ usuario = benito
 horometro = 
 actividad = Ticket T-0007 · Linea 2 banco 1: Colocar abrazadera manguera azul
 observaciones = Solución: Se colocó una abrazadera y se añade un conector rápido y un niple con espiga · Reportó: Area-tapiceria el 2026-12-02 15:57
+
+[REGISTRO 0022]
+id = tk-T-0008
+fecha = 2026-12-03
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+actividad = Ticket T-0008 · Manguera: Fuga de aire\nLínea 3 banco 5 con Leo
+observaciones = Solución: Se realizó el reemplazo de conector rápido con espiga y una abrazadera · Reportó: Area-tapiceria el 2026-12-03 08:23
