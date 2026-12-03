@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 2/12/2026, 3:46:45 p.m.
+# Actualizado: 3/12/2026, 3:32:23 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (20) ----------------
+# ---------------- ÍNDICE DE REGISTROS (23) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -57,6 +57,9 @@ nombre_operdor = Nombre operdor |
 # 0018 | 2026-12-02 | Mantenimiento correctivo   | CARLOS GR
 # 0019 | 2026-12-02 | Mantenimiento correctivo   | Benito Sanchez
 # 0020 | 2026-12-02 | Mantenimiento correctivo   | CARLOS GR
+# 0021 | 2026-12-02 | Mantenimiento correctivo   | Benito Sanchez
+# 0022 | 2026-12-03 | Mantenimiento correctivo   | Benito Sanchez
+# 0023 | 2026-12-03 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -336,3 +339,12 @@ usuario = benito
 horometro = 
 actividad = Ticket T-0008 · Manguera: Fuga de aire\nLínea 3 banco 5 con Leo
 observaciones = Solución: Se realizó el reemplazo de conector rápido con espiga y una abrazadera · Reportó: Area-tapiceria el 2026-12-03 08:23
+
+[REGISTRO 0023]
+id = tk-T-0004-mx82m0wz
+fecha = 2026-12-03
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0004 · Convellos: Se retiraron con ellos de la línea 2 para colocar banco de tapicería.\n\nLos tenemos en la línea 5 pero obstruyen el paso de casco, hule espuma y tapiz. · Solución: Se retira de la línea 5  y se coloca afuera de manera que no les estobe · Reportó: Area-tapiceria el 2026-12-02 13:18
