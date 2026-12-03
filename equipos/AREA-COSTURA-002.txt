@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-COSTURA-002 · Activides General
-# Actualizado: 2/12/2026, 3:43:59 p.m.
+# Actualizado: 3/12/2026, 11:02:14 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,12 +35,13 @@ linea = Linea# |
 operacion = Operacion# | 
 nombre_operador = nombre operador | 
 
-# ---------------- ÍNDICE DE REGISTROS (4) ----------------
+# ---------------- ÍNDICE DE REGISTROS (5) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-30 | Mantenimiento correctivo   | Benito Sanchez
 # 0003 | 2026-12-01 | Mantenimiento correctivo   | Benito Sanchez
 # 0004 | 2026-12-02 | Mantenimiento correctivo   | CARLOS GR
+# 0005 | 2026-12-03 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwmo8z5j
@@ -87,3 +88,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0002 · Linea 1 operación 3: Maquina que baila · Solución: Se le coloca abrazadera a manguera azul de un cuarto en la línea 4 operación 1 · Reportó: Area-costura el 2026-12-02 11:22
+
+[REGISTRO 0005]
+id = tk-T-0002-mx7symdq
+fecha = 2026-12-03
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0002 · Linea 1 operación 3: Maquina que baila · Solución: Se realizó ajuste en la madera · Reportó: Area-costura el 2026-12-02 11:22
