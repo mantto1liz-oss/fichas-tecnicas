@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-EMBARQUES-007 · Activides General
-# Actualizado: 26/11/2026, 12:23:06 p.m.
+# Actualizado: 4/12/2026, 3:58:27 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,11 +32,12 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (3) ----------------
+# ---------------- ÍNDICE DE REGISTROS (4) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-23 | Mantenimiento correctivo   | Benito Sanchez
 # 0003 | 2026-11-26 | Mantenimiento preventivo   | Brandon
+# 0004 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwmnozei
@@ -74,3 +75,14 @@ tecnico = Brandon
 usuario = brandon
 horometro = 12
 actividad = Se coloca un cuadro en la oficina de embarques
+
+[REGISTRO 0004]
+id = rmx9izdry
+fecha = 2026-12-04
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 3.56
+actividad = Inspección visual general
+actividad = Limpieza
+actividad = Se pule piso en bajada de línea 4 se le coloca epoxico
