@@ -1,15 +1,15 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-04 09:43
-# Abiertos: 1 · En proceso: 0 · Realizados: 2
+# Actualizado: 2026-12-04 09:44
+# Abiertos: 0 · En proceso: 0 · Realizados: 3
 # ==========================================================
 
 # ---------------- ÍNDICE (3) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
 # T-0003 | Realizado   | Alta      | 2026-12-04 09:34 | LECTRA IH8
-# T-0004 | Abierto     | Alta      | 2026-12-04 09:35 | Lectra
+# T-0004 | Realizado   | Alta      | 2026-12-04 09:35 | Lectra
 
 [TICKET 0002]
 folio = T-0002
@@ -43,10 +43,15 @@ solucion = Listo queda funcionando
 
 [TICKET 0004]
 folio = T-0004
-estado = Abierto
+estado = Realizado
 prioridad = Alta
 lugar = Lectra
 descripcion = Aspiración falla variados
 reporta = Area-corte
 creado = 2026-12-04 09:35
 creado_por = supervisor-corte
+atiende = CARLOS GR
+inicio = 2026-12-04 09:44
+cierre = 2026-12-04 09:44
+cerro_por = charlie
+solucion = Listo queda funcionando
