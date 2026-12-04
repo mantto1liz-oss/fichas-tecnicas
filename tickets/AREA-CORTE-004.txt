@@ -1,13 +1,14 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-02 14:11
-# Abiertos: 0 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-04 09:34
+# Abiertos: 1 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
+# T-0003 | Abierto     | Alta      | 2026-12-04 09:34 | LECTRA IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -23,3 +24,13 @@ inicio = 2026-12-02 11:53
 cierre = 2026-12-02 12:44
 cerro_por = benito
 solucion = Se realizó pulido del tubo
+
+[TICKET 0003]
+folio = T-0003
+estado = Abierto
+prioridad = Alta
+lugar = LECTRA IH8
+descripcion = Aspiracion falla variador
+reporta = Area-corte
+creado = 2026-12-04 09:34
+creado_por = supervisor-corte
