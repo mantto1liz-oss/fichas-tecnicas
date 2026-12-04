@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-PEM-001 · Planta de Emergencia PLANELEC 500 kW
-# Actualizado: 30/11/2026, 10:43:32 a.m.
+# Actualizado: 4/12/2026, 9:54:34 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -72,7 +72,7 @@ energia_kwh = Energía acumulada | kWh
 v_linea_linea = V L-L (L1L2/L2L3/L3L1) | V
 v_linea_neutro = V L-N (L1/L2/L3) | V
 
-# ---------------- ÍNDICE DE REGISTROS (8) ----------------
+# ---------------- ÍNDICE DE REGISTROS (9) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-03-20 | Lectura semanal            | Lectura inicial (fotografía del panel)
 # 0002 | 2026-10-28 | Mantenimiento preventivo   | CARLOS GR
@@ -82,6 +82,7 @@ v_linea_neutro = V L-N (L1/L2/L3) | V
 # 0006 | 2026-11-25 | Mantenimiento preventivo   | Benito Sanchez
 # 0007 | 2026-11-27 | Lectura / inspección       | CARLOS GR
 # 0008 | 2026-11-28 | Mantenimiento preventivo   | CARLOS GR
+# 0009 | 2026-12-04 | Lectura / inspección       | CARLOS GR
 
 [REGISTRO 0001]
 id = r1
@@ -272,3 +273,21 @@ v_linea_linea = 225/227/227
 v_linea_neutro = 130/130/130
 refacciones = Filtro aire, filtro de aceite, separador, cubeta de aceite, elemento filtro, diafragma succión,sello flecha, orificio retorno, empaque, empaque
 observaciones = Se prendió 9am se apagó 12:20pm\nSe realiza mantenimiento anual preventivo
+
+[REGISTRO 0009]
+id = rmx95zfec
+fecha = 2026-12-04
+tipo = Lectura / inspección
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 147
+combustible_pct = 47
+presion_aceite_bar = 2.6
+temp_motor_c = 79
+baterias_v = 28.
+rpm = 1798
+frecuencia_hz = 60
+energia_kwh = 4811
+v_linea_linea = 216/49/170
+v_linea_neutro = 128/89/39
+observaciones = Segunda falla de CFE  falla 2 fases  \nLinea 1 128v\nLinea 2 93v\nLinea 3 40v
