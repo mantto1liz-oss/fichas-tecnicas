@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-SERV-GENERALES-0013 · Servicios Generales
-# Actualizado: 25/11/2026, 12:10:01 p.m.
+# Actualizado: 4/12/2026, 9:43:49 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -37,9 +37,10 @@ actividad = Otros
 [LECTURAS]
 orden_de_trabajo_ot = Orden de trabajo OT | 
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-25 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwwfuy0b
@@ -55,3 +56,12 @@ actividad = Reparación
 actividad = Baños
 actividad = Se realiza servicio a mingitorios de producción
 observaciones = Se les pide avisar a sus encargados para que den aviso de futuras reparaciones y así evitamos malos entendidos.saludos
+
+[REGISTRO 0002]
+id = tk-T-0001-mx95llvy
+fecha = 2026-12-04
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0001 · Baños de almacén mujeres: Fuga de agua · Solución: Listo queda funcionando · Reportó: Area -servicios-generales el 2026-12-02 13:20
