@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-OFICINAS-009 · Oficinas
-# Actualizado: 1/12/2026, 9:26:56 a.m.
+# Actualizado: 4/12/2026, 4:44:33 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,6 +32,18 @@ actividad = [Programado] Préstamo de herramienta (anotar herramienta y a quién
 actividad = [Programado] Otro trabajo (describir en observaciones)
 
 [LECTURAS]
+corriente_a = Corriente | A
+temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# ---------------- ÍNDICE DE REGISTROS (1) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
+# 0001 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+
+[REGISTRO 0001]
+id = rmx9kmo01
+fecha = 2026-12-04
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 4.43
+actividad = Se le coloca epoxico a orificios del piso
