@@ -1,24 +1,26 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-LLENADO-005 · Área de Llenado
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-04 09:42
-# Abiertos: 1 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-04 09:45
+# Abiertos: 0 · En proceso: 1 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Abierto     | Media     | 2026-12-02 16:33 | Llenadora de asientos
+# T-0001 | En proceso  | Media     | 2026-12-02 16:33 | Llenadora de asientos
 # T-0002 | Realizado   | Alta      | 2026-12-04 09:34 | Recuperador de línea pluma
 
 [TICKET 0001]
 folio = T-0001
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Llenadora de asientos
 descripcion = El pistón se atora y no ace su función completa
 reporta = Area-llenado Gerardo Aguilar
 creado = 2026-12-02 16:33
 creado_por = supervisor-llenado
+atiende = CARLOS GR
+inicio = 2026-12-04 09:45
 
 [TICKET 0002]
 folio = T-0002
