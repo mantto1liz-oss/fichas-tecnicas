@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 4/12/2026, 9:43:17 a.m.
+# Actualizado: 4/12/2026, 9:44:48 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,13 +34,14 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (5) ----------------
+# ---------------- ÍNDICE DE REGISTROS (6) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
 # 0003 | 2026-11-20 | Mantenimiento correctivo   | Brandon
 # 0004 | 2026-12-02 | Mantenimiento correctivo   | Benito Sanchez
 # 0005 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+# 0006 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -94,3 +95,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0003 · LECTRA IH8: Aspiracion falla variador · Solución: Listo queda funcionando · Reportó: Area-corte el 2026-12-04 09:34
+
+[REGISTRO 0006]
+id = tk-T-0004-mx95mvzv
+fecha = 2026-12-04
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0004 · Lectra: Aspiración falla variados · Solución: Listo queda funcionando · Reportó: Area-corte el 2026-12-04 09:35
