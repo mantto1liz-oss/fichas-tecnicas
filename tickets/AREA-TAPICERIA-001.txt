@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-03 15:32
-# Abiertos: 0 · En proceso: 0 · Realizados: 7
+# Actualizado: 2026-12-07 15:01
+# Abiertos: 1 · En proceso: 0 · Realizados: 7
 # ==========================================================
 
-# ---------------- ÍNDICE (7) ----------------
+# ---------------- ÍNDICE (8) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
@@ -14,6 +14,7 @@
 # T-0006 | Realizado   | Media     | 2026-12-02 14:33 | Linea 3 banco 4
 # T-0007 | Realizado   | Media     | 2026-12-02 15:57 | Linea 2 banco 1
 # T-0008 | Realizado   | Alta      | 2026-12-03 08:23 | Manguera
+# T-0009 | Abierto     | Alta      | 2026-12-07 15:01 | Cople línea 3 banco 4 con Solorio
 
 [TICKET 0001]
 folio = T-0001
@@ -119,3 +120,13 @@ inicio = 2026-12-03 09:07
 cierre = 2026-12-03 09:07
 cerro_por = benito
 solucion = Se realizó el reemplazo de conector rápido con espiga y una abrazadera
+
+[TICKET 0009]
+folio = T-0009
+estado = Abierto
+prioridad = Alta
+lugar = Cople línea 3 banco 4 con Solorio
+descripcion = Fuga de aire
+reporta = Area-tapiceria
+creado = 2026-12-07 15:01
+creado_por = supervisor-tapiceria
