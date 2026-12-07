@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-LEC-002 · Cortadora Lectra iH8
-# Actualizado: 7/12/2026, 2:16:52 pm
+# Actualizado: 7/12/2026, 2:17:30 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -317,6 +317,7 @@ actividad = [Semanal 40 h] Despues de realizado el mantenimiento anotar en bitac
 actividad = [Semanal 40 h] Inspección visual de rieles – verificar que nada obstruya el recorrido
 actividad = [Semanal 40 h] Prueba de funcionamiento después de la intervención
 actividad = [Semanal 40 h] Verificar lecturas de horas de vibración y aspiración en pantalla
+actividad = Faltan 14 días para kit de 2000 horas
 horas_vibracion_h = 9969.12
 horas_aspiracion_h = 18753.07
 observaciones = Queda en buen funcionamiento la máquina y en operación
