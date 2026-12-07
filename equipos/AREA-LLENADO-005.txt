@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-LLENADO-005 · Activides General
-# Actualizado: 4/12/2026, 11:22:56 a.m.
+# Actualizado: 7/12/2026, 2:14:32 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -39,11 +39,12 @@ linea = Linea |
 nombre_operador = Nombre Operador | 
 responsable_del_area = Responsable del Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (3) ----------------
+# ---------------- ÍNDICE DE REGISTROS (4) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-26 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 # 0003 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+# 0004 | 2026-12-07 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwxt8s3b
@@ -75,3 +76,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0003 · Pastilla de abridor línea fibra: Se boto la pastilla de el abridor · Solución: Se restablece queda funcionando · Reportó: Area-llenado el 2026-12-04 11:16
+
+[REGISTRO 0004]
+id = tk-T-0004-mxdplbdz
+fecha = 2026-12-07
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0004 · Ventilador centrifugo: Pegan aspas · Solución: Se realizó ajuste de aspas y ajuste de opresores · Reportó: Gerardo Aguilar el 2026-12-07 11:23
