@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-LEC-002 · Cortadora Lectra iH8
-# Actualizado: 2/12/2026, 12:47:50 p.m.
+# Actualizado: 7/12/2026, 2:16:52 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -50,7 +50,7 @@ actividad = [500 h] Documentar lecturas de parámetros en bitácora (horas, velo
 horas_vibracion_h = Horas de vibración | h
 horas_aspiracion_h = Horas de aspiración | h
 
-# ---------------- ÍNDICE DE REGISTROS (13) ----------------
+# ---------------- ÍNDICE DE REGISTROS (14) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-02 | Mantenimiento preventivo   | Benito Sanchez
 # 0002 | 2026-11-09 | Mantenimiento preventivo   | Benito Sanchez
@@ -65,6 +65,7 @@ horas_aspiracion_h = Horas de aspiración | h
 # 0011 | 2026-11-30 | Mantenimiento preventivo   | Benito Sanchez
 # 0012 | 2026-12-01 | Mantenimiento preventivo   | CARLOS GR
 # 0013 | 2026-12-02 | Mantenimiento correctivo   | Benito Sanchez
+# 0014 | 2026-12-07 | Mantenimiento preventivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmw16hxnf
@@ -292,3 +293,30 @@ usuario = benito
 horometro = 12
 actividad = Se realizó el pulido del tubo porta rollo de cartón
 observaciones = Quedo en buen funcionamiento
+
+[REGISTRO 0014]
+id = rmxdpoaef
+fecha = 2026-12-07
+tipo = Mantenimiento preventivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 3222.1
+actividad = [Semanal 40 h] Control visual de peines y protecciones de la máquina
+actividad = [Semanal 40 h] Aspirado por la parte superior de los cepillos de corte
+actividad = [Semanal 40 h] Engrase de los raíles X / control de bloques de deslizamiento
+actividad = [Semanal 40 h] Limpieza e inspección de la cadena portacables eje X
+actividad = [Semanal 40 h] Limpieza de rejillas de filtrado del sistema de aspiración
+actividad = [Semanal 40 h] Purga de los filtros neumáticos (drenar condensado)
+actividad = [Semanal 40 h] Engrase de los raíles Y (carros laterales)
+actividad = [Semanal 40 h] Limpieza e inspección de la cadena portacables eje Y
+actividad = [Semanal 40 h] Control de fijación de topes y piñones eje X
+actividad = [Semanal 40 h] Control del piñón Y y fijación de la tapa del cabezal
+actividad = [Semanal 40 h] Limpieza completa y control del cabezal de corte
+actividad = [Semanal 40 h] Limpieza completa y control del filtro de vacío principal
+actividad = [Semanal 40 h] Despues de realizado el mantenimiento anotar en bitacora de máquina
+actividad = [Semanal 40 h] Inspección visual de rieles – verificar que nada obstruya el recorrido
+actividad = [Semanal 40 h] Prueba de funcionamiento después de la intervención
+actividad = [Semanal 40 h] Verificar lecturas de horas de vibración y aspiración en pantalla
+horas_vibracion_h = 9969.12
+horas_aspiracion_h = 18753.07
+observaciones = Queda en buen funcionamiento la máquina y en operación
