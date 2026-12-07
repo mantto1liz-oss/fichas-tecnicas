@@ -1,15 +1,16 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-LLENADO-005 · Área de Llenado
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-04 11:22
-# Abiertos: 0 · En proceso: 1 · Realizados: 2
+# Actualizado: 2026-12-07 11:23
+# Abiertos: 1 · En proceso: 1 · Realizados: 2
 # ==========================================================
 
-# ---------------- ÍNDICE (3) ----------------
+# ---------------- ÍNDICE (4) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | En proceso  | Media     | 2026-12-02 16:33 | Llenadora de asientos
 # T-0002 | Realizado   | Alta      | 2026-12-04 09:34 | Recuperador de línea pluma
 # T-0003 | Realizado   | Alta      | 2026-12-04 11:16 | Pastilla de abridor línea fibra
+# T-0004 | Abierto     | Media     | 2026-12-07 11:23 | Ventilador centrifugo
 
 [TICKET 0001]
 folio = T-0001
@@ -52,3 +53,13 @@ inicio = 2026-12-04 11:22
 cierre = 2026-12-04 11:22
 cerro_por = charlie
 solucion = Se restablece queda funcionando
+
+[TICKET 0004]
+folio = T-0004
+estado = Abierto
+prioridad = Media
+lugar = Ventilador centrifugo
+descripcion = Pegan aspas
+reporta = Gerardo Aguilar
+creado = 2026-12-07 11:23
+creado_por = charlie
