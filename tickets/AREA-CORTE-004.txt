@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-08 17:00
-# Abiertos: 0 · En proceso: 1 · Realizados: 5
+# Actualizado: 2026-12-08 17:18
+# Abiertos: 0 · En proceso: 0 · Realizados: 6
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
@@ -12,7 +12,7 @@
 # T-0004 | Realizado   | Alta      | 2026-12-04 09:35 | Lectra
 # T-0005 | Realizado   | Alta      | 2026-12-08 11:36 | IQ80
 # T-0006 | Realizado   | Alta      | 2026-12-08 14:19 | IH8
-# T-0007 | En proceso  | Alta      | 2026-12-08 16:51 | IQ80
+# T-0007 | Realizado   | Alta      | 2026-12-08 16:51 | IQ80
 
 [TICKET 0002]
 folio = T-0002
@@ -91,7 +91,7 @@ solucion = Se posiciona la cubierta del cabezal
 
 [TICKET 0007]
 folio = T-0007
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = IQ80
 descripcion = Plástico se atora en los cepillos
@@ -100,3 +100,6 @@ creado = 2026-12-08 16:51
 creado_por = supervisor-corte
 atiende = Benito Sanchez
 inicio = 2026-12-08 17:00
+cierre = 2026-12-08 17:18
+cerro_por = benito
+solucion = Se retira plástico atorado en los peines y queda en funcionamiento la máquina
