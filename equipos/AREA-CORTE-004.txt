@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 4/12/2026, 9:44:48 a.m.
+# Actualizado: 8/12/2026, 11:50:26 am
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,7 +34,7 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (6) ----------------
+# ---------------- ÍNDICE DE REGISTROS (7) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
@@ -42,6 +42,7 @@ area = Area |
 # 0004 | 2026-12-02 | Mantenimiento correctivo   | Benito Sanchez
 # 0005 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 # 0006 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+# 0007 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -104,3 +105,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0004 · Lectra: Aspiración falla variados · Solución: Listo queda funcionando · Reportó: Area-corte el 2026-12-04 09:35
+
+[REGISTRO 0007]
+id = tk-T-0005-mxezvuwc
+fecha = 2026-12-08
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0005 · IQ80: Esta atorando las piezas en el cepillo · Solución: Se requiere el reemplazo de cepillos y ajuste de los peines · Reportó: Area-corte el 2026-12-08 11:36
