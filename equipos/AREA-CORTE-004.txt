@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 8/12/2026, 2:42:02 pm
+# Actualizado: 8/12/2026, 5:18:16 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,7 +34,7 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (8) ----------------
+# ---------------- ÍNDICE DE REGISTROS (9) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
@@ -44,6 +44,7 @@ area = Area |
 # 0006 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 # 0007 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0008 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
+# 0009 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -124,3 +125,12 @@ tecnico = Benito Sanchez
 usuario = benito
 horometro = 
 observaciones = Ticket T-0006 · IH8: No hay potencia · Solución: Se posiciona la cubierta del cabezal · Reportó: Area-corte el 2026-12-08 14:19
+
+[REGISTRO 0009]
+id = tk-T-0007-mxfblgny
+fecha = 2026-12-08
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0007 · IQ80: Plástico se atora en los cepillos · Solución: Se retira plástico atorado en los peines y queda en funcionamiento la máquina · Reportó: Area-corte el 2026-12-08 16:51
