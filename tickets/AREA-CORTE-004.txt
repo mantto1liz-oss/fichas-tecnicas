@@ -1,16 +1,17 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-08 11:50
-# Abiertos: 0 · En proceso: 0 · Realizados: 4
+# Actualizado: 2026-12-08 14:19
+# Abiertos: 1 · En proceso: 0 · Realizados: 4
 # ==========================================================
 
-# ---------------- ÍNDICE (4) ----------------
+# ---------------- ÍNDICE (5) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
 # T-0003 | Realizado   | Alta      | 2026-12-04 09:34 | LECTRA IH8
 # T-0004 | Realizado   | Alta      | 2026-12-04 09:35 | Lectra
 # T-0005 | Realizado   | Alta      | 2026-12-08 11:36 | IQ80
+# T-0006 | Abierto     | Alta      | 2026-12-08 14:19 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -71,3 +72,13 @@ inicio = 2026-12-08 11:38
 cierre = 2026-12-08 11:50
 cerro_por = benito
 solucion = Se requiere el reemplazo de cepillos y ajuste de los peines
+
+[TICKET 0006]
+folio = T-0006
+estado = Abierto
+prioridad = Alta
+lugar = IH8
+descripcion = No hay potencia
+reporta = Area-corte
+creado = 2026-12-08 14:19
+creado_por = supervisor-corte
