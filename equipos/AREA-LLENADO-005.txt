@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-LLENADO-005 · Activides General
-# Actualizado: 7/12/2026, 2:14:32 pm
+# Actualizado: 8/12/2026, 11:52:26 am
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -39,12 +39,13 @@ linea = Linea |
 nombre_operador = Nombre Operador | 
 responsable_del_area = Responsable del Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (4) ----------------
+# ---------------- ÍNDICE DE REGISTROS (5) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-26 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 # 0003 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
 # 0004 | 2026-12-07 | Mantenimiento correctivo   | Benito Sanchez
+# 0005 | 2026-12-08 | Mantenimiento preventivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwxt8s3b
@@ -85,3 +86,16 @@ tecnico = Benito Sanchez
 usuario = benito
 horometro = 
 observaciones = Ticket T-0004 · Ventilador centrifugo: Pegan aspas · Solución: Se realizó ajuste de aspas y ajuste de opresores · Reportó: Gerardo Aguilar el 2026-12-07 11:23
+
+[REGISTRO 0005]
+id = rmxezyeip
+fecha = 2026-12-08
+tipo = Mantenimiento preventivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 10.4
+actividad = Inspección visual general
+actividad = Limpieza
+actividad = Prueba de funcionamiento
+actividad = Se realizó la limpieza de los rodillos abridores y de la máquina en general
+observaciones = Queda en funcionamiento la maquina
