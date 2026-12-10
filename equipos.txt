@@ -55,3 +55,4 @@ AREA-OFICINAS-009 = Oficinas | Planta 1 · Oficinas | Servicios generales
 AREA-INGENIERIA-010 = Ingeniería | Planta 1 · Ingeniería | Servicios generales
 AREA-EMPAQUE-011 = Área de Empaque | Planta 1 · Empaque | Preventivo-Correctivo
 AREA-SEGURIDAD-012 = Seguridad Industrial | Planta 1 · Toda la planta | Seguridad e higiene
+AREA-VIGILANCIA-013 = Vigilancia | Planta 1 · Caseta y perímetro | Seguridad patrimonial

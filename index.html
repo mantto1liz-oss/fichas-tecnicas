@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="format-detection" content="telephone=no">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a0a0a">
 <title>Fichas Técnicas de Mantenimiento</title>
@@ -404,6 +405,12 @@ textarea{min-height:88px;resize:vertical}
   .li .pill{display:none}
   .li{padding:12px 16px}
 }
+
+/* ── iPhone / Safari ── */
+@supports (-webkit-touch-callout:none){input,select,textarea{font-size:16px!important}}
+@supports (height:100dvh){.auth,.loading,.app{min-height:100dvh!important}.side{height:100dvh!important}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button{-webkit-tap-highlight-color:rgba(0,0,0,.08);touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -632,8 +639,9 @@ async function entrar(u,pw){
   var token=new TextDecoder().decode(await aesDescifrar(await llaveMaestra(kraw),CFG.tiv,CFG.tct));
   return {u:us.u,nombre:us.nombre,rol:us.rol,token:token,kraw:kraw};
 }
-function guardarSesion(){try{if(SES)sessionStorage.setItem('mto_ses',JSON.stringify({u:SES.u,nombre:SES.nombre,rol:SES.rol,token:SES.token,kraw:b64e(SES.kraw)}));else sessionStorage.removeItem('mto_ses')}catch(e){}}
-function leerSesion(){try{var s=JSON.parse(sessionStorage.getItem('mto_ses')||'null');if(s){s.kraw=b64d(s.kraw);return s}}catch(e){}return null}
+/* Sesión: se guarda 12 h en el teléfono para no volver a entrar en cada QR (en iPhone cada escaneo abre una pestaña nueva) */
+function guardarSesion(){var k='mto_ses';try{sessionStorage.removeItem(k)}catch(e){}try{if(SES)localStorage.setItem(k,JSON.stringify({u:SES.u,nombre:SES.nombre,rol:SES.rol,token:SES.token,kraw:b64e(SES.kraw),exp:Date.now()+432e5}));else localStorage.removeItem(k)}catch(e){try{if(SES)sessionStorage.setItem(k,JSON.stringify({u:SES.u,nombre:SES.nombre,rol:SES.rol,token:SES.token,kraw:b64e(SES.kraw)}))}catch(e2){}}}
+function leerSesion(){var s=null;try{s=JSON.parse(localStorage.getItem('mto_ses')||'null');if(s&&!(s.exp>Date.now())){localStorage.removeItem('mto_ses');s=null}}catch(e){}if(!s){try{s=JSON.parse(sessionStorage.getItem('mto_ses')||'null')}catch(e){}}if(s){try{s.kraw=b64d(s.kraw);return s}catch(e){}}return null}
 function claveValida(pw){return pw.length>=10&&/[a-zA-Z]/.test(pw)&&/\d/.test(pw)}
 function usuarioValido(u){return /^[a-z0-9._-]{3,20}$/.test(u)}
 
@@ -735,7 +743,7 @@ function loginHTML(){
     '<button class="btn block lg" data-act="config">'+ic('key')+' Configurar sistema</button>'+
     '<div class="sep">o</div><button class="btn light block lg" data-act="guest">'+ic('eye')+' Consultar fichas sin iniciar sesión</button></div>';
   return '<form class="auth-card" id="login" novalidate><div class="auth-head"><h2>Iniciar sesión</h2><p>Ingresa con tu usuario de mantenimiento.</p></div>'+noticeInline()+
-   '<div class="f"><label for="lg-u">Usuario</label><span class="inp">'+ic('user')+'<input id="lg-u" autocapitalize="off" autocomplete="username" placeholder="Tu usuario"></span></div>'+
+   '<div class="f"><label for="lg-u">Usuario</label><span class="inp">'+ic('user')+'<input id="lg-u" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="username" placeholder="Tu usuario"></span></div>'+
    '<div class="f"><label for="lg-pw">Contraseña</label><span class="inp">'+ic('lock')+'<input id="lg-pw" type="password" autocomplete="current-password" placeholder="••••••••••"><button type="button" class="eye" data-act="pw" data-for="lg-pw" aria-label="Mostrar u ocultar contraseña">'+ic('eye')+'</button></span></div>'+
    '<button type="submit" class="btn block lg"'+(busy?' disabled':'')+'>'+(busy?'<i class="spin"></i>Verificando…':'Entrar'+ic('arrow','mv'))+'</button>'+
    '<div class="sep">o</div>'+
@@ -938,7 +946,7 @@ function planCSV(){
 /* ═════════ Tickets de alerta (solo administrador y técnicos) ═════════ */
 var TKS=null,tkTab='pend',tkCerrando=null,tkBorrando=null,tkCarga=false,tkTimer=null,tkVistos=null,tkNuevos=0,tkTitulo=document.title;
 var TK_CAMPOS=['folio','estado','prioridad','lugar','descripcion','reporta','creado','creado_por','atiende','inicio','cierre','cerro_por','solucion'];
-var TK_AREAS={TAPICERIA:'Área de Tapicería',COSTURA:'Área de Costura',DISEO:'Área de Diseño',CORTE:'Área de Corte',LLENADO:'Área de Llenado',ALMACEN:'Área de Almacén',EMBARQUES:'Área de Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería',EMPAQUE:'Área de Empaque',SEGURIDAD:'Seguridad Industrial'};
+var TK_AREAS={TAPICERIA:'Área de Tapicería',COSTURA:'Área de Costura',DISEO:'Área de Diseño',CORTE:'Área de Corte',LLENADO:'Área de Llenado',ALMACEN:'Área de Almacén',EMBARQUES:'Área de Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería',EMPAQUE:'Área de Empaque',SEGURIDAD:'Seguridad Industrial',VIGILANCIA:'Vigilancia'};
 var TK_EXTRA={'CGR-SERV-GENERALES-0013':'Servicios Generales'};
 function esTkArea(id){return /^AREA-/.test(id)||!!TK_EXTRA[id]}
 function verTickets(){return !!(SES&&!LEGACY&&(SES.rol==='admin'||SES.rol==='tecnico'))}
@@ -965,13 +973,28 @@ async function tkLeerArea(id){
   try{var f=await gh('GET',api(CFG,'tickets/'+id+'.txt')+'?ref='+encodeURIComponent(CFG.branch));return leerTks(new TextDecoder().decode(b64d(f.content)))}
   catch(e){if(e.status===404)return [];throw e}
 }
+var tkCache={},tkFallo=[],tkHora='';
 async function cargarTickets(silencio){
   if(!verTickets()||tkCarga)return;tkCarga=true;
   try{
-    var ids=CAT.filter(function(e){return esTkArea(e.id)}).map(function(e){return e.id});
-    var res=await Promise.all(ids.map(function(id){return tkLeerArea(id).catch(function(){return null})}));
-    var l=[];ids.forEach(function(id,i){(res[i]||[]).forEach(function(t){t._area=id;l.push(t)})});
-    TKS=l;tkAvisar();
+    var ids=CAT.filter(function(e){return esTkArea(e.id)}).map(function(e){return e.id}),shas=null,fallo=[];
+    /* 1 sola consulta: lista de la carpeta tickets con la huella (sha) de cada archivo */
+    try{var dir=await gh('GET',api(CFG,'tickets')+'?ref='+encodeURIComponent(CFG.branch));shas={};(dir||[]).forEach(function(f){shas[f.name]=f.sha})}
+    catch(e){if(e.status===404)shas={}}
+    await Promise.all(ids.map(async function(id){
+      var c=tkCache[id],sha=shas?shas[id+'.txt']:undefined;
+      if(shas&&!sha){tkCache[id]={sha:'',l:[]};return}          /* el área aún no tiene tickets */
+      if(c&&shas&&c.sha===sha)return;                          /* sin cambios: no se vuelve a descargar */
+      for(var n=0;n<2;n++){
+        try{tkCache[id]={sha:sha||'',l:await tkLeerArea(id)};return}
+        catch(e){if(n===0)await new Promise(function(r){setTimeout(r,1500)})}
+      }
+      fallo.push(id);                                           /* se conservan los últimos tickets leídos */
+    }));
+    var l=[];ids.forEach(function(id){((tkCache[id]||{}).l||[]).forEach(function(t){t._area=id;l.push(t)})});
+    tkFallo=fallo;if(!fallo.length||TKS===null||l.length)TKS=l;
+    if(fallo.length<ids.length)tkHora=tkAhora().slice(11);
+    tkAvisar();
   }finally{tkCarga=false}
   if(!busy&&!tkCerrando&&(view==='tickets'||view==='dash'||!silencio))render();else actualizarBadge();
 }
@@ -993,13 +1016,16 @@ function tkAvisar(){
 }
 function tkPendientes(){return TKS?TKS.filter(function(t){return t.estado!=='Realizado'}).length:0}
 function actualizarBadge(){var n=tkPendientes();document.title=(n?'('+n+') ':'')+tkTitulo.replace(/^\(\d+\)\s*/,'');var b=document.getElementById('tk-cnt');if(b){b.textContent=n;b.hidden=!n}}
-function tkSonido(){try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;var c=new C(),o=c.createOscillator(),g=c.createGain();o.type='square';o.frequency.value=880;g.gain.value=.06;o.connect(g);g.connect(c.destination);o.start();o.frequency.setValueAtTime(660,c.currentTime+.18);o.stop(c.currentTime+.4)}catch(e){}}
-function tkArrancar(){if(tkTimer||!verTickets())return;cargarTickets(true);tkTimer=setInterval(function(){if(document.visibilityState==='visible')cargarTickets(true)},60000)}
+var tkAC=null;function tkAudio(){try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return null;if(!tkAC)tkAC=new C();if(tkAC.state==='suspended')tkAC.resume();return tkAC}catch(e){return null}}
+['touchend','click'].forEach(function(ev){document.addEventListener(ev,function(){tkAudio()},{once:true,passive:true})});
+function tkSonido(){try{var c=tkAudio();if(!c)return;var o=c.createOscillator(),g=c.createGain();o.type='square';o.frequency.value=880;g.gain.value=.06;o.connect(g);g.connect(c.destination);o.start();o.frequency.setValueAtTime(660,c.currentTime+.18);o.stop(c.currentTime+.4)}catch(e){}if(navigator.vibrate)try{navigator.vibrate([200,100,200])}catch(e){}}
+function tkArrancar(){if(tkTimer||!verTickets())return;cargarTickets(true);tkTimer=setInterval(function(){if(document.visibilityState==='visible')cargarTickets(true)},30000)}
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&verTickets())cargarTickets(true)});
+window.addEventListener('focus',function(){if(verTickets())cargarTickets(true)});window.addEventListener('online',function(){if(verTickets())cargarTickets(true)});window.addEventListener('pageshow',function(e){if(e.persisted&&verTickets())cargarTickets(true)});
 function tkCambiar(area,fn,msg,ok){
   return accion(async function(){
     var txt=await escribir(CFG,'tickets/'+area+'.txt',function(actual){var l=actual?leerTks(actual):[];fn(l);return escribirTks(area,l)},msg+' · '+area+' · '+SES.u);
-    var l=leerTks(txt);l.forEach(function(t){t._area=area});TKS=(TKS||[]).filter(function(t){return t._area!==area}).concat(l);actualizarBadge();
+    var l=leerTks(txt);l.forEach(function(t){t._area=area});tkCache[area]={sha:'local',l:l};TKS=(TKS||[]).filter(function(t){return t._area!==area}).concat(l);actualizarBadge();
   },ok);
 }
 async function tkBitacora(t){
@@ -1023,9 +1049,10 @@ function ticketsHTML(){
   var l=TKS.filter(function(t){return tkTab==='todos'||(tkTab==='pend'?t.estado!=='Realizado':t.estado==='Realizado')});
   l.sort(tkTab==='pend'?function(a,b){return (a.estado==='En proceso')-(b.estado==='En proceso')||tkPri(a)-tkPri(b)||String(a.creado).localeCompare(String(b.creado))}:function(a,b){return String(b.cierre||b.creado).localeCompare(String(a.cierre||a.creado))});
   function tb(v,t,n){return '<button class="seg-b" data-act="tk-tab" data-v="'+v+'" aria-pressed="'+(tkTab===v)+'">'+t+(n!=null?' · '+n:'')+'</button>'}
-  var permiso=window.Notification&&Notification.permission==='default'?'<button class="btn light sm" data-act="tk-notif">'+ic('alert')+'Activar avisos en este dispositivo</button>':'';
+  var esIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),standalone=window.navigator.standalone===true;
+  var permiso=esIOS&&!window.Notification&&!standalone?'<span class="help" style="margin:0">iPhone: para avisos con la app cerrada, en Safari toca Compartir → <b>Agregar a inicio</b> y abre desde ese ícono.</span>':window.Notification&&Notification.permission==='default'?'<button class="btn light sm" data-act="tk-notif">'+ic('alert')+'Activar avisos en este dispositivo</button>':'';
   var h='<div class="kpis">'+kpi('alert','Abiertos',ab.length,'Esperan técnico')+kpi('wrench','En proceso',pr.length,'Alguien los atiende')+kpi('check','Cerrados hoy',reHoy,'Realizados hoy')+kpi('log','Total',TKS.length,'En las '+CAT.filter(function(e){return esTkArea(e.id)}).length+' áreas')+'</div>';
-  h+='<div class="pl-bar"><div class="seg">'+tb('pend','Pendientes',ab.length+pr.length)+tb('hechos','Realizados',re.length)+tb('todos','Todos')+'</div>'+permiso+'<button class="btn light sm" data-act="tk-recargar">'+ic('refresh')+'Actualizar</button></div>';
+  h+='<div class="pl-bar"><div class="seg">'+tb('pend','Pendientes',ab.length+pr.length)+tb('hechos','Realizados',re.length)+tb('todos','Todos')+'</div>'+permiso+'<button class="btn light sm" data-act="tk-recargar">'+ic('refresh')+'Actualizar</button>'+(tkHora?'<span class="help" style="margin:0">Actualizado '+tkHora+'</span>':'')+'</div>'+(tkFallo.length?'<div class="msg err" style="margin:0 0 12px">'+ic('alert')+'Sin comunicación con GitHub para: '+tkFallo.map(tkAreaNom).join(', ')+'. Se muestran los últimos datos leídos; se reintenta solo.</div>':'');
   h+='<div class="card">'+(l.length?l.map(tkHTML).join(''):'<div class="card-b"><div class="empty">'+ic('ok')+(tkTab==='pend'?'Sin tickets pendientes. Todo en orden.':'No hay tickets aquí.')+'</div></div>')+'</div>';
   return h;
 }
@@ -1553,7 +1580,7 @@ document.addEventListener('click',async function(ev){
   else if(a==='login'){guest=false;view='login';notice=null;menuOpen=false;if(location.hash)history.replaceState(null,'',location.pathname+location.search);render()}
   else if(a==='config'){view='config';notice=null;render()}
   else if(a==='auth-back'){view='login';notice=null;if(location.hash)history.replaceState(null,'',location.pathname+location.search);render()}
-  else if(a==='logout'){clearInterval(tkTimer);tkTimer=null;TKS=null;tkVistos=null;SES=null;guardarSesion();guest=false;view='login';editId=null;notice=null;menuOpen=false;if(location.hash)history.replaceState(null,'',location.pathname+location.search);render()}
+  else if(a==='logout'){clearInterval(tkTimer);tkTimer=null;TKS=null;tkCache={};tkFallo=[];tkHora='';tkVistos=null;SES=null;guardarSesion();guest=false;view='login';editId=null;notice=null;menuOpen=false;if(location.hash)history.replaceState(null,'',location.pathname+location.search);render()}
   else if(a==='cancel-edit'){editId=null;view='bitacora';notice=null;render()}
   else if(a==='edit'){editId=id;view='form';notice=null;render();window.scrollTo({top:0,behavior:'smooth'})}
   else if(a==='del'){pendingDelete=id;render()}

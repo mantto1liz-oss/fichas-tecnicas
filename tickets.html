@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="format-detection" content="telephone=no">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a0a0a">
 <title>Tickets de alerta · Mantenimiento</title>
@@ -57,6 +58,12 @@ textarea{min-height:90px;resize:vertical}
 @keyframes r{to{transform:rotate(360deg)}}
 .help{margin:0;font-size:13px;color:var(--muted)}
 @media(max-width:520px){.kpi b{font-size:22px}.hero h1{font-size:20px}}
+
+/* ── iPhone / Safari ── */
+@supports (-webkit-touch-callout:none){input,select,textarea{font-size:16px!important}}
+@supports (height:100dvh){.auth,.loading,.app{min-height:100dvh!important}.side{height:100dvh!important}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button{-webkit-tap-highlight-color:rgba(0,0,0,.08);touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -103,8 +110,9 @@ async function entrar(u,pw){
   var token=new TextDecoder().decode(await aesDescifrar(await llaveMaestra(kraw),CFG.tiv,CFG.tct));
   return {u:us.u,nombre:us.nombre,rol:us.rol,token:token,kraw:kraw};
 }
-function guardarSesion(){try{if(SES)sessionStorage.setItem('mto_ses',JSON.stringify({u:SES.u,nombre:SES.nombre,rol:SES.rol,token:SES.token,kraw:b64e(SES.kraw)}));else sessionStorage.removeItem('mto_ses')}catch(e){}}
-function leerSesion(){try{var s=JSON.parse(sessionStorage.getItem('mto_ses')||'null');if(s){s.kraw=b64d(s.kraw);return s}}catch(e){}return null}
+/* Sesión: se guarda 12 h en el teléfono para no volver a entrar en cada QR (en iPhone cada escaneo abre una pestaña nueva) */
+function guardarSesion(){var k='mto_ses';try{sessionStorage.removeItem(k)}catch(e){}try{if(SES)localStorage.setItem(k,JSON.stringify({u:SES.u,nombre:SES.nombre,rol:SES.rol,token:SES.token,kraw:b64e(SES.kraw),exp:Date.now()+432e5}));else localStorage.removeItem(k)}catch(e){try{if(SES)sessionStorage.setItem(k,JSON.stringify({u:SES.u,nombre:SES.nombre,rol:SES.rol,token:SES.token,kraw:b64e(SES.kraw)}))}catch(e2){}}}
+function leerSesion(){var s=null;try{s=JSON.parse(localStorage.getItem('mto_ses')||'null');if(s&&!(s.exp>Date.now())){localStorage.removeItem('mto_ses');s=null}}catch(e){}if(!s){try{s=JSON.parse(sessionStorage.getItem('mto_ses')||'null')}catch(e){}}if(s){try{s.kraw=b64d(s.kraw);return s}catch(e){}}return null}
 async function gh(method,url,body,token){
   var r=await fetch('https://api.github.com'+url,{method:method,headers:{'Authorization':'Bearer '+(token||SES.token),'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:body?JSON.stringify(body):undefined,cache:'no-store'});
   var j=null;try{j=await r.json()}catch(e){}
@@ -202,6 +210,8 @@ function heroHTML(){
   return '<section class="hero"><div><div class="eyebrow">Tickets de alerta · Mantenimiento Planta 1</div><h1>'+esc(NOMBRE)+'</h1><span class="idb">'+esc(AREA)+'</span></div>'+
    '<div class="row">'+(SES?'<span class="who">'+esc(SES.nombre)+' · '+(SES.rol==='admin'?'Administrador':SES.rol==='tecnico'?'Técnico':SES.rol==='reporte'?'Solo tickets':'Usuario')+'</span><button class="btn light sm" data-a="salir">Salir</button>':'<button class="btn light sm" data-a="login">Entrar</button>')+'</div></section>';
 }
+function esVig(){return /^AREA-VIGILANCIA-/.test(AREA)}
+function nombresVig(){var v={};TK.forEach(function(t){if(t.reporta)v[t.reporta]=1});return Object.keys(v).sort()}
 function esReporte(){return !!(SES&&SES.rol==='reporte')}
 function visibles(){if(!SES)return [];if(esReporte())return TK.filter(function(t){return t.creado_por===SES.u});return TK}
 function kpisHTML(){
@@ -238,19 +248,19 @@ function nuevoHTML(){
    '<div class="fgrid"><div class="f"><label for="t-lugar">Máquina o lugar</label><input id="t-lugar" maxlength="80" placeholder="Ej. Máquina de coser #4, grapadora línea 2"></div>'+
    '<div class="f"><label for="t-pri">Prioridad</label><select id="t-pri"><option>Alta</option><option selected>Media</option><option>Baja</option></select></div></div>'+
    '<div class="f"><label for="t-desc">¿Qué falla?</label><textarea id="t-desc" maxlength="600" placeholder="Describe la falla: qué pasa, desde cuándo, si está parada la máquina"></textarea></div>'+
-   '<div class="f"><label for="t-rep">Quién reporta</label><input id="t-rep" maxlength="60" value="'+esc(SES.nombre)+'"></div>'+
+   '<div class="f"><label for="t-rep">'+(esVig()?'Nombre del vigilante':'Quién reporta')+'</label>'+(esVig()?'<input id="t-rep" maxlength="60" list="vig-nombres" placeholder="Escribe tu nombre (vigilante)" autocomplete="off"><datalist id="vig-nombres">'+nombresVig().map(function(n){return '<option value="'+esc(n)+'">'}).join('')+'</datalist>':'<input id="t-rep" maxlength="60" value="'+esc(SES.nombre)+'">')+'</div>'+
    '<p class="help">Alta = máquina parada o riesgo de seguridad · Media = falla que permite trabajar · Baja = detalle o mejora.</p>'+
    '<div class="row"><button class="btn red" type="submit"'+(busy?' disabled':'')+'>'+(busy?'<i class="spin"></i>Enviando…':'Enviar ticket')+'</button></div></div></form>';
 }
 function loginHTML(){
   return heroHTML()+'<form class="card" id="lf" novalidate><div class="card-h"><h2>Entrar</h2></div><div class="card-b">'+(notice?'<div class="msg '+(notice.ok?'ok':'err')+'">'+esc(notice.t)+'</div>':'')+
-   '<div class="fgrid"><div class="f"><label for="l-u">Usuario</label><input id="l-u" autocapitalize="off" autocomplete="username"></div><div class="f"><label for="l-p">Contraseña</label><input id="l-p" type="password" autocomplete="current-password"></div></div>'+
+   '<div class="fgrid"><div class="f"><label for="l-u">Usuario</label><input id="l-u" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="username"></div><div class="f"><label for="l-p">Contraseña</label><input id="l-p" type="password" autocomplete="current-password"></div></div>'+
    '<div class="row"><button class="btn" type="submit"'+(busy?' disabled':'')+'>'+(busy?'<i class="spin"></i>Verificando…':'Entrar')+'</button><button class="btn light" type="button" data-a="volver">Volver</button></div></div></form>';
 }
-var AREAS_N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería',EMPAQUE:'Empaque',SEGURIDAD:'Seguridad Industrial'};
+var AREAS_N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería',EMPAQUE:'Empaque',SEGURIDAD:'Seguridad Industrial',VIGILANCIA:'Vigilancia'};
 var TK_EXTRA={'CGR-SERV-GENERALES-0013':'Servicios Generales'};
 function esTkArea(id){return /^AREA-/.test(id)||!!TK_EXTRA[id]}
-function nombreArea(id){if(TK_EXTRA[id])return TK_EXTRA[id];var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala|Seguridad)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
+function nombreArea(id){if(TK_EXTRA[id])return TK_EXTRA[id];var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala|Seguridad|Vigilancia)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
 var LISTA=null;
 async function cargarLista(){
   var cat=await txtFetch('equipos.txt').catch(function(){return null});
