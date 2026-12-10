@@ -1,14 +1,14 @@
 # ==========================================================
-# TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área Empaque
+# TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 12:49
-# Abiertos: 2 · En proceso: 0 · Realizados: 0
+# Actualizado: 2026-12-10 15:18
+# Abiertos: 1 · En proceso: 1 · Realizados: 0
 # ==========================================================
 
 # ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Abierto     | Media     | 2026-12-10 11:27 | Piso línea 1
-# T-0002 | Abierto     | Media     | 2026-12-10 12:49 | Empaque
+# T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
 
 [TICKET 0001]
 folio = T-0001
@@ -22,10 +22,12 @@ creado_por = supervisor-empaque
 
 [TICKET 0002]
 folio = T-0002
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Empaque
 descripcion = Poner llantas a dos mesas de trabajo de preferencia de loas de carritos de cojineria
 reporta = Juan manuel
 creado = 2026-12-10 12:49
 creado_por = supervisor-empaque
+atiende = CARLOS GR
+inicio = 2026-12-10 15:18
