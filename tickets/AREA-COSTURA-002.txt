@@ -1,14 +1,15 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-COSTURA-002 · Área de Costura
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-03 11:02
-# Abiertos: 0 · En proceso: 0 · Realizados: 2
+# Actualizado: 2026-12-10 16:18
+# Abiertos: 1 · En proceso: 0 · Realizados: 2
 # ==========================================================
 
-# ---------------- ÍNDICE (2) ----------------
+# ---------------- ÍNDICE (3) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Baja      | 2026-12-01 16:51 | Falla lámpara
 # T-0002 | Realizado   | Alta      | 2026-12-02 11:22 | Linea 1 operación 3
+# T-0003 | Abierto     | Media     | 2026-12-10 16:18 | Linea 4
 
 [TICKET 0001]
 folio = T-0001
@@ -39,3 +40,13 @@ inicio = 2026-12-03 09:08
 cierre = 2026-12-03 11:02
 cerro_por = benito
 solucion = Se realizó ajuste en la madera
+
+[TICKET 0003]
+folio = T-0003
+estado = Abierto
+prioridad = Media
+lugar = Linea 4
+descripcion = Sacar filo a tijeras de líder de linea
+reporta = Area-costura
+creado = 2026-12-10 16:18
+creado_por = supervisor-costura
