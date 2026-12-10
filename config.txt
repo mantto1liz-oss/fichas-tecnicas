@@ -113,3 +113,11 @@ sal = Dvsh0wiViUM2fcL/casWFw==
 iv = 7wF+Oo8bUwLrBzb6
 llave_cifrada = BRWy8Qc25eeMhRCAWoe96MEU36JOqAoXp2uXutfmF7uDl/4qIwrz8ds0gW3KEEnH
 iteraciones = 600000
+
+[USUARIO supervisor-empaque]
+nombre = Área empaque
+rol = reporte
+sal = 6Cn/IIy2w0WfRDvV6ZnDQQ==
+iv = nOWimyriXNvCulf0
+llave_cifrada = 9EH6zAmNd/r5kXWpdGlyXMmSo6/9vGw0qnUKDYbpGvQ9JRYX5P4pqS3FKZTKlBOM
+iteraciones = 600000
