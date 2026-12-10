@@ -121,3 +121,11 @@ sal = 6Cn/IIy2w0WfRDvV6ZnDQQ==
 iv = nOWimyriXNvCulf0
 llave_cifrada = 9EH6zAmNd/r5kXWpdGlyXMmSo6/9vGw0qnUKDYbpGvQ9JRYX5P4pqS3FKZTKlBOM
 iteraciones = 600000
+
+[USUARIO vigilancia-area]
+nombre = area- vigilancia
+rol = reporte
+sal = +9eHtWiiE/W9+xyqNbJwog==
+iv = XzIkRUmoV+ol/V78
+llave_cifrada = N+G0AAQmOf7WTDKqaGDd3sjra/D583zq70PERbIRxeAhpocIHMCXB0xCE3pFuPZa
+iteraciones = 600000
