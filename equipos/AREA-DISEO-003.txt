@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-DISEO-003 · Activides General
-# Actualizado: 19/11/2026, 8:08:36 a.m.
+# Actualizado: 10/12/2026, 9:50:46 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,10 +34,11 @@ actividad = Pintura
 area = Area | 
 nombre_de_operador = Nombre de operador | 
 
-# ---------------- ÍNDICE DE REGISTROS (2) ----------------
+# ---------------- ÍNDICE DE REGISTROS (3) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Mantenimiento preventivo   | CARLOS GR
+# 0003 | 2026-12-10 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwmbzt7g
@@ -64,3 +65,12 @@ horometro = 11.2
 actividad = Se le entrega 3 llantas negras de 1,1\\2" a Jorge Arredondo
 refacciones = Llantas carritos 1,1\\2"
 observaciones = Material para diversas plataformas
+
+[REGISTRO 0003]
+id = tk-T-0001-mxhqhnw1
+fecha = 2026-12-10
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0001 · Fhkhfjj: Dgjnxf · Solución: Jdijfjfufk · Reportó: Area-diseño el 2026-12-10 09:47
