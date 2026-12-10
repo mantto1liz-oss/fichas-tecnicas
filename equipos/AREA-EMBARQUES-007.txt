@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-EMBARQUES-007 · Activides General
-# Actualizado: 4/12/2026, 3:58:27 p.m.
+# Actualizado: 10/12/2026, 10:07:55 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,12 +32,13 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (4) ----------------
+# ---------------- ÍNDICE DE REGISTROS (5) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-23 | Mantenimiento correctivo   | Benito Sanchez
 # 0003 | 2026-11-26 | Mantenimiento preventivo   | Brandon
 # 0004 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+# 0005 | 2026-12-10 | Mantenimiento correctivo   | Brandon
 
 [REGISTRO 0001]
 id = rmwmnozei
@@ -86,3 +87,12 @@ horometro = 3.56
 actividad = Inspección visual general
 actividad = Limpieza
 actividad = Se pule piso en bajada de línea 4 se le coloca epoxico
+
+[REGISTRO 0005]
+id = tk-T-0001-mxhr3q6i
+fecha = 2026-12-10
+tipo = Mantenimiento correctivo
+tecnico = Brandon
+usuario = brandon
+horometro = 
+observaciones = Ticket T-0001 · Goteras área lockers: Goteras se mojan bancas · Solución: Prueba · Reportó: Area-embarques el 2026-12-10 10:07
