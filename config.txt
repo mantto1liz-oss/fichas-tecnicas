@@ -129,3 +129,11 @@ sal = +9eHtWiiE/W9+xyqNbJwog==
 iv = XzIkRUmoV+ol/V78
 llave_cifrada = N+G0AAQmOf7WTDKqaGDd3sjra/D583zq70PERbIRxeAhpocIHMCXB0xCE3pFuPZa
 iteraciones = 600000
+
+[USUARIO seguridad-indus]
+nombre = Área seguridad-industraial
+rol = reporte
+sal = mWK0Is7u3JhZNxtEnaPNSg==
+iv = UiPOWewrqwly832G
+llave_cifrada = 7SXn0XqSoU0Zdd4Um330llTRE5YEQ6pBc5GhNR5fMhFOU4txUa9nuRbNtw0GmgSi
+iteraciones = 600000
