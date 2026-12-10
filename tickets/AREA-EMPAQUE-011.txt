@@ -2,23 +2,25 @@
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
 # Actualizado: 2026-12-10 15:18
-# Abiertos: 1 · En proceso: 1 · Realizados: 0
+# Abiertos: 0 · En proceso: 2 · Realizados: 0
 # ==========================================================
 
 # ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Abierto     | Media     | 2026-12-10 11:27 | Piso línea 1
+# T-0001 | En proceso  | Media     | 2026-12-10 11:27 | Piso línea 1
 # T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
 
 [TICKET 0001]
 folio = T-0001
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Piso línea 1
 descripcion = Desprendimjneto de epoxicopiso después de rampa
 reporta = Juan manuel
 creado = 2026-12-10 11:27
 creado_por = supervisor-empaque
+atiende = CARLOS GR
+inicio = 2026-12-10 15:18
 
 [TICKET 0002]
 folio = T-0002
