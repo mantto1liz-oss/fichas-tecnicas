@@ -1,17 +1,17 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-SEGURIDAD-012 · Seguridad Industrial
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 17:00
-# Abiertos: 0 · En proceso: 1 · Realizados: 0
+# Actualizado: 2026-12-10 17:01
+# Abiertos: 0 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (1) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | En proceso  | Alta      | 2026-12-10 16:59 | Dgvfjxdhgdrgfthdc
+# T-0001 | Realizado   | Alta      | 2026-12-10 16:59 | Dgvfjxdhgdrgfthdc
 
 [TICKET 0001]
 folio = T-0001
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Dgvfjxdhgdrgfthdc
 descripcion = Fhhdfdxfhbdfc
@@ -20,3 +20,6 @@ creado = 2026-12-10 16:59
 creado_por = seguridad-indus
 atiende = CARLOS GR
 inicio = 2026-12-10 17:00
+cierre = 2026-12-10 17:01
+cerro_por = charlie
+solucion = Frejjfk
