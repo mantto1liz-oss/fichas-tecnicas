@@ -1,14 +1,14 @@
 # ==========================================================
 # TICKETS DE ALERTA · CGR-SERV-GENERALES-0013 · Servicios Generales
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 12:02
-# Abiertos: 1 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-10 12:08
+# Abiertos: 0 · En proceso: 1 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (2) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Media     | 2026-12-02 13:20 | Baños de almacén mujeres
-# T-0002 | Abierto     | Media     | 2026-12-10 12:02 | Baños producción
+# T-0002 | En proceso  | Media     | 2026-12-10 12:02 | Baños producción
 
 [TICKET 0001]
 folio = T-0001
@@ -27,10 +27,12 @@ solucion = Listo queda funcionando
 
 [TICKET 0002]
 folio = T-0002
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Baños producción
 descripcion = Se encuentra tapado un sanitario de los baños de hombres en producción
 reporta = Area -servicios-generales
 creado = 2026-12-10 12:02
 creado_por = servicios-generales
+atiende = CARLOS GR
+inicio = 2026-12-10 12:08
