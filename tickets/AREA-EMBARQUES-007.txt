@@ -1,20 +1,22 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMBARQUES-007 · Área de Embarques
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 10:07
-# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# Actualizado: 2026-12-10 10:08
+# Abiertos: 0 · En proceso: 1 · Realizados: 0
 # ==========================================================
 
 # ---------------- ÍNDICE (1) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Abierto     | Media     | 2026-12-10 10:07 | Goteras área lockers
+# T-0001 | En proceso  | Media     | 2026-12-10 10:07 | Goteras área lockers
 
 [TICKET 0001]
 folio = T-0001
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Goteras área lockers
 descripcion = Goteras se mojan bancas
 reporta = Area-embarques
 creado = 2026-12-10 10:07
 creado_por = supervisor-embarques
+atiende = CARLOS GR
+inicio = 2026-12-10 10:08
