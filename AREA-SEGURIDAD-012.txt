@@ -1,0 +1,38 @@
+# ==========================================================
+# FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
+# Equipo: AREA-SEGURIDAD-012 · Seguridad Industrial
+# Actualizado: 10/12/2026, 10:23:00 a.m.
+# Formato  campo = valor . Las líneas con # son comentarios.
+# ==========================================================
+
+[EQUIPO]
+id = AREA-SEGURIDAD-012
+nombre = Seguridad Industrial
+tipo = Seguridad e higiene
+ubicacion = Planta 1 · Toda la planta
+area = Mantenimiento Industrial
+
+[PLACA]
+Área = Seguridad Industrial
+Responsable = Mantenimiento Industrial · Planta 1
+Alcance = Equipos y señalización de seguridad de toda la planta
+Uso del QR = Trabajos de seguridad industrial; tickets de falla con su QR rojo
+
+[CHECKLIST]
+actividad = [Programado] Extintores: recarga, reposición, señal o soporte
+actividad = [Programado] Lámparas de emergencia: revisión o cambio
+actividad = [Programado] Señalización: rutas de evacuación, salidas y señales de seguridad
+actividad = [Programado] Salidas de emergencia: puertas, barras antipánico y accesos libres
+actividad = [Programado] Detectores de humo y alarma contra incendio
+actividad = [Programado] Botiquines, regaderas y lavaojos de emergencia
+actividad = [Programado] Guardas de máquinas y paros de emergencia
+actividad = [Programado] Barandales, escaleras y pasillos: reparación o pintura de líneas
+actividad = [Programado] Instalaciones eléctricas expuestas: tapas, cables o contactos dañados
+actividad = [Programado] Equipo de protección personal (EPP): reposición o reparación
+actividad = [Programado] Préstamo de herramienta (anotar herramienta, a quién y fecha de devolución en observaciones)
+actividad = [Programado] Otro trabajo (describir en observaciones)
+
+[LECTURAS]
+
+# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# No.  | Fecha      | Tipo                       | Técnico

@@ -938,7 +938,7 @@ function planCSV(){
 /* ═════════ Tickets de alerta (solo administrador y técnicos) ═════════ */
 var TKS=null,tkTab='pend',tkCerrando=null,tkBorrando=null,tkCarga=false,tkTimer=null,tkVistos=null,tkNuevos=0,tkTitulo=document.title;
 var TK_CAMPOS=['folio','estado','prioridad','lugar','descripcion','reporta','creado','creado_por','atiende','inicio','cierre','cerro_por','solucion'];
-var TK_AREAS={TAPICERIA:'Área de Tapicería',COSTURA:'Área de Costura',DISEO:'Área de Diseño',CORTE:'Área de Corte',LLENADO:'Área de Llenado',ALMACEN:'Área de Almacén',EMBARQUES:'Área de Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería'};
+var TK_AREAS={TAPICERIA:'Área de Tapicería',COSTURA:'Área de Costura',DISEO:'Área de Diseño',CORTE:'Área de Corte',LLENADO:'Área de Llenado',ALMACEN:'Área de Almacén',EMBARQUES:'Área de Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería',EMPAQUE:'Área de Empaque',SEGURIDAD:'Seguridad Industrial'};
 var TK_EXTRA={'CGR-SERV-GENERALES-0013':'Servicios Generales'};
 function esTkArea(id){return /^AREA-/.test(id)||!!TK_EXTRA[id]}
 function verTickets(){return !!(SES&&!LEGACY&&(SES.rol==='admin'||SES.rol==='tecnico'))}

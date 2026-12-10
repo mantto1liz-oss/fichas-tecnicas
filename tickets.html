@@ -247,10 +247,10 @@ function loginHTML(){
    '<div class="fgrid"><div class="f"><label for="l-u">Usuario</label><input id="l-u" autocapitalize="off" autocomplete="username"></div><div class="f"><label for="l-p">Contraseña</label><input id="l-p" type="password" autocomplete="current-password"></div></div>'+
    '<div class="row"><button class="btn" type="submit"'+(busy?' disabled':'')+'>'+(busy?'<i class="spin"></i>Verificando…':'Entrar')+'</button><button class="btn light" type="button" data-a="volver">Volver</button></div></div></form>';
 }
-var AREAS_N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería'};
+var AREAS_N={TAPICERIA:'Tapicería',COSTURA:'Costura',DISEO:'Diseño',CORTE:'Corte',LLENADO:'Llenado',ALMACEN:'Almacén',EMBARQUES:'Embarques','SALA-EXHIBICION':'Sala de exhibición',OFICINAS:'Oficinas',INGENIERIA:'Ingeniería',EMPAQUE:'Empaque',SEGURIDAD:'Seguridad Industrial'};
 var TK_EXTRA={'CGR-SERV-GENERALES-0013':'Servicios Generales'};
 function esTkArea(id){return /^AREA-/.test(id)||!!TK_EXTRA[id]}
-function nombreArea(id){if(TK_EXTRA[id])return TK_EXTRA[id];var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
+function nombreArea(id){if(TK_EXTRA[id])return TK_EXTRA[id];var m=String(id).match(/^AREA-(.+)-\d+$/);if(!m)return id;var k=m[1];return AREAS_N[k]?(/^(Oficinas|Ingeniería|Sala|Seguridad)/.test(AREAS_N[k])?AREAS_N[k]:'Área de '+AREAS_N[k]):'Área '+k.charAt(0)+k.slice(1).toLowerCase()}
 var LISTA=null;
 async function cargarLista(){
   var cat=await txtFetch('equipos.txt').catch(function(){return null});
