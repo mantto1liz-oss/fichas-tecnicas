@@ -1,0 +1,60 @@
+# ==========================================================
+# FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
+# Equipo: AREA-EMPAQUE-011 · Área de Empaque
+# Actualizado: 2/12/2026, 11:41:04 a.m.
+# Formato  campo = valor . Las líneas con # son comentarios.
+# ==========================================================
+
+[EQUIPO]
+id = AREA-EMPAQUE-011
+nombre = Área de Empaque
+tipo = Preventivo-Correctivo
+ubicacion = Planta 1 · Empaque
+area = Mantenimiento Industrial
+unidades_titulo = Equipos del área
+unidad_etiqueta = Equipo
+
+[PLACA]
+Área = Empaque
+Responsable = Mantenimiento Industrial · Planta 1
+Equipos incluidos = Cortadora de cartón Radillo (CGR-CCA-001) y Cortadora Polipack (CGR-POL-001)
+Uso del QR = Trabajos del área y de sus equipos; tickets de falla con su QR rojo
+
+[CHECKLIST]
+actividad = [Programado] Inspección visual general del área
+actividad = [Programado] Limpieza del área y de los equipos
+actividad = [Programado] Electricidad: contactos, extensiones, iluminación y tableros
+actividad = [Programado] Neumática: mangueras, conexiones y fugas de aire
+actividad = [Programado] Soldadura o reparación de mesas, carros y estructuras
+actividad = [Programado] Cortadora de cartón: revisión y ajuste de cuchilla, guías y topes
+actividad = [Programado] Cortadora de cartón: lubricación y apriete de tornillería
+actividad = [Programado] Cortadora de cartón: revisión de guardas y paro de emergencia
+actividad = [Programado] Polipack: revisión de resistencia y teflón de sellado
+actividad = [Programado] Polipack: limpieza de rodillos y ajuste de temperatura
+actividad = [Programado] Polipack: revisión de cuchilla de corte y guardas
+actividad = [Programado] Préstamo de herramienta (anotar herramienta, a quién y fecha de devolución en observaciones)
+actividad = [Programado] Otro trabajo (describir en observaciones)
+
+[LECTURAS]
+
+# ---------------- UNIDADES / BOMBAS (2) ----------------
+[UNIDAD 01]
+nombre = Cortadora de cartón Radillo
+ubicacion = Empaque · Corte de cartón
+marca = Radillo
+modelo = Guillotina de cartón
+serie = Por capturar
+notas = Ficha completa y plan propio en el QR CGR-CCA-001.
+estado = Operando
+
+[UNIDAD 02]
+nombre = Cortadora Polipack
+ubicacion = Empaque · Polipack
+marca = Por capturar
+modelo = Selladora termorretráctil / cortadora
+serie = Por capturar
+notas = Ficha completa y plan propio en el QR CGR-POL-001.
+estado = Operando
+
+# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# No.  | Fecha      | Tipo                       | Técnico
