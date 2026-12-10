@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-CERDCOJ01 · CERRADORA DE COJINES 01
-# Actualizado: 10/12/2026, 4:12:54 p.m.
+# Actualizado: 10/12/2026, 4:14:08 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,9 +32,10 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-12-03 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-12-10 | Mantenimiento preventivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmxi452or
@@ -50,3 +51,18 @@ actividad = Ajuste de tornillería
 actividad = Prueba de funcionamiento
 actividad = Se realizan servicio anual , servicio a válvulas 5x3 y 2 x 3 , regulador,cambio de manguera del 3 al 8 se engrasa y se le cambia bujes de flechas laterales
 observaciones = Se realiza mantenimiento anual  el término el día 10 de diciembre 2026
+
+[REGISTRO 0002]
+id = rmxi46nh0
+fecha = 2026-12-10
+tipo = Mantenimiento preventivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 12
+actividad = Inspección visual general
+actividad = Limpieza
+actividad = Lubricación
+actividad = Ajuste de tornillería
+actividad = Prueba de funcionamiento
+actividad = Se realiza mantenimiento anual en observación
+observaciones = Se realiza mantenimiento anual queda en observación
