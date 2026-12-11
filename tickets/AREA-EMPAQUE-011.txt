@@ -1,14 +1,14 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 14:51
-# Abiertos: 0 · En proceso: 4 · Realizados: 2
+# Actualizado: 2026-12-11 14:52
+# Abiertos: 0 · En proceso: 3 · Realizados: 3
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | En proceso  | Media     | 2026-12-10 11:27 | Piso línea 1
-# T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
+# T-0002 | Realizado   | Media     | 2026-12-10 12:49 | Empaque
 # T-0003 | Realizado   | Alta      | 2026-12-11 12:50 | Máquina corte cartón
 # T-0004 | Realizado   | Alta      | 2026-12-11 13:08 | Piso línea 2
 # T-0005 | En proceso  | Media     | 2026-12-11 13:34 | Manguera
@@ -28,7 +28,7 @@ inicio = 2026-12-10 15:18
 
 [TICKET 0002]
 folio = T-0002
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Empaque
 descripcion = Poner llantas a dos mesas de trabajo de preferencia de loas de carritos de cojineria
@@ -37,6 +37,9 @@ creado = 2026-12-10 12:49
 creado_por = supervisor-empaque
 atiende = CARLOS GR
 inicio = 2026-12-10 15:18
+cierre = 2026-12-11 14:52
+cerro_por = charlie
+solucion = Se colocan 8 llantas giratorias a 1" con freno
 
 [TICKET 0003]
 folio = T-0003
