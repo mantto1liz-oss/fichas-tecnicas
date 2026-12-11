@@ -1,25 +1,9 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-DISEO-003 · Área de Diseño
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 09:50
-# Abiertos: 0 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-11 14:49
+# Abiertos: 0 · En proceso: 0 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (0) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Realizado   | Alta      | 2026-12-10 09:47 | Fhkhfjj
-
-[TICKET 0001]
-folio = T-0001
-estado = Realizado
-prioridad = Alta
-lugar = Fhkhfjj
-descripcion = Dgjnxf
-reporta = Area-diseño
-creado = 2026-12-10 09:47
-creado_por = supervisor-dise
-atiende = CARLOS GR
-inicio = 2026-12-10 09:50
-cierre = 2026-12-10 09:50
-cerro_por = charlie
-solucion = Jdijfjfufk
