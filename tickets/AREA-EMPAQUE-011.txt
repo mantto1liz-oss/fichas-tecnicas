@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 16:05
-# Abiertos: 0 · En proceso: 2 · Realizados: 4
+# Actualizado: 2026-12-11 16:06
+# Abiertos: 0 · En proceso: 1 · Realizados: 5
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
@@ -12,7 +12,7 @@
 # T-0003 | Realizado   | Alta      | 2026-12-11 12:50 | Máquina corte cartón
 # T-0004 | Realizado   | Alta      | 2026-12-11 13:08 | Piso línea 2
 # T-0005 | Realizado   | Media     | 2026-12-11 13:34 | Manguera
-# T-0006 | En proceso  | Media     | 2026-12-11 14:06 | Empaque
+# T-0006 | Realizado   | Media     | 2026-12-11 14:06 | Empaque
 
 [TICKET 0001]
 folio = T-0001
@@ -88,7 +88,7 @@ solucion = Se repara cambiando conexión
 
 [TICKET 0006]
 folio = T-0006
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Empaque
 descripcion = Fuga de aire en mangueras azules
@@ -97,3 +97,6 @@ creado = 2026-12-11 14:06
 creado_por = supervisor-empaque
 atiende = CARLOS GR
 inicio = 2026-12-11 14:51
+cierre = 2026-12-11 16:06
+cerro_por = charlie
+solucion = Se repara cambiando conexión y abrazaderas
