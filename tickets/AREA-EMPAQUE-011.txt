@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 14:50
-# Abiertos: 1 · En proceso: 4 · Realizados: 1
+# Actualizado: 2026-12-11 14:51
+# Abiertos: 1 · En proceso: 3 · Realizados: 2
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
@@ -10,7 +10,7 @@
 # T-0001 | En proceso  | Media     | 2026-12-10 11:27 | Piso línea 1
 # T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
 # T-0003 | Realizado   | Alta      | 2026-12-11 12:50 | Máquina corte cartón
-# T-0004 | En proceso  | Alta      | 2026-12-11 13:08 | Piso línea 2
+# T-0004 | Realizado   | Alta      | 2026-12-11 13:08 | Piso línea 2
 # T-0005 | En proceso  | Media     | 2026-12-11 13:34 | Manguera
 # T-0006 | Abierto     | Media     | 2026-12-11 14:06 | Empaque
 
@@ -55,7 +55,7 @@ solucion = Se realizan ajustes
 
 [TICKET 0004]
 folio = T-0004
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Piso línea 2
 descripcion = Se está agrietando , daña las patas de los muebles
@@ -64,6 +64,9 @@ creado = 2026-12-11 13:08
 creado_por = supervisor-empaque
 atiende = CARLOS GR
 inicio = 2026-12-11 13:23
+cierre = 2026-12-11 14:51
+cerro_por = charlie
+solucion = Se realiza un desbaste de concreto y epoxico
 
 [TICKET 0005]
 folio = T-0005
