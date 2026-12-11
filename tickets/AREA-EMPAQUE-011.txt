@@ -1,15 +1,16 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 12:50
-# Abiertos: 1 · En proceso: 2 · Realizados: 0
+# Actualizado: 2026-12-11 13:08
+# Abiertos: 2 · En proceso: 2 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (3) ----------------
+# ---------------- ÍNDICE (4) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | En proceso  | Media     | 2026-12-10 11:27 | Piso línea 1
 # T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
 # T-0003 | Abierto     | Alta      | 2026-12-11 12:50 | Máquina corte cartón
+# T-0004 | Abierto     | Alta      | 2026-12-11 13:08 | Piso línea 2
 
 [TICKET 0001]
 folio = T-0001
@@ -43,4 +44,14 @@ lugar = Máquina corte cartón
 descripcion = Se detiene a medio corte
 reporta = Área empaque
 creado = 2026-12-11 12:50
+creado_por = supervisor-empaque
+
+[TICKET 0004]
+folio = T-0004
+estado = Abierto
+prioridad = Alta
+lugar = Piso línea 2
+descripcion = Se está agrietando , daña las patas de los muebles
+reporta = Área empaque
+creado = 2026-12-11 13:08
 creado_por = supervisor-empaque
