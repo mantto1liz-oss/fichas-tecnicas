@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 14:25
-# Abiertos: 1 · En proceso: 0 · Realizados: 6
+# Actualizado: 2026-12-11 15:23
+# Abiertos: 0 · En proceso: 1 · Realizados: 6
 # ==========================================================
 
 # ---------------- ÍNDICE (7) ----------------
@@ -13,7 +13,7 @@
 # T-0005 | Realizado   | Alta      | 2026-12-08 11:36 | IQ80
 # T-0006 | Realizado   | Alta      | 2026-12-08 14:19 | IH8
 # T-0007 | Realizado   | Alta      | 2026-12-08 16:51 | IQ80
-# T-0008 | Abierto     | Alta      | 2026-12-11 14:25 | IQ80
+# T-0008 | En proceso  | Alta      | 2026-12-11 14:25 | IQ80
 
 [TICKET 0002]
 folio = T-0002
@@ -107,10 +107,12 @@ solucion = Se retira plástico atorado en los peines y queda en funcionamiento l
 
 [TICKET 0008]
 folio = T-0008
-estado = Abierto
+estado = En proceso
 prioridad = Alta
 lugar = IQ80
 descripcion = Cepillos sin dientes ocasiona que la pieza se deforme y realice corte mal
 reporta = Area-corte
 creado = 2026-12-11 14:25
 creado_por = supervisor-corte
+atiende = CARLOS GR
+inicio = 2026-12-11 15:23
