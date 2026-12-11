@@ -1,25 +1,9 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-VIGILANCIA-013 · Vigilancia
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 16:50
-# Abiertos: 0 · En proceso: 0 · Realizados: 1
+# Actualizado: 2026-12-11 14:48
+# Abiertos: 0 · En proceso: 0 · Realizados: 0
 # ==========================================================
 
-# ---------------- ÍNDICE (1) ----------------
+# ---------------- ÍNDICE (0) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Realizado   | Baja      | 2026-12-10 16:47 | Egjirdh
-
-[TICKET 0001]
-folio = T-0001
-estado = Realizado
-prioridad = Baja
-lugar = Egjirdh
-descripcion = Dhyrjkgf
-reporta = Salomon
-creado = 2026-12-10 16:47
-creado_por = vigilancia-area
-atiende = CARLOS GR
-inicio = 2026-12-10 16:49
-cierre = 2026-12-10 16:50
-cerro_por = charlie
-solucion = Listo prueba
