@@ -1,15 +1,15 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 14:45
-# Abiertos: 2 · En proceso: 4 · Realizados: 0
+# Actualizado: 2026-12-11 14:50
+# Abiertos: 2 · En proceso: 3 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | En proceso  | Media     | 2026-12-10 11:27 | Piso línea 1
 # T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
-# T-0003 | En proceso  | Alta      | 2026-12-11 12:50 | Máquina corte cartón
+# T-0003 | Realizado   | Alta      | 2026-12-11 12:50 | Máquina corte cartón
 # T-0004 | En proceso  | Alta      | 2026-12-11 13:08 | Piso línea 2
 # T-0005 | Abierto     | Media     | 2026-12-11 13:34 | Manguera
 # T-0006 | Abierto     | Media     | 2026-12-11 14:06 | Empaque
@@ -40,7 +40,7 @@ inicio = 2026-12-10 15:18
 
 [TICKET 0003]
 folio = T-0003
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Máquina corte cartón
 descripcion = Se detiene a medio corte
@@ -49,6 +49,9 @@ creado = 2026-12-11 12:50
 creado_por = supervisor-empaque
 atiende = CARLOS GR
 inicio = 2026-12-11 14:45
+cierre = 2026-12-11 14:50
+cerro_por = charlie
+solucion = Se realizan ajustes
 
 [TICKET 0004]
 folio = T-0004
