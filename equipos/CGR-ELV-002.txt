@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-ELV-002 · Elevador de Plataforma – Embarques
-# Actualizado: 12/11/2026, 11:43:21 a.m.
+# Actualizado: 11/12/2026, 10:37:55 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,9 +35,10 @@ actividad = [Anual] Emitir reporte de mantenimiento firmado – registrar observ
 [LECTURAS]
 corriente_a = Corriente motor | A
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-10 | Mantenimiento correctivo   | Benito Sanchez
+# 0002 | 2026-12-10 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwdu6l70
@@ -48,3 +49,13 @@ usuario = benito
 horometro = 3.3
 actividad = Se repara el microswitch de la puerta de arriba
 observaciones = Queda funcionando bien
+
+[REGISTRO 0002]
+id = rmxj7m5ib
+fecha = 2026-12-10
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+actividad = Revisión micros
+observaciones = Puertas mal cerrada reportan que no sube el elevador
