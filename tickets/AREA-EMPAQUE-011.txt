@@ -2,7 +2,7 @@
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
 # Actualizado: 2026-12-11 14:50
-# Abiertos: 2 · En proceso: 3 · Realizados: 1
+# Abiertos: 1 · En proceso: 4 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
@@ -11,7 +11,7 @@
 # T-0002 | En proceso  | Media     | 2026-12-10 12:49 | Empaque
 # T-0003 | Realizado   | Alta      | 2026-12-11 12:50 | Máquina corte cartón
 # T-0004 | En proceso  | Alta      | 2026-12-11 13:08 | Piso línea 2
-# T-0005 | Abierto     | Media     | 2026-12-11 13:34 | Manguera
+# T-0005 | En proceso  | Media     | 2026-12-11 13:34 | Manguera
 # T-0006 | Abierto     | Media     | 2026-12-11 14:06 | Empaque
 
 [TICKET 0001]
@@ -67,13 +67,15 @@ inicio = 2026-12-11 13:23
 
 [TICKET 0005]
 folio = T-0005
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Manguera
 descripcion = Fuga aire
 reporta = Área empaque
 creado = 2026-12-11 13:34
 creado_por = supervisor-empaque
+atiende = CARLOS GR
+inicio = 2026-12-11 14:50
 
 [TICKET 0006]
 folio = T-0006
