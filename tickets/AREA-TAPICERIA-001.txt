@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 16:06
-# Abiertos: 1 · En proceso: 0 · Realizados: 8
+# Actualizado: 2026-12-14 16:26
+# Abiertos: 2 · En proceso: 0 · Realizados: 8
 # ==========================================================
 
-# ---------------- ÍNDICE (9) ----------------
+# ---------------- ÍNDICE (10) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
@@ -16,6 +16,7 @@
 # T-0008 | Realizado   | Alta      | 2026-12-03 08:23 | Manguera
 # T-0009 | Realizado   | Alta      | 2026-12-07 15:01 | Cople línea 3 banco 4 con Solorio
 # T-0010 | Abierto     | Media     | 2026-12-11 16:06 | Línea 5 acomodo de convellos al final de la linea
+# T-0011 | Abierto     | Alta      | 2026-12-14 16:26 | Pistola de calor
 
 [TICKET 0001]
 folio = T-0001
@@ -145,4 +146,14 @@ lugar = Línea 5 acomodo de convellos al final de la linea
 descripcion = Ingeniería y calidad solicita convellos al final de la línea para que las bases queden a una altura considerable para su revisión y poder tomarlas para su empaque. Esto ayuda a que las auditoras y empacadores tengan mejor maniobra en su actividad a desempeñar.
 reporta = Area-tapiceria
 creado = 2026-12-11 16:06
+creado_por = supervisor-tapiceria
+
+[TICKET 0011]
+folio = T-0011
+estado = Abierto
+prioridad = Alta
+lugar = Pistola de calor
+descripcion = Reparación de cable trae falso contacto
+reporta = Area-tapiceria
+creado = 2026-12-14 16:26
 creado_por = supervisor-tapiceria
