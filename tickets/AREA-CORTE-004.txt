@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-14 15:21
-# Abiertos: 1 · En proceso: 0 · Realizados: 7
+# Actualizado: 2026-12-14 15:35
+# Abiertos: 0 · En proceso: 1 · Realizados: 7
 # ==========================================================
 
 # ---------------- ÍNDICE (8) ----------------
@@ -14,7 +14,7 @@
 # T-0006 | Realizado   | Alta      | 2026-12-08 14:19 | IH8
 # T-0007 | Realizado   | Alta      | 2026-12-08 16:51 | IQ80
 # T-0008 | Realizado   | Alta      | 2026-12-11 14:25 | IQ80
-# T-0009 | Abierto     | Alta      | 2026-12-14 15:21 | Ih8
+# T-0009 | En proceso  | Alta      | 2026-12-14 15:21 | Ih8
 
 [TICKET 0002]
 folio = T-0002
@@ -123,10 +123,12 @@ solucion = No se repara nada no hay nada que revisar
 
 [TICKET 0009]
 folio = T-0009
-estado = Abierto
+estado = En proceso
 prioridad = Alta
 lugar = Ih8
 descripcion = Obturador donde se inserta el rollo de papel perforado, esta atorado
 reporta = Area-corte
 creado = 2026-12-14 15:21
 creado_por = supervisor-corte
+atiende = CARLOS GR
+inicio = 2026-12-14 15:35
