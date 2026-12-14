@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 8/12/2026, 5:18:16 pm
+# Actualizado: 14/12/2026, 3:38:07 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,7 +34,7 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (9) ----------------
+# ---------------- ÍNDICE DE REGISTROS (10) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
@@ -45,6 +45,7 @@ area = Area |
 # 0007 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0008 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0009 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
+# 0010 | 2026-12-14 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -134,3 +135,12 @@ tecnico = Benito Sanchez
 usuario = benito
 horometro = 
 observaciones = Ticket T-0007 · IQ80: Plástico se atora en los cepillos · Solución: Se retira plástico atorado en los peines y queda en funcionamiento la máquina · Reportó: Area-corte el 2026-12-08 16:51
+
+[REGISTRO 0010]
+id = tk-T-0009-mxnsnre0
+fecha = 2026-12-14
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0009 · Ih8: Obturador donde se inserta el rollo de papel perforado, esta atorado · Solución: Se desbasta y pule el tubo · Reportó: Area-corte el 2026-12-14 15:21
