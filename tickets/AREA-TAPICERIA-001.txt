@@ -2,7 +2,7 @@
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
 # Actualizado: 2026-12-15 14:12
-# Abiertos: 0 · En proceso: 1 · Realizados: 9
+# Abiertos: 0 · En proceso: 0 · Realizados: 10
 # ==========================================================
 
 # ---------------- ÍNDICE (10) ----------------
@@ -15,7 +15,7 @@
 # T-0007 | Realizado   | Media     | 2026-12-02 15:57 | Linea 2 banco 1
 # T-0008 | Realizado   | Alta      | 2026-12-03 08:23 | Manguera
 # T-0009 | Realizado   | Alta      | 2026-12-07 15:01 | Cople línea 3 banco 4 con Solorio
-# T-0010 | En proceso  | Media     | 2026-12-11 16:06 | Línea 5 acomodo de convellos al final de la linea
+# T-0010 | Realizado   | Media     | 2026-12-11 16:06 | Línea 5 acomodo de convellos al final de la linea
 # T-0011 | Realizado   | Alta      | 2026-12-14 16:26 | Pistola de calor
 
 [TICKET 0001]
@@ -140,7 +140,7 @@ solucion = Se reemplaza manguera de 1/4
 
 [TICKET 0010]
 folio = T-0010
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Línea 5 acomodo de convellos al final de la linea
 descripcion = Ingeniería y calidad solicita convellos al final de la línea para que las bases queden a una altura considerable para su revisión y poder tomarlas para su empaque. Esto ayuda a que las auditoras y empacadores tengan mejor maniobra en su actividad a desempeñar.
@@ -149,6 +149,9 @@ creado = 2026-12-11 16:06
 creado_por = supervisor-tapiceria
 atiende = CARLOS GR
 inicio = 2026-12-15 14:12
+cierre = 2026-12-15 14:12
+cerro_por = charlie
+solucion = No realiza nada el mismo personal realizó actividades
 
 [TICKET 0011]
 folio = T-0011
