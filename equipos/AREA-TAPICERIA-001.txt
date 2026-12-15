@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 8/12/2026, 1:40:28 pm
+# Actualizado: 15/12/2026, 2:11:47 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (25) ----------------
+# ---------------- ÍNDICE DE REGISTROS (26) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -62,6 +62,7 @@ nombre_operdor = Nombre operdor |
 # 0023 | 2026-12-03 | Mantenimiento correctivo   | CARLOS GR
 # 0024 | 2026-12-08 | Mantenimiento correctivo   | CARLOS GR
 # 0025 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
+# 0026 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -370,3 +371,12 @@ horometro = 1.4
 actividad = Inspección visual general
 actividad = Se realiza la reparación de una tijeras
 observaciones = Quedan en buen funcionamiento
+
+[REGISTRO 0026]
+id = tk-T-0011-mxp50l6n
+fecha = 2026-12-15
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0011 · Pistola de calor: Reparación de cable trae falso contacto · Solución: Se repara cable de alimentación dañado · Reportó: Area-tapiceria el 2026-12-14 16:26
