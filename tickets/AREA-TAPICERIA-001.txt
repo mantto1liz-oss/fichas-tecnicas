@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-14 16:26
-# Abiertos: 2 · En proceso: 0 · Realizados: 8
+# Actualizado: 2026-12-15 14:11
+# Abiertos: 1 · En proceso: 0 · Realizados: 9
 # ==========================================================
 
 # ---------------- ÍNDICE (10) ----------------
@@ -16,7 +16,7 @@
 # T-0008 | Realizado   | Alta      | 2026-12-03 08:23 | Manguera
 # T-0009 | Realizado   | Alta      | 2026-12-07 15:01 | Cople línea 3 banco 4 con Solorio
 # T-0010 | Abierto     | Media     | 2026-12-11 16:06 | Línea 5 acomodo de convellos al final de la linea
-# T-0011 | Abierto     | Alta      | 2026-12-14 16:26 | Pistola de calor
+# T-0011 | Realizado   | Alta      | 2026-12-14 16:26 | Pistola de calor
 
 [TICKET 0001]
 folio = T-0001
@@ -150,10 +150,15 @@ creado_por = supervisor-tapiceria
 
 [TICKET 0011]
 folio = T-0011
-estado = Abierto
+estado = Realizado
 prioridad = Alta
 lugar = Pistola de calor
 descripcion = Reparación de cable trae falso contacto
 reporta = Area-tapiceria
 creado = 2026-12-14 16:26
 creado_por = supervisor-tapiceria
+atiende = CARLOS GR
+inicio = 2026-12-15 14:11
+cierre = 2026-12-15 14:11
+cerro_por = charlie
+solucion = Se repara cable de alimentación dañado
