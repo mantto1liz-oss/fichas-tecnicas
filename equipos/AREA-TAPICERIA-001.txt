@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 15/12/2026, 2:11:47 p.m.
+# Actualizado: 15/12/2026, 2:12:52 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (26) ----------------
+# ---------------- ÍNDICE DE REGISTROS (27) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -63,6 +63,7 @@ nombre_operdor = Nombre operdor |
 # 0024 | 2026-12-08 | Mantenimiento correctivo   | CARLOS GR
 # 0025 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0026 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
+# 0027 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -380,3 +381,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0011 · Pistola de calor: Reparación de cable trae falso contacto · Solución: Se repara cable de alimentación dañado · Reportó: Area-tapiceria el 2026-12-14 16:26
+
+[REGISTRO 0027]
+id = tk-T-0010-mxp51zx6
+fecha = 2026-12-15
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0010 · Línea 5 acomodo de convellos al final de la linea: Ingeniería y calidad solicita convellos al final de la línea para que las bases queden a una altura considerable para su revisión y poder tomarlas para su empaque. Esto ayuda a que las auditoras y empacadores tengan mejor maniobra en su actividad a desempeñar. · Solución: No realiza nada el mismo personal realizó actividades · Reportó: Area-tapiceria el 2026-12-11 16:06
