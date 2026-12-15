@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-LLENADO-005 · Área de Llenado
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-15 14:43
-# Abiertos: 1 · En proceso: 0 · Realizados: 4
+# Actualizado: 2026-12-15 14:45
+# Abiertos: 0 · En proceso: 1 · Realizados: 4
 # ==========================================================
 
 # ---------------- ÍNDICE (5) ----------------
@@ -11,7 +11,7 @@
 # T-0002 | Realizado   | Alta      | 2026-12-04 09:34 | Recuperador de línea pluma
 # T-0003 | Realizado   | Alta      | 2026-12-04 11:16 | Pastilla de abridor línea fibra
 # T-0004 | Realizado   | Media     | 2026-12-07 11:23 | Ventilador centrifugo
-# T-0005 | Abierto     | Alta      | 2026-12-15 14:43 | Abridora de fibra wise
+# T-0005 | En proceso  | Alta      | 2026-12-15 14:43 | Abridora de fibra wise
 
 [TICKET 0001]
 folio = T-0001
@@ -75,10 +75,12 @@ solucion = Se realizó ajuste de aspas y ajuste de opresores
 
 [TICKET 0005]
 folio = T-0005
-estado = Abierto
+estado = En proceso
 prioridad = Alta
 lugar = Abridora de fibra wise
 descripcion = Se boto la pastilla del abridor grande
 reporta = Area-llenado
 creado = 2026-12-15 14:43
 creado_por = supervisor-llenado
+atiende = CARLOS GR
+inicio = 2026-12-15 14:45
