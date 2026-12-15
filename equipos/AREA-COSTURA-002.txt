@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-COSTURA-002 · Activides General
-# Actualizado: 15/12/2026, 4:29:43 pm
+# Actualizado: 15/12/2026, 4:33:47 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea# |
 operacion = Operacion# | 
 nombre_operador = nombre operador | 
 
-# ---------------- ÍNDICE DE REGISTROS (7) ----------------
+# ---------------- ÍNDICE DE REGISTROS (8) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-30 | Mantenimiento correctivo   | Benito Sanchez
@@ -44,6 +44,7 @@ nombre_operador = nombre operador |
 # 0005 | 2026-12-03 | Mantenimiento correctivo   | Benito Sanchez
 # 0006 | 2026-12-10 | Mantenimiento correctivo   | CARLOS GR
 # 0007 | 2026-12-15 | Mantenimiento correctivo   | Benito Sanchez
+# 0008 | 2026-12-15 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwmo8z5j
@@ -117,3 +118,16 @@ tecnico = Benito Sanchez
 usuario = benito
 horometro = 
 observaciones = Ticket T-0004 · Linea 4 operación 4: Silla descompuesta · Solución: Se perfora a la medida requerida, se sujeta con pina broca, se reemplazan llantitas y queda en buen funcionamiento · Reportó: Area-costura el 2026-12-15 13:00
+
+[REGISTRO 0008]
+id = rmxpa36yi
+fecha = 2026-12-15
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+actividad = Inspección visual general
+actividad = Se realiza un banco posa pie
+linea = 1
+operacion = 3
+observaciones = Queda en funcionamiento
