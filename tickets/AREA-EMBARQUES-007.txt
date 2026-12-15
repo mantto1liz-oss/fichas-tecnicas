@@ -1,15 +1,16 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMBARQUES-007 · Área de Embarques
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-10 11:01
-# Abiertos: 0 · En proceso: 1 · Realizados: 2
+# Actualizado: 2026-12-15 09:59
+# Abiertos: 1 · En proceso: 1 · Realizados: 2
 # ==========================================================
 
-# ---------------- ÍNDICE (3) ----------------
+# ---------------- ÍNDICE (4) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Media     | 2026-12-10 10:07 | Goteras área lockers
 # T-0002 | En proceso  | Media     | 2026-12-10 10:15 | Área de cortinas rampa embarques
 # T-0003 | Realizado   | Alta      | 2026-12-10 10:41 | Elevador de carga embarques
+# T-0004 | Abierto     | Alta      | 2026-12-15 09:59 | Elevador carga
 
 [TICKET 0001]
 folio = T-0001
@@ -52,3 +53,13 @@ inicio = 2026-12-10 10:28
 cierre = 2026-12-10 11:01
 cerro_por = charlie
 solucion = Se revisan micros ,puerta mal cerrada
+
+[TICKET 0004]
+folio = T-0004
+estado = Abierto
+prioridad = Alta
+lugar = Elevador carga
+descripcion = No funciona el elevador de carga \nNo sube ,no baja
+reporta = Area-embarques
+creado = 2026-12-15 09:59
+creado_por = supervisor-embarques
