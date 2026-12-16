@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-OFICINAS-009 · Oficinas
-# Actualizado: 4/12/2026, 4:44:33 p.m.
+# Actualizado: 16/12/2026, 4:18:00 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,9 +35,10 @@ actividad = [Programado] Otro trabajo (describir en observaciones)
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-12-16 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmx9kmo01
@@ -47,3 +48,14 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 4.43
 actividad = Se le coloca epoxico a orificios del piso
+
+[REGISTRO 0002]
+id = rmxqoyril
+fecha = 2026-12-16
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 4.17
+actividad = [Programado] Cambio o reparación de llantas (rodajas) de sillas
+refacciones = 5 llantitas
+observaciones = Queda en buen funcionamiento
