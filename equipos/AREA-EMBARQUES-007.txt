@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-EMBARQUES-007 · Activides General
-# Actualizado: 15/12/2026, 2:12:05 p.m.
+# Actualizado: 16/12/2026, 10:22:42 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,7 +32,7 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (8) ----------------
+# ---------------- ÍNDICE DE REGISTROS (9) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-23 | Mantenimiento correctivo   | Benito Sanchez
@@ -42,6 +42,7 @@ temperatura_c = Temperatura | °C
 # 0006 | 2026-12-10 | Mantenimiento correctivo   | CARLOS GR
 # 0007 | 2026-12-15 | Mantenimiento preventivo   | Brandon
 # 0008 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
+# 0009 | 2026-12-16 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwmnozei
@@ -128,3 +129,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0004 · Elevador carga: No funciona el elevador de carga \nNo sube ,no baja · Solución: Puerta mal cerrada · Reportó: Area-embarques el 2026-12-15 09:59
+
+[REGISTRO 0009]
+id = tk-T-0005-mxqc9uqu
+fecha = 2026-12-16
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0005 · Elevador embarques: Elevador no sirve un sensor de puerta · Solución: Se ajusta micro y tópe · Reportó: Area-embarques Alejandro flores el 2026-12-16 10:05
