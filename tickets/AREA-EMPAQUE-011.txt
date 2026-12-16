@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-11 16:06
-# Abiertos: 0 · En proceso: 1 · Realizados: 5
+# Actualizado: 2026-12-16 13:06
+# Abiertos: 1 · En proceso: 1 · Realizados: 5
 # ==========================================================
 
-# ---------------- ÍNDICE (6) ----------------
+# ---------------- ÍNDICE (7) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | En proceso  | Media     | 2026-12-10 11:27 | Piso línea 1
 # T-0002 | Realizado   | Media     | 2026-12-10 12:49 | Empaque
@@ -13,6 +13,7 @@
 # T-0004 | Realizado   | Alta      | 2026-12-11 13:08 | Piso línea 2
 # T-0005 | Realizado   | Media     | 2026-12-11 13:34 | Manguera
 # T-0006 | Realizado   | Media     | 2026-12-11 14:06 | Empaque
+# T-0007 | Abierto     | Media     | 2026-12-16 13:06 | Empaque
 
 [TICKET 0001]
 folio = T-0001
@@ -100,3 +101,13 @@ inicio = 2026-12-11 14:51
 cierre = 2026-12-11 16:06
 cerro_por = charlie
 solucion = Se repara cambiando conexión y abrazaderas
+
+[TICKET 0007]
+folio = T-0007
+estado = Abierto
+prioridad = Media
+lugar = Empaque
+descripcion = Realizar bancos para empaque de cabeceras
+reporta = Área empaque
+creado = 2026-12-16 13:06
+creado_por = supervisor-empaque
