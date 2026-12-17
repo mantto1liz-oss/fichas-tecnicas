@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 15/12/2026, 2:12:52 p.m.
+# Actualizado: 17/12/2026, 9:55:27 am
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (27) ----------------
+# ---------------- ÍNDICE DE REGISTROS (28) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -64,6 +64,7 @@ nombre_operdor = Nombre operdor |
 # 0025 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0026 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
 # 0027 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
+# 0028 | 2026-12-17 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -390,3 +391,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0010 · Línea 5 acomodo de convellos al final de la linea: Ingeniería y calidad solicita convellos al final de la línea para que las bases queden a una altura considerable para su revisión y poder tomarlas para su empaque. Esto ayuda a que las auditoras y empacadores tengan mejor maniobra en su actividad a desempeñar. · Solución: No realiza nada el mismo personal realizó actividades · Reportó: Area-tapiceria el 2026-12-11 16:06
+
+[REGISTRO 0028]
+id = tk-T-0012-mxrqqnvy
+fecha = 2026-12-17
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0012 · Manguera línea 5: Favor de colocar un conector a la manguera · Solución: Se realizó el reemplazo de 3 conectores rápidos con espiga · Reportó: Area-tapiceria el 2026-12-17 09:21
