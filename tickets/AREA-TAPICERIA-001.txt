@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-15 14:12
-# Abiertos: 0 · En proceso: 0 · Realizados: 10
+# Actualizado: 2026-12-17 09:21
+# Abiertos: 1 · En proceso: 0 · Realizados: 10
 # ==========================================================
 
-# ---------------- ÍNDICE (10) ----------------
+# ---------------- ÍNDICE (11) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
@@ -17,6 +17,7 @@
 # T-0009 | Realizado   | Alta      | 2026-12-07 15:01 | Cople línea 3 banco 4 con Solorio
 # T-0010 | Realizado   | Media     | 2026-12-11 16:06 | Línea 5 acomodo de convellos al final de la linea
 # T-0011 | Realizado   | Alta      | 2026-12-14 16:26 | Pistola de calor
+# T-0012 | Abierto     | Media     | 2026-12-17 09:21 | Manguera línea 5
 
 [TICKET 0001]
 folio = T-0001
@@ -167,3 +168,13 @@ inicio = 2026-12-15 14:11
 cierre = 2026-12-15 14:11
 cerro_por = charlie
 solucion = Se repara cable de alimentación dañado
+
+[TICKET 0012]
+folio = T-0012
+estado = Abierto
+prioridad = Media
+lugar = Manguera línea 5
+descripcion = Favor de colocar un conector a la manguera
+reporta = Area-tapiceria
+creado = 2026-12-17 09:21
+creado_por = supervisor-tapiceria
