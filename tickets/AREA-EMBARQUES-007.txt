@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMBARQUES-007 · Área de Embarques
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-17 13:52
-# Abiertos: 0 · En proceso: 2 · Realizados: 4
+# Actualizado: 2026-12-17 13:53
+# Abiertos: 0 · En proceso: 1 · Realizados: 5
 # ==========================================================
 
 # ---------------- ÍNDICE (6) ----------------
@@ -12,7 +12,7 @@
 # T-0003 | Realizado   | Alta      | 2026-12-10 10:41 | Elevador de carga embarques
 # T-0004 | Realizado   | Alta      | 2026-12-15 09:59 | Elevador carga
 # T-0005 | Realizado   | Alta      | 2026-12-16 10:05 | Elevador embarques
-# T-0006 | En proceso  | Alta      | 2026-12-17 14:00 | Elevador embarques
+# T-0006 | Realizado   | Alta      | 2026-12-17 14:00 | Elevador embarques
 
 [TICKET 0001]
 folio = T-0001
@@ -88,7 +88,7 @@ solucion = Se ajusta micro y tópe
 
 [TICKET 0006]
 folio = T-0006
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Elevador embarques
 descripcion = No baja el elevador
@@ -97,3 +97,6 @@ creado = 2026-12-17 14:00
 creado_por = supervisor-embarques
 atiende = CARLOS GR
 inicio = 2026-12-17 13:52
+cierre = 2026-12-17 13:53
+cerro_por = charlie
+solucion = No alcanzaba a cerrar el contacto abierto con la solera de ¼
