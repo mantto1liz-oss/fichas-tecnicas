@@ -1,17 +1,17 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-OFICINAS-009 · Oficinas
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-17 13:44
-# Abiertos: 0 · En proceso: 1 · Realizados: 0
+# Actualizado: 2026-12-17 13:45
+# Abiertos: 0 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (1) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | En proceso  | Alta      | 2026-12-17 11:05 | Baño de hombre
+# T-0001 | Realizado   | Alta      | 2026-12-17 11:05 | Baño de hombre
 
 [TICKET 0001]
 folio = T-0001
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Baño de hombre
 descripcion = Apagador lampara
@@ -20,3 +20,6 @@ creado = 2026-12-17 11:05
 creado_por = charlie
 atiende = CARLOS GR
 inicio = 2026-12-17 13:44
+cierre = 2026-12-17 13:45
+cerro_por = charlie
+solucion = Se cambia el apagador y se habilita el contacto
