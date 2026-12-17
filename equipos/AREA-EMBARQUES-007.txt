@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-EMBARQUES-007 · Activides General
-# Actualizado: 16/12/2026, 10:22:42 a.m.
+# Actualizado: 17/12/2026, 1:53:09 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,7 +32,7 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (9) ----------------
+# ---------------- ÍNDICE DE REGISTROS (10) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-18 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-23 | Mantenimiento correctivo   | Benito Sanchez
@@ -43,6 +43,7 @@ temperatura_c = Temperatura | °C
 # 0007 | 2026-12-15 | Mantenimiento preventivo   | Brandon
 # 0008 | 2026-12-15 | Mantenimiento correctivo   | CARLOS GR
 # 0009 | 2026-12-16 | Mantenimiento correctivo   | CARLOS GR
+# 0010 | 2026-12-17 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwmnozei
@@ -138,3 +139,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0005 · Elevador embarques: Elevador no sirve un sensor de puerta · Solución: Se ajusta micro y tópe · Reportó: Area-embarques Alejandro flores el 2026-12-16 10:05
+
+[REGISTRO 0010]
+id = tk-T-0006-mxrz8cam
+fecha = 2026-12-17
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0006 · Elevador embarques: No baja el elevador · Solución: No alcanzaba a cerrar el contacto abierto con la solera de ¼ · Reportó: Area-embarques el 2026-12-17 14:00
