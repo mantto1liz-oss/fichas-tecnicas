@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 14/12/2026, 3:38:07 p.m.
+# Actualizado: 18/12/2026, 10:11:42 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,7 +34,7 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (10) ----------------
+# ---------------- ÍNDICE DE REGISTROS (11) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
@@ -46,6 +46,7 @@ area = Area |
 # 0008 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0009 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0010 | 2026-12-14 | Mantenimiento correctivo   | CARLOS GR
+# 0011 | 2026-12-18 | Mantenimiento correctivo   | CARLOS GR
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -144,3 +145,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0009 · Ih8: Obturador donde se inserta el rollo de papel perforado, esta atorado · Solución: Se desbasta y pule el tubo · Reportó: Area-corte el 2026-12-14 15:21
+
+[REGISTRO 0011]
+id = tk-T-0010-mxt6rerv
+fecha = 2026-12-18
+tipo = Mantenimiento correctivo
+tecnico = CARLOS GR
+usuario = charlie
+horometro = 
+observaciones = Ticket T-0010 · IH8: No hay potencia, cabezal · Solución: Se realiza ajuste y se coloca una etiqueta blanca para que no se habrá la tapa del cabezal · Reportó: Area-corte el 2026-12-17 14:43
