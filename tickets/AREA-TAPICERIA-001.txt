@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-17 09:55
-# Abiertos: 0 · En proceso: 0 · Realizados: 11
+# Actualizado: 2026-12-18 12:55
+# Abiertos: 1 · En proceso: 0 · Realizados: 11
 # ==========================================================
 
-# ---------------- ÍNDICE (11) ----------------
+# ---------------- ÍNDICE (12) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
@@ -18,6 +18,7 @@
 # T-0010 | Realizado   | Media     | 2026-12-11 16:06 | Línea 5 acomodo de convellos al final de la linea
 # T-0011 | Realizado   | Alta      | 2026-12-14 16:26 | Pistola de calor
 # T-0012 | Realizado   | Media     | 2026-12-17 09:21 | Manguera línea 5
+# T-0013 | Abierto     | Media     | 2026-12-18 12:55 | Sillón Cleo reclinable
 
 [TICKET 0001]
 folio = T-0001
@@ -183,3 +184,13 @@ inicio = 2026-12-17 09:23
 cierre = 2026-12-17 09:55
 cerro_por = benito
 solucion = Se realizó el reemplazo de 3 conectores rápidos con espiga
+
+[TICKET 0013]
+folio = T-0013
+estado = Abierto
+prioridad = Media
+lugar = Sillón Cleo reclinable
+descripcion = Cable pelado, en la línea 2
+reporta = Area-tapiceria
+creado = 2026-12-18 12:55
+creado_por = supervisor-tapiceria
