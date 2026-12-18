@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-COSTURA-002 · Área de Costura
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-17 08:34
-# Abiertos: 0 · En proceso: 1 · Realizados: 4
+# Actualizado: 2026-12-18 12:26
+# Abiertos: 0 · En proceso: 0 · Realizados: 5
 # ==========================================================
 
 # ---------------- ÍNDICE (5) ----------------
@@ -11,7 +11,7 @@
 # T-0002 | Realizado   | Alta      | 2026-12-02 11:22 | Linea 1 operación 3
 # T-0003 | Realizado   | Media     | 2026-12-10 16:18 | Linea 4
 # T-0004 | Realizado   | Alta      | 2026-12-15 13:00 | Linea 4 operación 4
-# T-0005 | En proceso  | Alta      | 2026-12-17 07:25 | Linea 3 Operación 7
+# T-0005 | Realizado   | Alta      | 2026-12-17 07:25 | Linea 3 Operación 7
 
 [TICKET 0001]
 folio = T-0001
@@ -75,7 +75,7 @@ solucion = Se perfora a la medida requerida, se sujeta con pina broca, se reempl
 
 [TICKET 0005]
 folio = T-0005
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = Linea 3 Operación 7
 descripcion = Cambio de lámpara
@@ -84,3 +84,6 @@ creado = 2026-12-17 07:25
 creado_por = supervisor-costura
 atiende = Brandon
 inicio = 2026-12-17 08:34
+cierre = 2026-12-18 12:26
+cerro_por = brandon
+solucion = Se cambió lámpara nueva
