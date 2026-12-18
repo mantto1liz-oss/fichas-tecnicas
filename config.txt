@@ -137,3 +137,11 @@ sal = mWK0Is7u3JhZNxtEnaPNSg==
 iv = UiPOWewrqwly832G
 llave_cifrada = 7SXn0XqSoU0Zdd4Um330llTRE5YEQ6pBc5GhNR5fMhFOU4txUa9nuRbNtw0GmgSi
 iteraciones = 600000
+
+[USUARIO oficinas]
+nombre = Área oficinas
+rol = reporte
+sal = RQG/+eHIpEz1TH49x2T44A==
+iv = 4tpYQ2MKb60LwwKM
+llave_cifrada = 3XKvhlxe52LJSRm0hMwEzfvB2p45e/AaLDSeawWjUKX4LVq5NpuWds4PB7EZUIkV
+iteraciones = 600000
