@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-21 08:13
-# Abiertos: 1 · En proceso: 2 · Realizados: 5
+# Actualizado: 2026-12-21 08:43
+# Abiertos: 0 · En proceso: 3 · Realizados: 5
 # ==========================================================
 
 # ---------------- ÍNDICE (8) ----------------
@@ -14,7 +14,7 @@
 # T-0005 | Realizado   | Media     | 2026-12-11 13:34 | Manguera
 # T-0006 | Realizado   | Media     | 2026-12-11 14:06 | Empaque
 # T-0007 | En proceso  | Media     | 2026-12-16 13:06 | Empaque
-# T-0008 | Abierto     | Alta      | 2026-12-21 08:13 | Corte cartón
+# T-0008 | En proceso  | Alta      | 2026-12-21 08:13 | Corte cartón
 
 [TICKET 0001]
 folio = T-0001
@@ -117,10 +117,12 @@ inicio = 2026-12-17 08:39
 
 [TICKET 0008]
 folio = T-0008
-estado = Abierto
+estado = En proceso
 prioridad = Alta
 lugar = Corte cartón
 descripcion = Cambiar disco , ya no corta
 reporta = Área empaque
 creado = 2026-12-21 08:13
 creado_por = supervisor-empaque
+atiende = Brandon
+inicio = 2026-12-21 08:43
