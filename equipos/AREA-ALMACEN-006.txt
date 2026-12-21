@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-ALMACEN-006 · Activides General
-# Actualizado: 1/12/2026, 11:25:38 a.m.
+# Actualizado: 21/12/2026, 4:10:30 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -32,9 +32,10 @@ actividad = Prueba de funcionamiento
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-12-01 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-12-21 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmx4ywzhz
@@ -48,3 +49,12 @@ actividad = Limpieza
 actividad = Impermeabilizar laminas y tornillos
 refacciones = Impermeabilizante,silicón, membrana
 observaciones = Queda a observación
+
+[REGISTRO 0002]
+id = tk-T-0001-mxxtwdhl
+fecha = 2026-12-21
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0001 · Oficinas Almacen: Lámparas fundidas , son 2 pza · Solución: Se realizó el reemplazo de 3 tubos t-8\nY quedan en buen funcionamiento · Reportó: Area-almacen el 2026-12-21 15:15
