@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-INGENIERIA-010 · Ingeniería
-# Actualizado: 2/12/2026, 10:07:03 a.m.
+# Actualizado: 21/12/2026, 4:22:38 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -36,9 +36,10 @@ actividad = [Programado] Otro trabajo (describir en observaciones)
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-12-02 | Mantenimiento correctivo   | Benito Sanchez
+# 0002 | 2026-12-21 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmx6bjrxq
@@ -50,3 +51,13 @@ horometro = 10
 actividad = [Programado] Apoyo en prototipos o muestras: corte, armado, ajustes o soldadura
 actividad = Se realizó la colocación de sentó metro
 observaciones = Queda en buen funcionamiento
+
+[REGISTRO 0002]
+id = rmxxubyww
+fecha = 2026-12-21
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 4.1
+actividad = Se realizó el retiro de acentometro
+observaciones = Queda listo para operar
