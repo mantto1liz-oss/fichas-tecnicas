@@ -1,20 +1,22 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-ALMACEN-006 · Área de Almacén
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-21 15:15
-# Abiertos: 1 · En proceso: 0 · Realizados: 0
+# Actualizado: 2026-12-21 15:37
+# Abiertos: 0 · En proceso: 1 · Realizados: 0
 # ==========================================================
 
 # ---------------- ÍNDICE (1) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | Abierto     | Media     | 2026-12-21 15:15 | Oficinas Almacen
+# T-0001 | En proceso  | Media     | 2026-12-21 15:15 | Oficinas Almacen
 
 [TICKET 0001]
 folio = T-0001
-estado = Abierto
+estado = En proceso
 prioridad = Media
 lugar = Oficinas Almacen
 descripcion = Lámparas fundidas , son 2 pza
 reporta = Area-almacen
 creado = 2026-12-21 15:15
 creado_por = supervisor-almacen
+atiende = Benito Sanchez
+inicio = 2026-12-21 15:37
