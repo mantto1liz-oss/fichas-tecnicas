@@ -1,17 +1,17 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-ALMACEN-006 · Área de Almacén
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-21 15:37
-# Abiertos: 0 · En proceso: 1 · Realizados: 0
+# Actualizado: 2026-12-21 16:10
+# Abiertos: 0 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (1) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | En proceso  | Media     | 2026-12-21 15:15 | Oficinas Almacen
+# T-0001 | Realizado   | Media     | 2026-12-21 15:15 | Oficinas Almacen
 
 [TICKET 0001]
 folio = T-0001
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Oficinas Almacen
 descripcion = Lámparas fundidas , son 2 pza
@@ -20,3 +20,6 @@ creado = 2026-12-21 15:15
 creado_por = supervisor-almacen
 atiende = Benito Sanchez
 inicio = 2026-12-21 15:37
+cierre = 2026-12-21 16:10
+cerro_por = benito
+solucion = Se realizó el reemplazo de 3 tubos t-8\nY quedan en buen funcionamiento
