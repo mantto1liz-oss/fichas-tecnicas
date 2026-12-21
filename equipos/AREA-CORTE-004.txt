@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 18/12/2026, 10:11:42 a.m.
+# Actualizado: 21/12/2026, 8:47:25 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,7 +34,7 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (11) ----------------
+# ---------------- ÍNDICE DE REGISTROS (12) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
@@ -47,6 +47,7 @@ area = Area |
 # 0009 | 2026-12-08 | Mantenimiento correctivo   | Benito Sanchez
 # 0010 | 2026-12-14 | Mantenimiento correctivo   | CARLOS GR
 # 0011 | 2026-12-18 | Mantenimiento correctivo   | CARLOS GR
+# 0012 | 2026-12-21 | Mantenimiento correctivo   | Brandon
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -154,3 +155,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0010 · IH8: No hay potencia, cabezal · Solución: Se realiza ajuste y se coloca una etiqueta blanca para que no se habrá la tapa del cabezal · Reportó: Area-corte el 2026-12-17 14:43
+
+[REGISTRO 0012]
+id = tk-T-0011-mxxe2k6f
+fecha = 2026-12-21
+tipo = Mantenimiento correctivo
+tecnico = Brandon
+usuario = brandon
+horometro = 
+observaciones = Ticket T-0011 · IH8: Alerta en la maquina, requiere mantenimiento · Solución: Necesita el mantenimiento de las 2000 horas pero mandaron el equivocado, se quita la alerta y queda funcionando la máquina · Reportó: Area-corte el 2026-12-21 08:07
