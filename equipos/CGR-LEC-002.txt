@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-LEC-002 · Cortadora Lectra iH8
-# Actualizado: 21/12/2026, 2:09:45 pm
+# Actualizado: 21/12/2026, 2:10:24 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -389,4 +389,4 @@ actividad = [Semanal 40 h] Prueba de funcionamiento después de la intervención
 actividad = [Semanal 40 h] Verificar lecturas de horas de vibración y aspiración en pantalla
 horas_vibracion_h = 10001.13
 horas_aspiracion_h = 18816.38
-observaciones = Queda en funcionamiento la máquina y operando
+observaciones = Queda en funcionamiento la máquina y operando\nQueda pendiente por realizar el mantenimiento de las 2000 horas
