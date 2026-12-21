@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-21 08:43
-# Abiertos: 0 · En proceso: 1 · Realizados: 9
+# Actualizado: 2026-12-21 08:47
+# Abiertos: 0 · En proceso: 0 · Realizados: 10
 # ==========================================================
 
 # ---------------- ÍNDICE (10) ----------------
@@ -16,7 +16,7 @@
 # T-0008 | Realizado   | Alta      | 2026-12-11 14:25 | IQ80
 # T-0009 | Realizado   | Alta      | 2026-12-14 15:21 | Ih8
 # T-0010 | Realizado   | Alta      | 2026-12-17 14:43 | IH8
-# T-0011 | En proceso  | Alta      | 2026-12-21 08:07 | IH8
+# T-0011 | Realizado   | Alta      | 2026-12-21 08:07 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -155,7 +155,7 @@ solucion = Se realiza ajuste y se coloca una etiqueta blanca para que no se habr
 
 [TICKET 0011]
 folio = T-0011
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = IH8
 descripcion = Alerta en la maquina, requiere mantenimiento
@@ -164,3 +164,6 @@ creado = 2026-12-21 08:07
 creado_por = supervisor-corte
 atiende = Brandon
 inicio = 2026-12-21 08:43
+cierre = 2026-12-21 08:47
+cerro_por = brandon
+solucion = Necesita el mantenimiento de las 2000 horas pero mandaron el equivocado, se quita la alerta y queda funcionando la máquina
