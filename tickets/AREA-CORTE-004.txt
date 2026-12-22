@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-22 14:34
-# Abiertos: 0 · En proceso: 0 · Realizados: 11
+# Actualizado: 2026-12-22 16:12
+# Abiertos: 1 · En proceso: 0 · Realizados: 11
 # ==========================================================
 
-# ---------------- ÍNDICE (11) ----------------
+# ---------------- ÍNDICE (12) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
 # T-0003 | Realizado   | Alta      | 2026-12-04 09:34 | LECTRA IH8
@@ -18,6 +18,7 @@
 # T-0010 | Realizado   | Alta      | 2026-12-17 14:43 | IH8
 # T-0011 | Realizado   | Alta      | 2026-12-21 08:07 | IH8
 # T-0012 | Realizado   | Alta      | 2026-12-22 12:40 | IH8
+# T-0013 | Abierto     | Alta      | 2026-12-22 16:12 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -183,3 +184,13 @@ inicio = 2026-12-22 14:34
 cierre = 2026-12-22 14:34
 cerro_por = benito
 solucion = Falla en la tapa del cabezal, aún no llega la pieza, pero queda en funcionamiento la máquina
+
+[TICKET 0013]
+folio = T-0013
+estado = Abierto
+prioridad = Alta
+lugar = IH8
+descripcion = Sensor offset
+reporta = Area-corte
+creado = 2026-12-22 16:12
+creado_por = supervisor-corte
