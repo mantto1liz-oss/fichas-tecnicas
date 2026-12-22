@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-21 14:19
-# Abiertos: 0 · En proceso: 0 · Realizados: 12
+# Actualizado: 2026-12-22 15:11
+# Abiertos: 1 · En proceso: 0 · Realizados: 12
 # ==========================================================
 
-# ---------------- ÍNDICE (12) ----------------
+# ---------------- ÍNDICE (13) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
@@ -19,6 +19,7 @@
 # T-0011 | Realizado   | Alta      | 2026-12-14 16:26 | Pistola de calor
 # T-0012 | Realizado   | Media     | 2026-12-17 09:21 | Manguera línea 5
 # T-0013 | Realizado   | Media     | 2026-12-18 12:55 | Sillón Cleo reclinable
+# T-0014 | Abierto     | Media     | 2026-12-22 15:11 | Tijeras
 
 [TICKET 0001]
 folio = T-0001
@@ -199,3 +200,13 @@ inicio = 2026-12-21 14:16
 cierre = 2026-12-21 14:19
 cerro_por = charlie
 solucion = Este tema se platico con Elvis y opta por cambio de herraje nuevo (pistón )día viernes llegamos a esa conclusión
+
+[TICKET 0014]
+folio = T-0014
+estado = Abierto
+prioridad = Media
+lugar = Tijeras
+descripcion = Sacar filo
+reporta = Area-tapiceria
+creado = 2026-12-22 15:11
+creado_por = supervisor-tapiceria
