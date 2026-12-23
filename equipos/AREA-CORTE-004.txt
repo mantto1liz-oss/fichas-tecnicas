@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-CORTE-004 · Activides General
-# Actualizado: 23/12/2026, 11:36:13 am
+# Actualizado: 23/12/2026, 3:50:23 p.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -34,7 +34,7 @@ actividad = Pintura
 nombre_operacion = Nombre Operacion | 
 area = Area | 
 
-# ---------------- ÍNDICE DE REGISTROS (14) ----------------
+# ---------------- ÍNDICE DE REGISTROS (15) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-17 | Mantenimiento correctivo   | Benito Sanchez
 # 0002 | 2026-11-18 | Prueba de funcionamiento   | Brandon
@@ -50,6 +50,7 @@ area = Area |
 # 0012 | 2026-12-21 | Mantenimiento correctivo   | Brandon
 # 0013 | 2026-12-22 | Mantenimiento correctivo   | Benito Sanchez
 # 0014 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
+# 0015 | 2026-12-23 | Mantenimiento correctivo   | Brandon
 
 [REGISTRO 0001]
 id = rmwl7n2yf
@@ -184,3 +185,12 @@ tecnico = Benito Sanchez
 usuario = benito
 horometro = 
 observaciones = Ticket T-0013 · IH8: Sensor offset · Solución: Se encontraba con material el sensor, se sopletea y queda en funcionamiento la máquina · Reportó: Area-corte el 2026-12-22 16:12
+
+[REGISTRO 0015]
+id = tk-T-0014-my0o27r8
+fecha = 2026-12-23
+tipo = Mantenimiento correctivo
+tecnico = Brandon
+usuario = brandon
+horometro = 
+observaciones = Ticket T-0014 · IH8: Offset · Solución: Se remplaza sensor de cuchilla · Reportó: Area-corte el 2026-12-23 12:05
