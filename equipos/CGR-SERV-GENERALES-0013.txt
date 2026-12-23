@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-SERV-GENERALES-0013 · Servicios Generales
-# Actualizado: 4/12/2026, 9:43:49 a.m.
+# Actualizado: 23/12/2026, 3:47:26 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -37,10 +37,11 @@ actividad = Otros
 [LECTURAS]
 orden_de_trabajo_ot = Orden de trabajo OT | 
 
-# ---------------- ÍNDICE DE REGISTROS (2) ----------------
+# ---------------- ÍNDICE DE REGISTROS (3) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-25 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-12-04 | Mantenimiento correctivo   | CARLOS GR
+# 0003 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwwfuy0b
@@ -65,3 +66,18 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0001 · Baños de almacén mujeres: Fuga de agua · Solución: Listo queda funcionando · Reportó: Area -servicios-generales el 2026-12-02 13:20
+
+[REGISTRO 0003]
+id = rmy0nydrh
+fecha = 2026-12-23
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 10.3
+actividad = Inspección visual general
+actividad = Prueba de funcionamiento
+actividad = Reparación
+actividad = Baños
+actividad = Se realizó el reemplazo de la llave de paso de agua de los baños de mujeres en el almacén
+refacciones = Llave de paso
+observaciones = Queda en funcionamiento y sin fuga de agua
