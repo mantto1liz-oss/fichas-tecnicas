@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 23/12/2026, 3:49:19 pm
+# Actualizado: 23/12/2026, 4:35:40 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (31) ----------------
+# ---------------- ÍNDICE DE REGISTROS (32) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -68,6 +68,7 @@ nombre_operdor = Nombre operdor |
 # 0029 | 2026-12-21 | Mantenimiento correctivo   | CARLOS GR
 # 0030 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
 # 0031 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
+# 0032 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -437,3 +438,12 @@ linea = 3
 operacion = 4
 refacciones = Conector rápido con espiga
 observaciones = Queda en buen funcionamiento
+
+[REGISTRO 0032]
+id = tk-T-0015-my0pofwm
+fecha = 2026-12-23
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 
+observaciones = Ticket T-0015 · Tijeras 3 piezas: Filo · Solución: Se realizó el afilado de las tijeras y quedan en funcionamiento · Reportó: Area-tapiceria el 2026-12-23 16:31
