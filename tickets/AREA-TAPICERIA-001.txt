@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-23 11:34
-# Abiertos: 0 · En proceso: 0 · Realizados: 13
+# Actualizado: 2026-12-23 16:31
+# Abiertos: 1 · En proceso: 0 · Realizados: 13
 # ==========================================================
 
-# ---------------- ÍNDICE (13) ----------------
+# ---------------- ÍNDICE (14) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Alta      | 2026-11-20 12:06 | Linea 4 fuga de aire operacion 3
 # T-0003 | Realizado   | Media     | 2026-12-02 13:17 | Colocar punta a cautín de lapiz
@@ -20,6 +20,7 @@
 # T-0012 | Realizado   | Media     | 2026-12-17 09:21 | Manguera línea 5
 # T-0013 | Realizado   | Media     | 2026-12-18 12:55 | Sillón Cleo reclinable
 # T-0014 | Realizado   | Media     | 2026-12-22 15:11 | Tijeras
+# T-0015 | Abierto     | Alta      | 2026-12-23 16:31 | Tijeras 3 piezas
 
 [TICKET 0001]
 folio = T-0001
@@ -215,3 +216,13 @@ inicio = 2026-12-23 11:34
 cierre = 2026-12-23 11:34
 cerro_por = benito
 solucion = Se contrata con material el sensor, se sopletea y queda en funcionamiento la máquina
+
+[TICKET 0015]
+folio = T-0015
+estado = Abierto
+prioridad = Alta
+lugar = Tijeras 3 piezas
+descripcion = Filo
+reporta = Area-tapiceria
+creado = 2026-12-23 16:31
+creado_por = supervisor-tapiceria
