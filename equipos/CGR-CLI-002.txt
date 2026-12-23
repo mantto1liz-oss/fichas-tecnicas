@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-CLI-002 · Aire Acondicionado – Oficinas Generales
-# Actualizado: 3/11/2026, 3:56:28 p.m.
+# Actualizado: 23/12/2026, 4:52:46 pm
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -37,5 +37,17 @@ corriente_a = Corriente compresor | A
 temp_salida_c = Temp. salida de aire | °C
 presion_psi = Presión de refrigerante | psi
 
-# ---------------- ÍNDICE DE REGISTROS (0) ----------------
+# ---------------- ÍNDICE DE REGISTROS (1) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
+# 0001 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
+
+[REGISTRO 0001]
+id = rmy0qaef9
+fecha = 2026-12-23
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 4.5
+actividad = [Semestral] Prueba de funcionamiento – medir temperatura de suministro y retorno
+actividad = Se realizo limpieza de la unidad exterior
+observaciones = Queda en funcionamiento
