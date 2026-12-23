@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-EMPAQUE-011 · Área de Empaque
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-21 09:03
-# Abiertos: 0 · En proceso: 2 · Realizados: 6
+# Actualizado: 2026-12-23 09:17
+# Abiertos: 0 · En proceso: 1 · Realizados: 7
 # ==========================================================
 
 # ---------------- ÍNDICE (8) ----------------
@@ -13,7 +13,7 @@
 # T-0004 | Realizado   | Alta      | 2026-12-11 13:08 | Piso línea 2
 # T-0005 | Realizado   | Media     | 2026-12-11 13:34 | Manguera
 # T-0006 | Realizado   | Media     | 2026-12-11 14:06 | Empaque
-# T-0007 | En proceso  | Media     | 2026-12-16 13:06 | Empaque
+# T-0007 | Realizado   | Media     | 2026-12-16 13:06 | Empaque
 # T-0008 | Realizado   | Alta      | 2026-12-21 08:13 | Corte cartón
 
 [TICKET 0001]
@@ -105,7 +105,7 @@ solucion = Se repara cambiando conexión y abrazaderas
 
 [TICKET 0007]
 folio = T-0007
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Empaque
 descripcion = Realizar bancos para empaque de cabeceras
@@ -114,6 +114,9 @@ creado = 2026-12-16 13:06
 creado_por = supervisor-empaque
 atiende = Brandon
 inicio = 2026-12-17 08:39
+cierre = 2026-12-23 09:17
+cerro_por = brandon
+solucion = 4 pz de 1.20 x 10 cm terminada
 
 [TICKET 0008]
 folio = T-0008
