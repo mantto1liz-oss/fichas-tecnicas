@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-TAPICERIA-001 · Área de Tapicería
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-22 15:11
-# Abiertos: 1 · En proceso: 0 · Realizados: 12
+# Actualizado: 2026-12-23 11:34
+# Abiertos: 0 · En proceso: 0 · Realizados: 13
 # ==========================================================
 
 # ---------------- ÍNDICE (13) ----------------
@@ -19,7 +19,7 @@
 # T-0011 | Realizado   | Alta      | 2026-12-14 16:26 | Pistola de calor
 # T-0012 | Realizado   | Media     | 2026-12-17 09:21 | Manguera línea 5
 # T-0013 | Realizado   | Media     | 2026-12-18 12:55 | Sillón Cleo reclinable
-# T-0014 | Abierto     | Media     | 2026-12-22 15:11 | Tijeras
+# T-0014 | Realizado   | Media     | 2026-12-22 15:11 | Tijeras
 
 [TICKET 0001]
 folio = T-0001
@@ -203,10 +203,15 @@ solucion = Este tema se platico con Elvis y opta por cambio de herraje nuevo (pi
 
 [TICKET 0014]
 folio = T-0014
-estado = Abierto
+estado = Realizado
 prioridad = Media
 lugar = Tijeras
 descripcion = Sacar filo
 reporta = Area-tapiceria
 creado = 2026-12-22 15:11
 creado_por = supervisor-tapiceria
+atiende = Benito Sanchez
+inicio = 2026-12-23 11:34
+cierre = 2026-12-23 11:34
+cerro_por = benito
+solucion = Se contrata con material el sensor, se sopletea y queda en funcionamiento la máquina
