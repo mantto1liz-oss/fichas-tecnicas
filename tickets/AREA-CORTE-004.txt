@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-23 12:10
-# Abiertos: 0 · En proceso: 1 · Realizados: 12
+# Actualizado: 2026-12-23 15:50
+# Abiertos: 0 · En proceso: 0 · Realizados: 13
 # ==========================================================
 
 # ---------------- ÍNDICE (13) ----------------
@@ -19,7 +19,7 @@
 # T-0011 | Realizado   | Alta      | 2026-12-21 08:07 | IH8
 # T-0012 | Realizado   | Alta      | 2026-12-22 12:40 | IH8
 # T-0013 | Realizado   | Alta      | 2026-12-22 16:12 | IH8
-# T-0014 | En proceso  | Alta      | 2026-12-23 12:05 | IH8
+# T-0014 | Realizado   | Alta      | 2026-12-23 12:05 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -203,7 +203,7 @@ solucion = Se encontraba con material el sensor, se sopletea y queda en funciona
 
 [TICKET 0014]
 folio = T-0014
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = IH8
 descripcion = Offset
@@ -212,3 +212,6 @@ creado = 2026-12-23 12:05
 creado_por = supervisor-corte
 atiende = Brandon
 inicio = 2026-12-23 12:10
+cierre = 2026-12-23 15:50
+cerro_por = brandon
+solucion = Se remplaza sensor de cuchilla
