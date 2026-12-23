@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-EMPAQUE-011 · Área de Empaque
-# Actualizado: 21/12/2026, 9:03:25 a.m.
+# Actualizado: 23/12/2026, 9:17:15 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -58,13 +58,14 @@ serie = Por capturar
 notas = Ficha completa y plan propio en el QR CGR-POL-001.
 estado = Operando
 
-# ---------------- ÍNDICE DE REGISTROS (5) ----------------
+# ---------------- ÍNDICE DE REGISTROS (6) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-12-11 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-12-11 | Mantenimiento correctivo   | CARLOS GR
 # 0003 | 2026-12-11 | Mantenimiento correctivo   | CARLOS GR
 # 0004 | 2026-12-11 | Mantenimiento correctivo   | CARLOS GR
 # 0005 | 2026-12-21 | Mantenimiento correctivo   | Brandon
+# 0006 | 2026-12-23 | Mantenimiento correctivo   | Brandon
 
 [REGISTRO 0001]
 id = tk-T-0003-mxjgmv1o
@@ -110,3 +111,12 @@ tecnico = Brandon
 usuario = brandon
 horometro = 
 observaciones = Ticket T-0008 · Corte cartón: Cambiar disco , ya no corta · Solución: No es el disco, no cortaba porque no estaba afilando la máquina. \nSe deja funcionando · Reportó: Área empaque el 2026-12-21 08:13
+
+[REGISTRO 0006]
+id = tk-T-0007-my0a0n2q
+fecha = 2026-12-23
+tipo = Mantenimiento correctivo
+tecnico = Brandon
+usuario = brandon
+horometro = 
+observaciones = Ticket T-0007 · Empaque: Realizar bancos para empaque de cabeceras · Solución: 4 pz de 1.20 x 10 cm terminada · Reportó: Área empaque el 2026-12-16 13:06
