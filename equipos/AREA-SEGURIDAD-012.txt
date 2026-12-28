@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-SEGURIDAD-012 · Seguridad Industrial
-# Actualizado: 10/12/2026, 5:01:34 p.m.
+# Actualizado: 28/12/2026, 11:35:03 a.m.
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -36,9 +36,10 @@ actividad = [Programado] Otro trabajo (describir en observaciones)
 corriente_a = Corriente | A
 temperatura_c = Temperatura | °C
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-12-10 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-12-28 | Mantenimiento correctivo   | Brandon
 
 [REGISTRO 0001]
 id = tk-T-0001-mxi5vofs
@@ -48,3 +49,12 @@ tecnico = CARLOS GR
 usuario = charlie
 horometro = 
 observaciones = Ticket T-0001 · Dgvfjxdhgdrgfthdc: Fhhdfdxfhbdfc · Solución: Frejjfk · Reportó: Área seguridad-industraial el 2026-12-10 16:59
+
+[REGISTRO 0002]
+id = tk-T-0001-my7k53yh
+fecha = 2026-12-28
+tipo = Mantenimiento correctivo
+tecnico = Brandon
+usuario = brandon
+horometro = 
+observaciones = Ticket T-0001 · Portón de vigilancia: Portón de ingreso caído por golpe de un trailer el dia miercoles. · Solución: A la espera del seguro, solo se fija con eslinga para que no se caiga · Reportó: Área seguridad-industraial el 2026-12-28 09:24
