@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-28 08:45
-# Abiertos: 1 · En proceso: 0 · Realizados: 13
+# Actualizado: 2026-12-28 10:07
+# Abiertos: 0 · En proceso: 1 · Realizados: 13
 # ==========================================================
 
 # ---------------- ÍNDICE (14) ----------------
@@ -20,7 +20,7 @@
 # T-0012 | Realizado   | Alta      | 2026-12-22 12:40 | IH8
 # T-0013 | Realizado   | Alta      | 2026-12-22 16:12 | IH8
 # T-0014 | Realizado   | Alta      | 2026-12-23 12:05 | IH8
-# T-0015 | Abierto     | Alta      | 2026-12-28 08:45 | IH8
+# T-0015 | En proceso  | Alta      | 2026-12-28 08:45 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -219,10 +219,12 @@ solucion = Se remplaza sensor de cuchilla
 
 [TICKET 0015]
 folio = T-0015
-estado = Abierto
+estado = En proceso
 prioridad = Alta
 lugar = IH8
 descripcion = No detecta switch abajo
 reporta = Area-corte
 creado = 2026-12-28 08:45
 creado_por = supervisor-corte
+atiende = Benito Sanchez
+inicio = 2026-12-28 10:07
