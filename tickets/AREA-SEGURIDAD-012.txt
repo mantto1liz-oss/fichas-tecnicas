@@ -1,17 +1,17 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-SEGURIDAD-012 · Seguridad Industrial
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-28 11:33
-# Abiertos: 0 · En proceso: 1 · Realizados: 0
+# Actualizado: 2026-12-28 11:34
+# Abiertos: 0 · En proceso: 0 · Realizados: 1
 # ==========================================================
 
 # ---------------- ÍNDICE (1) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
-# T-0001 | En proceso  | Media     | 2026-12-28 09:24 | Portón de vigilancia
+# T-0001 | Realizado   | Media     | 2026-12-28 09:24 | Portón de vigilancia
 
 [TICKET 0001]
 folio = T-0001
-estado = En proceso
+estado = Realizado
 prioridad = Media
 lugar = Portón de vigilancia
 descripcion = Portón de ingreso caído por golpe de un trailer el dia miercoles.
@@ -20,3 +20,6 @@ creado = 2026-12-28 09:24
 creado_por = seguridad-indus
 atiende = Brandon
 inicio = 2026-12-28 11:33
+cierre = 2026-12-28 11:34
+cerro_por = brandon
+solucion = A la espera del seguro, solo se fija con eslinga para que no se caiga
