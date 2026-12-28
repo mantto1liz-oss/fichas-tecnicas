@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-28 10:09
-# Abiertos: 0 · En proceso: 0 · Realizados: 14
+# Actualizado: 2026-12-28 16:11
+# Abiertos: 1 · En proceso: 0 · Realizados: 14
 # ==========================================================
 
-# ---------------- ÍNDICE (14) ----------------
+# ---------------- ÍNDICE (15) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
 # T-0003 | Realizado   | Alta      | 2026-12-04 09:34 | LECTRA IH8
@@ -21,6 +21,7 @@
 # T-0013 | Realizado   | Alta      | 2026-12-22 16:12 | IH8
 # T-0014 | Realizado   | Alta      | 2026-12-23 12:05 | IH8
 # T-0015 | Realizado   | Alta      | 2026-12-28 08:45 | IH8
+# T-0016 | Abierto     | Alta      | 2026-12-28 16:11 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -231,3 +232,13 @@ inicio = 2026-12-28 10:07
 cierre = 2026-12-28 10:09
 cerro_por = benito
 solucion = Se ajustó es switch y queda en funcionamiento la máquina
+
+[TICKET 0016]
+folio = T-0016
+estado = Abierto
+prioridad = Alta
+lugar = IH8
+descripcion = Error de offset
+reporta = Area-corte
+creado = 2026-12-28 16:11
+creado_por = supervisor-corte
