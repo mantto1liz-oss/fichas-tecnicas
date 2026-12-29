@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-28 16:45
-# Abiertos: 0 · En proceso: 1 · Realizados: 14
+# Actualizado: 2026-12-29 08:20
+# Abiertos: 1 · En proceso: 1 · Realizados: 14
 # ==========================================================
 
-# ---------------- ÍNDICE (15) ----------------
+# ---------------- ÍNDICE (16) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0002 | Realizado   | Media     | 2026-12-02 11:52 | LECTRA IH8
 # T-0003 | Realizado   | Alta      | 2026-12-04 09:34 | LECTRA IH8
@@ -22,6 +22,7 @@
 # T-0014 | Realizado   | Alta      | 2026-12-23 12:05 | IH8
 # T-0015 | Realizado   | Alta      | 2026-12-28 08:45 | IH8
 # T-0016 | En proceso  | Alta      | 2026-12-28 16:11 | IH8
+# T-0017 | Abierto     | Alta      | 2026-12-29 08:20 | IH8
 
 [TICKET 0002]
 folio = T-0002
@@ -244,3 +245,13 @@ creado = 2026-12-28 16:11
 creado_por = supervisor-corte
 atiende = Brandon
 inicio = 2026-12-28 16:45
+
+[TICKET 0017]
+folio = T-0017
+estado = Abierto
+prioridad = Alta
+lugar = IH8
+descripcion = No detecta switch abajo
+reporta = Area-corte
+creado = 2026-12-29 08:20
+creado_por = supervisor-corte
