@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: CGR-ABR-001 · Abridora de Fibra Bridhi
-# Actualizado: 5/11/2026, 1:59:13 p.m.
+# Actualizado: 29/12/2026, 10:14:12 am
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -45,9 +45,10 @@ actividad = [Semestral] Cambio de filtros de la tómbola
 [LECTURAS]
 corriente_a = Corriente motor | A
 
-# ---------------- ÍNDICE DE REGISTROS (1) ----------------
+# ---------------- ÍNDICE DE REGISTROS (2) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-05 | Mantenimiento correctivo   | CARLOS GR
+# 0002 | 2026-12-28 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmw3yybmn
@@ -58,3 +59,13 @@ usuario = charlie
 horometro = 1.54
 actividad = Resetear motor de recuperador de material fibra/ pluma
 observaciones = A la hora de la perdida de energía por parte de CFE reporta el supervisor de llenado que se encuentra en color rojo el indicador demuestra que es de avería se restablece y queda funcionando
+
+[REGISTRO 0002]
+id = rmy8woz1q
+fecha = 2026-12-28
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 12
+actividad = Se coloca cable puesto a tierra en el cañón porque daba toques
+observaciones = Queda en funcionamiento y ya no da toques
