@@ -1,7 +1,7 @@
 # ==========================================================
 # FICHA TÉCNICA Y BITÁCORA DE MANTENIMIENTO
 # Equipo: AREA-TAPICERIA-001 · Activides General
-# Actualizado: 23/12/2026, 4:35:40 pm
+# Actualizado: 29/12/2026, 10:21:52 am
 # Formato  campo = valor . Las líneas con # son comentarios.
 # ==========================================================
 
@@ -35,7 +35,7 @@ linea = Linea # |
 operacion = Operacion# | 
 nombre_operdor = Nombre operdor | 
 
-# ---------------- ÍNDICE DE REGISTROS (32) ----------------
+# ---------------- ÍNDICE DE REGISTROS (33) ----------------
 # No.  | Fecha      | Tipo                       | Técnico
 # 0001 | 2026-11-12 | Mantenimiento correctivo   | CARLOS GR
 # 0002 | 2026-11-13 | Mantenimiento preventivo   | CARLOS GR
@@ -69,6 +69,7 @@ nombre_operdor = Nombre operdor |
 # 0030 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
 # 0031 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
 # 0032 | 2026-12-23 | Mantenimiento correctivo   | Benito Sanchez
+# 0033 | 2026-12-29 | Mantenimiento correctivo   | Benito Sanchez
 
 [REGISTRO 0001]
 id = rmwf3cwxd
@@ -447,3 +448,15 @@ tecnico = Benito Sanchez
 usuario = benito
 horometro = 
 observaciones = Ticket T-0015 · Tijeras 3 piezas: Filo · Solución: Se realizó el afilado de las tijeras y quedan en funcionamiento · Reportó: Area-tapiceria el 2026-12-23 16:31
+
+[REGISTRO 0033]
+id = rmy8wytzt
+fecha = 2026-12-29
+tipo = Mantenimiento correctivo
+tecnico = Benito Sanchez
+usuario = benito
+horometro = 10
+actividad = Electricidad
+actividad = Se restablece el interruptor termomancnetico tras haberse disparado por sobrecarga
+linea = 2.....3
+observaciones = Se sobrecargó la pastilla por conectar la vaporera y la pistola de calor en el mismo circuito
