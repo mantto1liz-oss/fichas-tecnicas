@@ -1,8 +1,8 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-CORTE-004 · Área de Corte
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-29 08:35
-# Abiertos: 0 · En proceso: 1 · Realizados: 15
+# Actualizado: 2026-12-29 10:08
+# Abiertos: 0 · En proceso: 0 · Realizados: 16
 # ==========================================================
 
 # ---------------- ÍNDICE (16) ----------------
@@ -21,7 +21,7 @@
 # T-0013 | Realizado   | Alta      | 2026-12-22 16:12 | IH8
 # T-0014 | Realizado   | Alta      | 2026-12-23 12:05 | IH8
 # T-0015 | Realizado   | Alta      | 2026-12-28 08:45 | IH8
-# T-0016 | En proceso  | Alta      | 2026-12-28 16:11 | IH8
+# T-0016 | Realizado   | Alta      | 2026-12-28 16:11 | IH8
 # T-0017 | Realizado   | Alta      | 2026-12-29 08:20 | IH8
 
 [TICKET 0002]
@@ -236,7 +236,7 @@ solucion = Se ajustó es switch y queda en funcionamiento la máquina
 
 [TICKET 0016]
 folio = T-0016
-estado = En proceso
+estado = Realizado
 prioridad = Alta
 lugar = IH8
 descripcion = Error de offset
@@ -245,6 +245,9 @@ creado = 2026-12-28 16:11
 creado_por = supervisor-corte
 atiende = Brandon
 inicio = 2026-12-28 16:45
+cierre = 2026-12-29 10:08
+cerro_por = brandon
+solucion = Se ajusta guía de afilado
 
 [TICKET 0017]
 folio = T-0017
