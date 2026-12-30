@@ -1,11 +1,11 @@
 # ==========================================================
 # TICKETS DE ALERTA · AREA-COSTURA-002 · Área de Costura
 # Estados: Abierto -> En proceso -> Realizado
-# Actualizado: 2026-12-29 16:16
-# Abiertos: 0 · En proceso: 0 · Realizados: 7
+# Actualizado: 2026-12-30 11:05
+# Abiertos: 1 · En proceso: 0 · Realizados: 7
 # ==========================================================
 
-# ---------------- ÍNDICE (7) ----------------
+# ---------------- ÍNDICE (8) ----------------
 # Folio  | Estado      | Prioridad | Creado           | Lugar
 # T-0001 | Realizado   | Baja      | 2026-12-01 16:51 | Falla lámpara
 # T-0002 | Realizado   | Alta      | 2026-12-02 11:22 | Linea 1 operación 3
@@ -14,6 +14,7 @@
 # T-0005 | Realizado   | Alta      | 2026-12-17 07:25 | Linea 3 Operación 7
 # T-0006 | Realizado   | Alta      | 2026-12-28 14:44 | Linea 2 operación 9
 # T-0007 | Realizado   | Media     | 2026-12-29 14:46 | Linea 1 operación 2
+# T-0008 | Abierto     | Alta      | 2026-12-30 11:05 | Costura
 
 [TICKET 0001]
 folio = T-0001
@@ -119,3 +120,13 @@ inicio = 2026-12-29 16:16
 cierre = 2026-12-29 16:16
 cerro_por = benito
 solucion = Se desbasta lo dañado y queda en funcionamiento
+
+[TICKET 0008]
+folio = T-0008
+estado = Abierto
+prioridad = Alta
+lugar = Costura
+descripcion = Tablas para evitar que se caigan las cajas y conecciones de luz para mesas de líderes de linea...  Se cambiaron las mesas de las líderes al inicio de la linea y necesitan conexión de luz para sus tablets
+reporta = Area-costura
+creado = 2026-12-30 11:05
+creado_por = supervisor-costura
